@@ -1,0 +1,91 @@
+[
+  {
+    "id": "k67_1",
+    "prompt": "¿De qué color es la hierba del campo?",
+    "options": ["Azul", "Verde", "Roja", "Amarilla"],
+    "correctAnswerIndex": 1,
+    "explanation": "La hierba es verde gracias a una sustancia llamada clorofila.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["naturaleza", "colores"]
+  },
+  {
+    "id": "k67_2",
+    "prompt": "¿Qué animal dice \"miau\"?",
+    "options": ["Perro", "Vaca", "Gato", "Oveja"],
+    "correctAnswerIndex": 2,
+    "explanation": "Los gatos maúllan para comunicarse con las personas.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["animales"]
+  },
+  {
+    "id": "k67_3",
+    "prompt": "¿Cuántos días tiene una semana?",
+    "options": ["5", "6", "7", "10"],
+    "correctAnswerIndex": 2,
+    "explanation": "La semana tiene 7 días: Lunes, Martes, Miércoles, Jueves, Viernes, Sábado y Domingo.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["tiempo", "calendario"]
+  },
+  {
+    "id": "k67_4",
+    "prompt": "¿En qué cuento una princesa pierde su zapato de cristal?",
+    "options": ["Caperucita Roja", "La Cenicienta", "Blancanieves", "Rapunzel"],
+    "correctAnswerIndex": 1,
+    "explanation": "Cenicienta pierde su zapatilla de cristal al salir corriendo del baile a medianoche.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["cuentos", "literatura"]
+  },
+  {
+    "id": "k67_5",
+    "prompt": "¿Qué deporte se juega dando patadas a un balón para meter gol?",
+    "options": ["Baloncesto", "Fútbol", "Tenis", "Natación"],
+    "correctAnswerIndex": 1,
+    "explanation": "El fútbol se juega con los pies y el objetivo es meter la pelota en la portería.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["deportes"]
+  },
+  {
+    "id": "k67_6",
+    "prompt": "¿Cómo se llama el muñeco de nieve de la película Frozen?",
+    "options": ["Sven", "Olaf", "Kristoff", "Simba"],
+    "correctAnswerIndex": 1,
+    "explanation": "Olaf es el simpático muñeco de nieve al que le gustan los abrazos calentitos.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["cine", "dibujos"]
+  },
+  {
+    "id": "k67_7",
+    "prompt": "¿Cuál es el océano o mar que baña las playas?",
+    "options": [
+      "Agua dulce",
+      "Agua salada",
+      "Agua de grifo",
+      "Zumo de naranja"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "El agua del mar es salada porque contiene sales minerales disueltas.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7,
+    "tags": ["mar", "naturaleza"]
+  }
+]

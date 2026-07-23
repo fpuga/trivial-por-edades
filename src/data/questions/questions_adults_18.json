@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ad_1",
+    "prompt": "¿En qué año se aprobó la Constitución Española actual?",
+    "options": ["1975", "1978", "1982", "1976"],
+    "correctAnswerIndex": 1,
+    "explanation": "La Constitución Española fue ratificada en referéndum el 6 de diciembre de 1978.",
+    "category": "historia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["historia_espana", "constitucion"]
+  },
+  {
+    "id": "ad_2",
+    "prompt": "¿Quién escribió la obra clásica \"El Quijote\"?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Francisco de Quevedo",
+      "Federico García Lorca"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Miguel de Cervantes Saavedra publicó la primera parte de \"Don Quijote de la Mancha\" en 1605.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["literatura", "espana"]
+  },
+  {
+    "id": "ad_3",
+    "prompt": "¿Cuál es el río más largo de la Península Ibérica?",
+    "options": ["Ebro", "Duero", "Tajo", "Guadalquivir"],
+    "correctAnswerIndex": 2,
+    "explanation": "El río Tajo es el más largo de la Península Ibérica (1.007 km), desembocando en Lisboa.",
+    "category": "geografia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["geografia_espana", "rios"]
+  },
+  {
+    "id": "ad_4",
+    "prompt": "¿Qué científico formuló la Teoría de la Relatividad General?",
+    "options": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Niels Bohr",
+      "Galileo Galilei"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Albert Einstein publicó la Teoría de la Relatividad General en 1915.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["fisica", "ciencia"]
+  },
+  {
+    "id": "ad_5",
+    "prompt": "¿En qué año ganó la Selección Española de Fútbol el Mundial de Sudáfrica?",
+    "options": ["2006", "2008", "2010", "2012"],
+    "correctAnswerIndex": 2,
+    "explanation": "España ganó su primer Mundial de Fútbol el 11 de julio de 2010 gracias al gol de Iniesta.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["deportes", "futbol", "espana"]
+  },
+  {
+    "id": "ad_6",
+    "prompt": "¿Qué director español ganó el Óscar a la mejor película extranjera por \"Todo sobre mi madre\"?",
+    "options": [
+      "Alejandro Amenábar",
+      "Pedro Almodóvar",
+      "Fernando Trueba",
+      "Carlos Saura"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pedro Almodóvar ganó el Óscar a Mejor Película de Habla No Inglesa en el año 2000.",
+    "category": "entretenimiento",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["cine", "espana", "oscars"]
+  },
+  {
+    "id": "ad_7",
+    "prompt": "¿Cuál es el elemento químico con el símbolo \"Au\"?",
+    "options": ["Plata", "Cobre", "Oro", "Aluminio"],
+    "correctAnswerIndex": 2,
+    "explanation": "El símbolo \"Au\" proviene del latín \"aurum\", que significa \"aurora resplandeciente\".",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["quimica", "tabla_periodica"]
+  },
+  {
+    "id": "ad_8",
+    "prompt": "¿En qué museo madrileño se encuentra expuesto el cuadro \"Las Meninas\" de Velázquez?",
+    "options": [
+      "Museo Reina Sofía",
+      "Museo del Prado",
+      "Museo Thyssen-Bornemisza",
+      "Museo Sorolla"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "El Museo del Prado de Madrid alberga \"Las Meninas\", obra maestra de Diego Velázquez pintada en 1656.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["pintura", "museos", "madrid"]
+  },
+  {
+    "id": "ad_9",
+    "prompt": "¿Cuál es el pico más alto de España?",
+    "options": ["Mulhacén", "Aneto", "Teide", "Picos de Europa"],
+    "correctAnswerIndex": 2,
+    "explanation": "El Teide (Tenerife) es el pico más alto de España con 3.715 metros de altitud sobre el nivel del mar.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["geografia_espana", "montanas"]
+  },
+  {
+    "id": "ad_10",
+    "prompt": "¿En qué batalla fue derrotado definitivamente Napoleón Bonaparte en 1815?",
+    "options": [
+      "Batalla de Austerlitz",
+      "Batalla de Waterloo",
+      "Batalla de Trafalgar",
+      "Batalla de Leipzig"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Napoleón fue derrotado por las tropas aliadas dirigidas por el Duque de Wellington en Waterloo.",
+    "category": "historia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["historia_universal", "napoleon"]
+  }
+]
