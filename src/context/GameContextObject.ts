@@ -18,6 +18,7 @@ export interface GameContextType {
   activeQuestion: Question | null;
   winner: Player | null;
   usedQuestionIds: string[];
+  recentCategoryHistory: CategoryId[];
   setTheme: (theme: VisualTheme) => void;
   updateSettings: (newSettings: Partial<GameSettings>) => void;
   addPlayer: (

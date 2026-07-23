@@ -61,6 +61,9 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
   const [activeCategory, setActiveCategory] = useState<CategoryId | null>(null);
   const [activeQuestion, setActiveQuestion] = useState<Question | null>(null);
   const [usedQuestionIds, setUsedQuestionIds] = useState<string[]>([]);
+  const [recentCategoryHistory, setRecentCategoryHistory] = useState<
+    CategoryId[]
+  >([]);
   const [winner, setWinner] = useState<Player | null>(null);
 
   // Sync theme class to document body / root
@@ -144,6 +147,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setActiveCategory(null);
     setActiveQuestion(null);
     setUsedQuestionIds([]);
+    setRecentCategoryHistory([]);
     setWinner(null);
     setStage('category_select');
     return true;
@@ -154,6 +158,8 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     if (!player) return;
 
     setActiveCategory(category);
+    setRecentCategoryHistory((prev) => [...prev, category].slice(-6));
+
     const questionsPool = getQuestionsForPlayerTurn(
       player.age,
       category,
@@ -272,6 +278,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setActiveCategory(null);
     setActiveQuestion(null);
     setUsedQuestionIds([]);
+    setRecentCategoryHistory([]);
     setWinner(null);
     setPlayers((prev) =>
       prev.map((p) => ({
@@ -298,6 +305,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
         activeCategory,
         activeQuestion,
         usedQuestionIds,
+        recentCategoryHistory,
         winner,
         setTheme,
         updateSettings,

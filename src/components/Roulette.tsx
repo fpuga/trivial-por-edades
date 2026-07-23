@@ -1,6 +1,11 @@
 import React, { useState } from 'react';
 import { CATEGORY_LIST } from '../data/categories';
 import type { CategoryId } from '../types/question';
+import { useGame } from '../hooks/useGame';
+import {
+  calculateCategoryWeights,
+  selectWeightedRandomCategory,
+} from '../data/rouletteWeights';
 import { soundManager } from '../utils/audio';
 
 interface RouletteProps {
@@ -12,6 +17,7 @@ export const Roulette: React.FC<RouletteProps> = ({
   onSelectCategory,
   disabled = false,
 }) => {
+  const { activePlayer, recentCategoryHistory } = useGame();
   const [spinning, setSpinning] = useState(false);
   const [rotation, setRotation] = useState(0);
 
@@ -32,9 +38,15 @@ export const Roulette: React.FC<RouletteProps> = ({
       }
     }, 140);
 
-    // Pick random category index
-    const selectedIndex = Math.floor(Math.random() * numSlices);
-    const targetCategory = CATEGORY_LIST[selectedIndex].id;
+    // Calculate category weights considering missing wedges (2.0x boost) and recent history penalties
+    const weights = calculateCategoryWeights(
+      activePlayer,
+      recentCategoryHistory
+    );
+    const targetCategory = selectWeightedRandomCategory(weights);
+    const selectedIndex = CATEGORY_LIST.findIndex(
+      (c) => c.id === targetCategory
+    );
 
     // Calculate rotation angle so target slice lands at top (0 deg)
     const extraSpins = 5 * 360; // 5 full rotations

@@ -1,11 +1,16 @@
 import { render, screen, fireEvent, act } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
+import { GameProvider } from '../context/GameContext';
 import { Roulette } from './Roulette';
 
 describe('Roulette Component (Phase 2)', () => {
   it('renders spin button', () => {
     const handleSelect = vi.fn();
-    render(<Roulette onSelectCategory={handleSelect} />);
+    render(
+      <GameProvider>
+        <Roulette onSelectCategory={handleSelect} />
+      </GameProvider>
+    );
 
     expect(
       screen.getByRole('button', { name: /¡Girar Ruleta!/i })
@@ -15,7 +20,11 @@ describe('Roulette Component (Phase 2)', () => {
   it('handles spin button click', async () => {
     vi.useFakeTimers();
     const handleSelect = vi.fn();
-    render(<Roulette onSelectCategory={handleSelect} />);
+    render(
+      <GameProvider>
+        <Roulette onSelectCategory={handleSelect} />
+      </GameProvider>
+    );
 
     const btn = screen.getByRole('button', { name: /¡Girar Ruleta!/i });
     fireEvent.click(btn);
