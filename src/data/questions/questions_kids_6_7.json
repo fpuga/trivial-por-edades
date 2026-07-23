@@ -8,8 +8,7 @@
     "category": "ciencia",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["naturaleza", "colores"]
+    "maxAge": 7
   },
   {
     "id": "k67_2",
@@ -20,68 +19,7 @@
     "category": "ciencia",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["animales"]
-  },
-  {
-    "id": "k67_3",
-    "prompt": "¿Cuántos días tiene una semana?",
-    "options": ["5", "6", "7", "10"],
-    "correctAnswerIndex": 2,
-    "explanation": "La semana tiene 7 días: Lunes, Martes, Miércoles, Jueves, Viernes, Sábado y Domingo.",
-    "category": "historia",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["tiempo", "calendario"]
-  },
-  {
-    "id": "k67_4",
-    "prompt": "¿En qué cuento una princesa pierde su zapato de cristal?",
-    "options": ["Caperucita Roja", "La Cenicienta", "Blancanieves", "Rapunzel"],
-    "correctAnswerIndex": 1,
-    "explanation": "Cenicienta pierde su zapatilla de cristal al salir corriendo del baile a medianoche.",
-    "category": "arte",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["cuentos", "literatura"]
-  },
-  {
-    "id": "k67_5",
-    "prompt": "¿Qué deporte se juega dando patadas a un balón para meter gol?",
-    "options": ["Baloncesto", "Fútbol", "Tenis", "Natación"],
-    "correctAnswerIndex": 1,
-    "explanation": "El fútbol se juega con los pies y el objetivo es meter la pelota en la portería.",
-    "category": "deportes",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["deportes"]
-  },
-  {
-    "id": "k67_6",
-    "prompt": "¿Cómo se llama el muñeco de nieve de la película Frozen?",
-    "options": ["Sven", "Olaf", "Kristoff", "Simba"],
-    "correctAnswerIndex": 1,
-    "explanation": "Olaf es el simpático muñeco de nieve al que le gustan los abrazos calentitos.",
-    "category": "entretenimiento",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["cine", "dibujos"]
-  },
-  {
-    "id": "k67_7",
-    "prompt": "¿De qué color es el agua del mar?",
-    "options": ["Amarilla", "Azul", "Roja", "Verde fosforito"],
-    "correctAnswerIndex": 1,
-    "explanation": "El agua del mar se ve azul al reflejar la luz del cielo.",
-    "category": "geografia",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["mar", "naturaleza"]
+    "maxAge": 7
   },
   {
     "id": "k67_8",
@@ -92,68 +30,18 @@
     "category": "ciencia",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["animales"]
-  },
-  {
-    "id": "k67_9",
-    "prompt": "¿Qué estación del año viene después del invierno y nacen las flores?",
-    "options": ["Verano", "Otoño", "Primavera", "Invierno"],
-    "correctAnswerIndex": 2,
-    "explanation": "En primavera hace más calorcito y las plantas se llenan de flores multicolores.",
-    "category": "geografia",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["estaciones"]
+    "maxAge": 7
   },
   {
     "id": "k67_10",
-    "prompt": "¿Cuál es la fruta roja por fuera y con pepitas negras en su cáscara verde?",
+    "prompt": "¿Cuál es la fruta roja por fuera y verde por fuera muy veraniega?",
     "options": ["Plátano", "Sandía", "Manzana", "Naranja"],
     "correctAnswerIndex": 1,
     "explanation": "La sandía es una fruta fresquita de verano muy sabrosa.",
     "category": "ciencia",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["alimentos"]
-  },
-  {
-    "id": "k67_11",
-    "prompt": "¿Qué personaje lleva una caperuza roja y lleva comida a su abuelita?",
-    "options": ["Blancanieves", "Caperucita Roja", "Pinocho", "Peter Pan"],
-    "correctAnswerIndex": 1,
-    "explanation": "Caperucita Roja lleva una cesta con pastelitos a casa de su abuela.",
-    "category": "arte",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["cuentos"]
-  },
-  {
-    "id": "k67_12",
-    "prompt": "¿En qué deporte se usan raquetas para golpear una pelota amarilla?",
-    "options": ["Natación", "Tenis", "Fútbol", "Atletismo"],
-    "correctAnswerIndex": 1,
-    "explanation": "En tenis dos jugadores golpean la pelota por encima de una red.",
-    "category": "deportes",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["deportes"]
-  },
-  {
-    "id": "k67_13",
-    "prompt": "¿Cómo se llama el ratón famoso que es amigo de Donald y Goofy?",
-    "options": ["Mickey Mouse", "Buggs Bunny", "Tom", "Bob Esponja"],
-    "correctAnswerIndex": 0,
-    "explanation": "Mickey Mouse lleva pantalones rojos y grandes guantes blancos.",
-    "category": "entretenimiento",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["dibujos"]
+    "maxAge": 7
   },
   {
     "id": "k67_14",
@@ -164,32 +52,7 @@
     "category": "ciencia",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["granja"]
-  },
-  {
-    "id": "k67_15",
-    "prompt": "¿Qué instrumento de música tiene teclas blancas y negras?",
-    "options": ["Tambor", "Piano", "Guitarra", "Flauta"],
-    "correctAnswerIndex": 1,
-    "explanation": "El piano suena al presionar sus teclas con los dedos.",
-    "category": "arte",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["música"]
-  },
-  {
-    "id": "k67_16",
-    "prompt": "¿En qué medio de transporte viajas sobre raíles de tren?",
-    "options": ["Barco", "Tren", "Avión", "Coche"],
-    "correctAnswerIndex": 1,
-    "explanation": "Los trenes circulan sobre las vías del ferrocarril.",
-    "category": "geografia",
-    "difficulty": "facil",
-    "minAge": 6,
-    "maxAge": 7,
-    "tags": ["transporte"]
+    "maxAge": 7
   },
   {
     "id": "k67_17",
@@ -200,32 +63,538 @@
     "category": "ciencia",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["espacio"]
+    "maxAge": 7
   },
   {
-    "id": "k67_18",
-    "prompt": "¿Qué personaje le crece la nariz cuando dice una mentira?",
-    "options": ["Pinocho", "Aladdín", "Dumbo", "Simba"],
+    "id": "k67_21",
+    "prompt": "¿Qué parte de la planta está debajo de la tierra y absorbe agua?",
+    "options": ["Flor", "Hoja", "Raíz", "Fruto"],
+    "correctAnswerIndex": 2,
+    "explanation": "La raíz sujeta la planta al suelo y absorbe el agua y nutrientes.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_22",
+    "prompt": "¿En qué se convierte un gusano de seda tras hacer su capullo?",
+    "options": ["Abeja", "Mariposa", "Mosca", "Caracol"],
+    "correctAnswerIndex": 1,
+    "explanation": "Las orugas hacen la metamorfosis para convertirse en hermosas mariposas.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_23",
+    "prompt": "¿Qué líquido blanco bebemos para fortalecer los huesos?",
+    "options": ["Zumo", "Leche", "Refresco", "Aceite"],
+    "correctAnswerIndex": 1,
+    "explanation": "La leche contiene mucho calcio, necesario para unos huesos fuertes.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_24",
+    "prompt": "¿Qué animal tiene el cuello larguísimo para comer hojas altas?",
+    "options": ["Elefante", "Jirafa", "Cebra", "León"],
+    "correctAnswerIndex": 1,
+    "explanation": "La jirafa es el animal terrestre más alto gracias a su largo cuello.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_7",
+    "prompt": "¿De qué color se ve el agua del mar en la playa?",
+    "options": ["Amarilla", "Azul", "Roja", "Verde fosforito"],
+    "correctAnswerIndex": 1,
+    "explanation": "El agua del mar refleja el color azul del cielo.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_9",
+    "prompt": "¿Qué estación del año viene después del invierno y nacen las flores?",
+    "options": ["Verano", "Otoño", "Primavera", "Invierno"],
+    "correctAnswerIndex": 2,
+    "explanation": "En primavera nace mucha vegetación y flores en los campos.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_16",
+    "prompt": "¿En qué medio de transporte viajas sobre raíles de tren?",
+    "options": ["Barco", "Tren", "Avión", "Coche"],
+    "correctAnswerIndex": 1,
+    "explanation": "Los trenes circulan sobre las vías del ferrocarril.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_25",
+    "prompt": "¿Qué cae del cielo en invierno en forma de copos blancos y fríos?",
+    "options": ["Lluvia", "Nieve", "Viento", "Arena"],
+    "correctAnswerIndex": 1,
+    "explanation": "La nieve se forma cuando el agua se congela en las nubes altas.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_26",
+    "prompt": "¿En qué elemento vuela un pájaro o un avión?",
+    "options": ["En el agua", "En la tierra", "En el aire", "En el fuego"],
+    "correctAnswerIndex": 2,
+    "explanation": "Las aves y los aviones se desplazan volando por la atmósfera de aire.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_27",
+    "prompt": "¿Cómo se llama la gran masa de agua salada que rodea los continentes?",
+    "options": ["Río", "Lago", "Océano o Mar", "Piscina"],
+    "correctAnswerIndex": 2,
+    "explanation": "Los mares y océanos cubren más del 70% de la superficie terrestre.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_28",
+    "prompt": "¿Qué montaña saca fuego, humo y lava ardiente?",
+    "options": ["Volcán", "Valle", "Desierto", "Isla"],
     "correctAnswerIndex": 0,
-    "explanation": "Al muñeco de madera Pinocho le crece la nariz cada vez que miente.",
+    "explanation": "Los volcanes expulsan magma y lava caliente desde el interior de la Tierra.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_29",
+    "prompt": "¿Cómo se llama un lugar lleno de árboles y vegetación donde viven muchos animales?",
+    "options": ["Desierto", "Bosque", "Playa", "Ciudad"],
+    "correctAnswerIndex": 1,
+    "explanation": "Los bosques son hábitats naturales llenos de pinos, robles y fauna.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_30",
+    "prompt": "¿Qué lugar está rodeado por agua por todas partes?",
+    "options": ["Montaña", "Isla", "Desierto", "Carretera"],
+    "correctAnswerIndex": 1,
+    "explanation": "Una isla es una porción de tierra rodeada de agua.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_31",
+    "prompt": "¿Qué cae del cielo cuando llueve muy fuerte?",
+    "options": ["Gotas de agua", "Caramelos", "Piedras", "Hojas"],
+    "correctAnswerIndex": 0,
+    "explanation": "La lluvia son gotas de agua que caen de las nubes.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_3",
+    "prompt": "¿Cuántos días tiene una semana?",
+    "options": ["5", "6", "7", "10"],
+    "correctAnswerIndex": 2,
+    "explanation": "La semana tiene 7 días.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_32",
+    "prompt": "¿Qué animales gigantescos habitaron la Tierra hace millones de años?",
+    "options": ["Dinosaurios", "Dragones", "Unicornios", "Mamuts de peluche"],
+    "correctAnswerIndex": 0,
+    "explanation": "Los dinosaurios dominaron el planeta hasta su extinción hace 66 millones de años.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_33",
+    "prompt": "¿Qué llevaban en la cabeza los reyes y reinas en los castillos medievales?",
+    "options": ["Gorras", "Coronas", "Cascos de moto", "Sombreros de paja"],
+    "correctAnswerIndex": 1,
+    "explanation": "Las coronas de oro y joyas eran el símbolo de la realeza.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_34",
+    "prompt": "¿Cómo se llamaban los guerreros que vestían armaduras de metal e iban a caballo?",
+    "options": ["Piratas", "Caballeros", "Astronautas", "Bomberos"],
+    "correctAnswerIndex": 1,
+    "explanation": "Los caballeros medievales protegían los reinos y vestían armaduras de acero.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_35",
+    "prompt": "¿Qué navegantes llevaban parches en el ojo y viajaban en barcos con bandera negra?",
+    "options": ["Astronautas", "Piratas", "Polocías", "Médicos"],
+    "correctAnswerIndex": 1,
+    "explanation": "Los relatos de piratas cuentan aventuras en busca de tesoros escondidos.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_36",
+    "prompt": "¿Qué utilizaban las personas antiguas para iluminarse antes de inventarse la luz eléctrica?",
+    "options": ["Velas y antorchas", "Móviles", "Televisores", "Linternas LED"],
+    "correctAnswerIndex": 0,
+    "explanation": "Antiguamente la gente iluminaba las casas con fuego, velas y candiles de aceite.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_37",
+    "prompt": "¿Qué grandiosas pirámides construyeron los antiguos faraones?",
+    "options": [
+      "Pirámides de Egipto",
+      "Estatua de la Libertad",
+      "Torre Eiffel",
+      "Big Ben"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Los antiguos egipcios construyeron majestuosas pirámides como tumbas de sus faraones.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_38",
+    "prompt": "¿Qué gran invento con ruedas giratorias permitió mover carros fácilmente?",
+    "options": ["La rueda", "El teléfono", "La ordenador", "El avión"],
+    "correctAnswerIndex": 0,
+    "explanation": "La invención de la rueda facilitó enormemente el transporte de cargas pesadas.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_39",
+    "prompt": "¿Cómo se llaman los dibujos en piedra que hacían las personas en las cuevas prehistóricas?",
+    "options": ["Pinturas rupestres", "Graffitis", "Cómics", "Fotografías"],
+    "correctAnswerIndex": 0,
+    "explanation": "Las pinturas rupestres representan bisontes y cazadores pintados en las paredes de cuevas.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_40",
+    "prompt": "¿Dónde vivían los reyes y princesas en la época medieval?",
+    "options": [
+      "En un rascacielos",
+      "En un castillo",
+      "En una choza de paja",
+      "En un submarino"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Los castillos medievales eran fortalezas de piedra rodeadas de murallas y fosos.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_4",
+    "prompt": "¿En qué cuento una princesa pierde su zapato de cristal?",
+    "options": ["Caperucita", "La Cenicienta", "Blancanieves", "Rapunzel"],
+    "correctAnswerIndex": 1,
+    "explanation": "Cenicienta pierde su zapatilla al dar las doce en el baile.",
     "category": "arte",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["cuentos"]
+    "maxAge": 7
   },
   {
-    "id": "k67_19",
-    "prompt": "¿En qué deporte hay que encestar el balón en un aro elevado?",
-    "options": ["Fútbol", "Baloncesto", "Tenis", "Natación"],
+    "id": "k67_11",
+    "prompt": "¿Qué personaje lleva una caperuza roja?",
+    "options": ["Blancanieves", "Caperucita Roja", "Pinocho", "Peter Pan"],
     "correctAnswerIndex": 1,
-    "explanation": "El baloncesto consiste en encestar la pelota en la canasta.",
+    "explanation": "Caperucita lleva pastelitos en su cesta a la abuelita.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_15",
+    "prompt": "¿Qué instrumento tiene teclas blancas y negras?",
+    "options": ["Tambor", "Piano", "Guitarra", "Flauta"],
+    "correctAnswerIndex": 1,
+    "explanation": "El piano produce música al pulsar sus teclas.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_18",
+    "prompt": "¿A qué personaje de madera le crece la nariz si miente?",
+    "options": ["Pinocho", "Aladdín", "Dumbo", "Simba"],
+    "correctAnswerIndex": 0,
+    "explanation": "Pinocho aprende a ser sincero a lo largo de su cuento.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_41",
+    "prompt": "¿Qué herramienta usan los pintores para poner pintura en el lienzo?",
+    "options": ["Pincel", "Tijeras", "Martillo", "Cuchara"],
+    "correctAnswerIndex": 0,
+    "explanation": "El pincel permite trazar pinceladas de colores en los cuadros.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_42",
+    "prompt": "¿Qué mezcla de dos colores da el color verde?",
+    "options": [
+      "Rojo y Blanco",
+      "Azul y Amarillo",
+      "Negro y Azul",
+      "Rosa y Morado"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Al mezclar el color primario azul con el amarillo obtenemos el verde.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_43",
+    "prompt": "¿Qué instrumento musical de cuerda se toca rascando sus 6 cuerdas?",
+    "options": ["Guitarra", "Tambor", "Trompeta", "Flauta"],
+    "correctAnswerIndex": 0,
+    "explanation": "La guitarra española tiene 6 cuerdas que vibran produciendo bellos sonidos.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_44",
+    "prompt": "¿Qué personaje tiene los cabellos dorados muy largos en una torre?",
+    "options": ["Rapunzel", "Cenicienta", "Sirenita", "Bella"],
+    "correctAnswerIndex": 0,
+    "explanation": "Rapunzel deja caer su larguísima melena dorada por la ventana de la torre.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_45",
+    "prompt": "¿Qué tipo de arte consiste en moldear figuras con plastilina o barro?",
+    "options": ["Escultura", "Cine", "Poesía", "Música"],
+    "correctAnswerIndex": 0,
+    "explanation": "La escultura permite modelar formas en tres dimensiones.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_46",
+    "prompt": "¿Cómo se llama el cuento del patito que era diferente y se convirtió en cisne?",
+    "options": [
+      "El patito feo",
+      "El gato con botas",
+      "Los tres cerditos",
+      "Hansel y Gretel"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "El patito feo descubre con alegría que en realidad es un hermoso cisne.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_5",
+    "prompt": "¿Qué deporte se juega dando patadas a un balón para meter gol?",
+    "options": ["Baloncesto", "Fútbol", "Tenis", "Natación"],
+    "correctAnswerIndex": 1,
+    "explanation": "El fútbol se juega con los pies.",
     "category": "deportes",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["deportes"]
+    "maxAge": 7
+  },
+  {
+    "id": "k67_12",
+    "prompt": "¿En qué deporte se usan raquetas para golpear una pelota amarilla?",
+    "options": ["Natación", "Tenis", "Fútbol", "Atletismo"],
+    "correctAnswerIndex": 1,
+    "explanation": "El tenis se juega en pista con raquetas.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_19",
+    "prompt": "¿En qué deporte hay que encestar el balón en un aro?",
+    "options": ["Fútbol", "Baloncesto", "Tenis", "Natación"],
+    "correctAnswerIndex": 1,
+    "explanation": "En baloncesto encestar da puntos.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_47",
+    "prompt": "¿Qué deporte consiste en desplazarse en el agua moviendo brazos y piernas?",
+    "options": ["Natación", "Ciclismo", "Judo", "Gimnasia"],
+    "correctAnswerIndex": 0,
+    "explanation": "La natación es un deporte acuático muy completo e higiénico.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_48",
+    "prompt": "¿Qué deporte se practica montando en bicicleta?",
+    "options": ["Ciclismo", "Voleibol", "Esquí", "Skate"],
+    "correctAnswerIndex": 0,
+    "explanation": "El ciclismo se realiza sobre dos ruedas a pedales.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_49",
+    "prompt": "¿En qué deporte de invierno nos deslizamos sobre la nieve con tablas fijadas a las botas?",
+    "options": ["Esquí", "Fútbol", "Pádel", "Balonmano"],
+    "correctAnswerIndex": 0,
+    "explanation": "El esquí permite deslizarse velozmente por la nieve de la montaña.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_50",
+    "prompt": "¿Qué objeto se entrega al ganador de una gran competición deportiva?",
+    "options": ["Una medalla o trofeo", "Un libro", "Una manzana", "Un lápiz"],
+    "correctAnswerIndex": 0,
+    "explanation": "Los ganadores reciben medallas de oro, plata o bronce en el podio.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_51",
+    "prompt": "¿Qué ropa llevamos para nadar en la piscina?",
+    "options": [
+      "Bañador",
+      "Abrigo",
+      "Zapatillas de deporte",
+      "Pantalón vaquero"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Usamos bañador y gorro para nadar en la piscina.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_52",
+    "prompt": "¿Qué prenda de seguridad debemos ponernos SIEMPRE al andar en bici?",
+    "options": ["Casco", "Bufanda", "Guantes de cocina", "Gafas de sol"],
+    "correctAnswerIndex": 0,
+    "explanation": "El casco protege la cabeza de posibles caídas.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_53",
+    "prompt": "¿Cuántos jugadores forman un equipo de fútbol en el campo?",
+    "options": ["11", "5", "2", "20"],
+    "correctAnswerIndex": 0,
+    "explanation": "Cada equipo de fútbol juega con 11 futbolistas sobre el césped.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_6",
+    "prompt": "¿Cómo se llama el muñeco de nieve de Frozen?",
+    "options": ["Sven", "Olaf", "Kristoff", "Simba"],
+    "correctAnswerIndex": 1,
+    "explanation": "Olaf ama los abrazos calentitos.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_13",
+    "prompt": "¿Cómo se llama el ratón famoso amigo de Donald?",
+    "options": ["Mickey Mouse", "Buggs Bunny", "Tom", "Bob Esponja"],
+    "correctAnswerIndex": 0,
+    "explanation": "Mickey Mouse es el ratón más icónico.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
   },
   {
     "id": "k67_20",
@@ -237,11 +606,92 @@
       "En un barco"
     ],
     "correctAnswerIndex": 1,
-    "explanation": "Bob Esponja vive en una piña en Fondo de Bikini.",
+    "explanation": "Bob Esponja vive en una piña.",
     "category": "entretenimiento",
     "difficulty": "facil",
     "minAge": 6,
-    "maxAge": 7,
-    "tags": ["dibujos"]
+    "maxAge": 7
+  },
+  {
+    "id": "k67_54",
+    "prompt": "¿Cómo se llama el cerdito rosa amigo de Peppa Pig?",
+    "options": ["George", "Pedro", "Danny", "Richard"],
+    "correctAnswerIndex": 0,
+    "explanation": "George Pig es el hermanito pequeño de Peppa y le encantan los dinosaurios.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_55",
+    "prompt": "¿Qué superhéroe se viste de rojo y azul y lanza redes de araña?",
+    "options": ["Batman", "Spiderman", "Superman", "Hulk"],
+    "correctAnswerIndex": 1,
+    "explanation": "Spiderman trepa por las paredes y lanza telarañas para salvar la ciudad.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_56",
+    "prompt": "¿Cómo se llama la patrulla canina liderada por el niño Ryder?",
+    "options": [
+      "PAW Patrol (Patrulla Canina)",
+      "Pokemon",
+      "Los Vengadores",
+      "Superthings"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "La Patrulla Canina cuenta con cachorros como Chase, Marshall y Skye.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_57",
+    "prompt": "¿Cómo se llama el perro azul que vive grandes aventuras de juego con su hermana Bingo?",
+    "options": ["Bluey", "Pocoyó", "Pluto", "Snoopy"],
+    "correctAnswerIndex": 0,
+    "explanation": "Bluey es una perrita de 6 años llena de imaginación.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_58",
+    "prompt": "¿Qué fontanero con bigote y gorra roja rescata a la Princesa Peach en los videojuegos?",
+    "options": ["Mario", "Luigi", "Sonic", "Pikachu"],
+    "correctAnswerIndex": 0,
+    "explanation": "Super Mario es el célebre fontanero de Nintendo.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_59",
+    "prompt": "¿Qué simpático ratón amarillo lanza rayos eléctricos en Pokémon?",
+    "options": ["Charmander", "Pikachu", "Bulbasaur", "Squirtle"],
+    "correctAnswerIndex": 1,
+    "explanation": "Pikachu es el pokémon de tipo eléctrico más popular de Ash Ketchum.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
+  },
+  {
+    "id": "k67_60",
+    "prompt": "¿Cómo se llama la reina de las nieves con poderes helados en Frozen?",
+    "options": ["Elsa", "Anna", "Ariel", "Bella"],
+    "correctAnswerIndex": 0,
+    "explanation": "Elsa canta la famosa canción 'Suéltalo' mientras crea su palacio de hielo.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 6,
+    "maxAge": 7
   }
 ]
