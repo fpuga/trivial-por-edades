@@ -793,5 +793,800 @@
     "difficulty": "facil",
     "minAge": 18,
     "maxAge": 99
+  },
+  {
+    "id": "ad18_61",
+    "prompt": "¿Qué ley física establece que la materia ni se crea ni se destruye, solo se transforma?",
+    "options": [
+      "Ley de Conservación de la Masa",
+      "Primera Ley de Newton",
+      "Ley de Ohm",
+      "Principio de Arquímedes"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Formulada por Antoine Lavoisier en el siglo XVIII.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_62",
+    "prompt": "¿Qué molécula con forma de doble hélice contiene la información genética de los seres vivos?",
+    "options": ["ARN", "ADN", "Proteína", "Glucosa"],
+    "correctAnswerIndex": 1,
+    "explanation": "El Ácido Desoxirribonucleico (ADN) fue descubierto por Watson, Crick y Franklin.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_63",
+    "prompt": "¿Qué planeta del Sistema Solar posee el volcán más alto conocido (Monte Olimpo)?",
+    "options": ["Venus", "Marte", "Júpiter", "Mercurio"],
+    "correctAnswerIndex": 1,
+    "explanation": "El Monte Olimpo en Marte mide casi 22 kilómetros de altura.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_64",
+    "prompt": "¿Qué nombre recibe el proceso celular por el cual una célula se divide produciendo dos células hijas idénticas?",
+    "options": ["Mitosis", "Meiosis", "Apoptosis", "Fagocitosis"],
+    "correctAnswerIndex": 0,
+    "explanation": "La mitosis permite el crecimiento y regeneración de tejidos.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_65",
+    "prompt": "¿Qué número químico asignado al carbono en la tabla periódica corresponde a sus protones?",
+    "options": ["6", "12", "8", "14"],
+    "correctAnswerIndex": 0,
+    "explanation": "El carbono tiene número atómico Z=6.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_66",
+    "prompt": "¿Qué efecto físico explica la aparente variación de frecuencia de una onda sonora emitida por un objeto en movimiento (ej. sirena ambulancia)?",
+    "options": [
+      "Efecto Doppler",
+      "Efecto Fotoeléctrico",
+      "Efecto Venturi",
+      "Efecto Joule"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "El Efecto Doppler fue descrito por Christian Andreas Doppler en 1842.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_67",
+    "prompt": "¿Cuál es la unidad del Sistema Internacional empleada para medir la fuerza?",
+    "options": ["Joule", "Newton", "Pascal", "Watt"],
+    "correctAnswerIndex": 1,
+    "explanation": "Un Newton (N) equivale a 1 kg·m/s².",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_68",
+    "prompt": "¿Qué célebre astrónomo polaco propuso el modelo heliocéntrico del universo en el siglo XVI?",
+    "options": [
+      "Nicolás Copérnico",
+      "Johannes Kepler",
+      "Tycho Brahe",
+      "Galileo Galilei"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Copérnico demostró que los planetas giran alrededor del Sol.",
+    "category": "ciencia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_69",
+    "prompt": "¿Qué científico acuñó la célebre frase 'Eppur si muove' (Y sin embargo se mueve)?",
+    "options": [
+      "Galileo Galilei",
+      "Giordano Bruno",
+      "Isaac Newton",
+      "Descartes"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Atribuida a Galileo tras abjurar de su teoría heliocéntrica ante la Inquisición.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_70",
+    "prompt": "¿Qué tipo de enlace químico se forma cuando dos átomos comparten uno o más pares de electrones?",
+    "options": [
+      "Enlace Covalente",
+      "Enlace Iónico",
+      "Enlace Metálico",
+      "Puente de Hidrógeno"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "El enlace covalente predomina en las moléculas orgánicas.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_71",
+    "prompt": "¿Cuál es el lago navegable más alto del mundo situado entre Perú y Bolivia?",
+    "options": [
+      "Lago Titicaca",
+      "Lago Baikal",
+      "Lago Victoria",
+      "Lago Superior"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "El Titicaca se encuentra a 3.812 metros sobre el nivel del mar.",
+    "category": "geografia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_72",
+    "prompt": "¿Cuál es la capital del estado de Suiza?",
+    "options": ["Ginebra", "Zúrich", "Berna", "Basilea"],
+    "correctAnswerIndex": 2,
+    "explanation": "Berna es la sede del gobierno federal suizo.",
+    "category": "geografia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_73",
+    "prompt": "¿En qué océano se encuentra la Fosa de las Marianas, el punto más profundo de la Tierra?",
+    "options": [
+      "Océano Pacífico",
+      "Océano Atlántico",
+      "Océano Índico",
+      "Océano Ártico"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "El Abismo de Challenger en las Marianas supera los 10.900 metros de profundidad.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_74",
+    "prompt": "¿Qué río atraviesa la ciudad de El Cairo antes de desembocar en el mar Mediterráneo?",
+    "options": ["Río Nilo", "Río Congo", "Río Níger", "Río Zaire"],
+    "correctAnswerIndex": 0,
+    "explanation": "El Nilo es una arteria vital para la historia y economía de Egipto.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_75",
+    "prompt": "¿Qué país insular de Asia tiene Tokio como su deslumbrante capital?",
+    "options": ["Corea del Sur", "Japón", "Filipinas", "Tailandia"],
+    "correctAnswerIndex": 1,
+    "explanation": "El área metropolitana de Tokio supera los 37 millones de habitantes.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_76",
+    "prompt": "¿Qué volcán italiano sepultó las antiguas ciudades de Pompeya y Herculano en el año 79 d.C.?",
+    "options": ["Monte Vesubio", "Etna", "Estrómboli", "Santorini"],
+    "correctAnswerIndex": 0,
+    "explanation": "La erupción del Vesubio preservó Pompeya bajo metros de ceniza volcánica.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_77",
+    "prompt": "¿Cuál es la isla más grande del mundo no considerada continente?",
+    "options": ["Groenlandia", "Madagascar", "Borneo", "Nueva Guinea"],
+    "correctAnswerIndex": 0,
+    "explanation": "Groenlandia cuenta con más de 2,1 millones de km² de territorio.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_78",
+    "prompt": "¿En qué país transcurre íntegramente la célebre ruta del Camino de Santiago marítimo o terrestre?",
+    "options": ["Francia", "España", "Portugal", "Italia"],
+    "correctAnswerIndex": 1,
+    "explanation": "El Camino de Santiago culmina en la Catedral de Santiago de Compostela en Galicia.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_79",
+    "prompt": "¿Qué mar interior rodeado por Europa, África y Asia baña las costas del sur de España?",
+    "options": [
+      "Mar Mediterráneo",
+      "Mar Negro",
+      "Mar Báltico",
+      "Mar del Norte"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "El Mediterráneo ha sido la cuna cultural de numerosas civilizaciones.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_80",
+    "prompt": "¿Cuál es la capital del Reino de los Países Bajos?",
+    "options": ["La Haya", "Ámsterdam", "Róterdam", "Utrecht"],
+    "correctAnswerIndex": 1,
+    "explanation": "Ámsterdam es la capital constitucional de los Países Bajos.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_81",
+    "prompt": "¿En qué año dio comienzo la Primera Guerra Mundial?",
+    "options": ["1914", "1918", "1939", "1905"],
+    "correctAnswerIndex": 0,
+    "explanation": "Se inició en 1914 tras el asesinato del archiduque Francisco Fernando de Austria.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_82",
+    "prompt": "¿Qué acontecimiento histórico provocó la Revolución Francesa en 1789?",
+    "options": [
+      "Toma de la Bastilla",
+      "Batalla de Waterloo",
+      "Coronación de Napoleón",
+      "Pacto de Versalles"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "La toma de la prisión de la Bastilla el 14 de julio de 1789 simbolizó la caída del absolutismo.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_83",
+    "prompt": "¿Qué célebre líder pacifista indio encabezó la lucha no violenta por la independencia de la India?",
+    "options": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Indira Gandhi",
+      "Subhas Chandra Bose"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gandhi promovió la desobediencia civil pacífica frente al Imperio Británico.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_84",
+    "prompt": "¿En qué año desembarcaron las tropas aliadas en las playas de Normandía (Día D)?",
+    "options": ["1944", "1942", "1945", "1940"],
+    "correctAnswerIndex": 0,
+    "explanation": "El desembarco de Normandía tuvo lugar el 6 de junio de 1944.",
+    "category": "historia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_85",
+    "prompt": "¿Qué general cartaginés cruzó los Alpes con elefantes para atacar a Roma en la Segunda Guerra Púnica?",
+    "options": ["Aníbal Barca", "Amílcar Barca", "Asdrúbal", "Escipión"],
+    "correctAnswerIndex": 0,
+    "explanation": "Aníbal realizó una legendaria hazaña militar cruzando los Alpes en el 218 a.C.",
+    "category": "historia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_86",
+    "prompt": "¿En qué año se firmó el Tratado de Versalles que puso fin a la Primera Guerra Mundial?",
+    "options": ["1919", "1914", "1923", "1930"],
+    "correctAnswerIndex": 0,
+    "explanation": "Fue firmado el 28 de junio de 1919 en la Galería de los Espejos de Versalles.",
+    "category": "historia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_87",
+    "prompt": "¿Quién fue el célebre dictador romano asesinado en los Ius de Marzo del 44 a.C.?",
+    "options": ["Julio César", "César Augusto", "Marco Antonio", "Sila"],
+    "correctAnswerIndex": 0,
+    "explanation": "Julio César fue apuñalado en el Senado por una conspiración liderada por Bruto y Casio.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_88",
+    "prompt": "¿Qué reina gobernó el Imperio Británico durante 63 años en el siglo XIX dando nombre a una era?",
+    "options": [
+      "Reina Victoria",
+      "Isabel I",
+      "Ana de Gran Bretaña",
+      "María Estuardo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "La Era Victoriana se caracterizó por la expansión industrial y colonial británica.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_89",
+    "prompt": "¿Qué presidente de los Estados Unidos proclamó la emancipación de los esclavos en 1863?",
+    "options": [
+      "Abraham Lincoln",
+      "George Washington",
+      "Thomas Jefferson",
+      "Ulysses S. Grant"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Abraham Lincoln lideró la Unión durante la Guerra de Secesión norteamericana.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_90",
+    "prompt": "¿En qué siglo se produjo el descubrimiento de América por la expedición castellana?",
+    "options": ["Siglo XV (1492)", "Siglo XVI", "Siglo XIV", "Siglo XVII"],
+    "correctAnswerIndex": 0,
+    "explanation": "El 12 de octubre de 1492 Colón desembarcó en la isla de Guanahani.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_91",
+    "prompt": "¿Qué movimiento literario y artístico abanderó Salvador Dalí con obras como 'La persistencia de la memoria'?",
+    "options": ["Surrealismo", "Cubismo", "Fauvismo", "Realismo"],
+    "correctAnswerIndex": 0,
+    "explanation": "Dalí plasmó el mundo de los sueños y los relojes blandos surrealistas.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_92",
+    "prompt": "¿Quién compuso las famosas obras maestras de violín 'Las cuatro estaciones'?",
+    "options": ["Antonio Vivaldi", "Johann Sebastian Bach", "Mozart", "Handel"],
+    "correctAnswerIndex": 0,
+    "explanation": "Vivaldi publicó estos 4 conciertos para violín en 1725.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_93",
+    "prompt": "¿Qué arquitecto modernista concibió la Casa Batlló y el Park Güell en Barcelona?",
+    "options": [
+      "Antoni Gaudí",
+      "Enric Sagnier",
+      "Josep Puig i Cadafalch",
+      "Ildefons Cerdà"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gaudí integró formas orgánicas inspiradas en la naturaleza.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_94",
+    "prompt": "¿Quién pintó el célebre cuadro 'La noche estrellada' desde un asilo en Saint-Rémy?",
+    "options": [
+      "Vincent van Gogh",
+      "Paul Gauguin",
+      "Henri de Toulouse-Lautrec",
+      "Edvard Munch"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Van Gogh pintó este lienzo posimpresionista en 1889.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_95",
+    "prompt": "¿Quién escribió el célebre drama romántico 'Don Juan Tenorio'?",
+    "options": ["José Zorrilla", "Tirso de Molina", "Lord Byron", "Molière"],
+    "correctAnswerIndex": 0,
+    "explanation": "Zorrilla estrenó su versión de Don Juan en 1844.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_96",
+    "prompt": "¿Qué pintor impresionista de origen español pintó 'El quitasol' y la serie de Pinturas Negras?",
+    "options": [
+      "Francisco de Goya",
+      "Joaquín Sorolla",
+      "Julio Romero de Torres",
+      "Bartolomé Esteban Murillo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Goya transitó desde el rococó jovial hasta el expresionismo sombrío.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_97",
+    "prompt": "¿Quién escribió el clásico drama 'La casa de Bernarda Alba'?",
+    "options": [
+      "Federico García Lorca",
+      "Miguel Hernández",
+      "Ramón del Valle-Inclán",
+      "Camilo José Cela"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lorca concluyó la obra en 1936 representando el luto riguroso.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_98",
+    "prompt": "¿Qué pintor renacentista italiano pintó la obra 'El nacimiento de Venus'?",
+    "options": ["Sandro Botticelli", "Tiziano", "Rafael Sanzio", "Caravaggio"],
+    "correctAnswerIndex": 0,
+    "explanation": "Botticelli realizó este lienzo icónico conservado en la Galería Uffizi.",
+    "category": "arte",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_99",
+    "prompt": "¿Qué célebre ópera de Bizet transcurre en la Sevilla del siglo XIX con una gitana cigarrera?",
+    "options": [
+      "Carmen",
+      "La Traviata",
+      "El barbero de Sevilla",
+      "Don Giovanni"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Georges Bizet estrenó Carmen en París en 1875.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_100",
+    "prompt": "¿Qué filósofo griego escribió 'La República' y enseñó en la Academia de Atenas?",
+    "options": ["Platón", "Aristóteles", "Sócrates", "Epicuro"],
+    "correctAnswerIndex": 0,
+    "explanation": "Platón expuso su teoría de las Ideas y el mito de la caverna.",
+    "category": "arte",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_101",
+    "prompt": "¿Qué selección de fútbol ganó la Eurocopa celebrada en 2008, 2012 y 2024?",
+    "options": ["España", "Alemania", "Francia", "Italia"],
+    "correctAnswerIndex": 0,
+    "explanation": "España ostenta 4 títulos de Eurocopa (1964, 2008, 2012, 2024).",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_102",
+    "prompt": "¿En qué torneo de Grand Slam de tenis se juega obligatoriamente sobre césped natural vestidor de blanco?",
+    "options": ["Wimbledon", "Roland Garros", "US Open", "Open de Australia"],
+    "correctAnswerIndex": 0,
+    "explanation": "Wimbledon exige indumentaria blanca tradicional a sus competidores en Londres.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_103",
+    "prompt": "¿Quién fue el célebre boxeador estadounidense considerado 'El Más Grande' (The Greatest)?",
+    "options": ["Muhammad Ali", "Mike Tyson", "Joe Frazier", "George Foreman"],
+    "correctAnswerIndex": 0,
+    "explanation": "Muhammad Ali fue icono mundial del boxeo y los derechos civiles.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_104",
+    "prompt": "¿Qué equipo de baloncesto de la NBA lideró Michael Jordan ganando 6 anillos en los noventa?",
+    "options": [
+      "Chicago Bulls",
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Golden State Warriors"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jordan logró dos 'three-peats' épicos con los Chicago Bulls.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_105",
+    "prompt": "¿Qué nadador estadounidense ostenta el récord absoluto de 28 medallas olímpicas (23 de oro)?",
+    "options": ["Michael Phelps", "Ian Thorpe", "Mark Spitz", "Ryan Lochte"],
+    "correctAnswerIndex": 0,
+    "explanation": "Phelps es el deportista olímpico más laureado de todos los tiempos.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_106",
+    "prompt": "¿En qué país se celebró la Copa Mundial de Fútbol de 1970 donde Brasil ganó con Pelé?",
+    "options": ["México", "Chile", "Inglaterra", "Argentina"],
+    "correctAnswerIndex": 0,
+    "explanation": "México 1970 consagró a la mítica selección brasileña tricampeona.",
+    "category": "deportes",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_107",
+    "prompt": "¿Qué ciclista español ganó 5 Tours de Francia consecutivos entre 1991 y 1995?",
+    "options": [
+      "Miguel Induráin",
+      "Pedro Delgado",
+      "Alberto Contador",
+      "Carlos Sastre"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Miguel Induráin dominó las contrarreloj y la alta montaña en los noventa.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_108",
+    "prompt": "¿Qué piloto alemán de Fórmula 1 conquistó 7 títulos mundiales con Benetton y Ferrari?",
+    "options": [
+      "Michael Schumacher",
+      "Sebastian Vettel",
+      "Niki Lauda",
+      "Ayrton Senna"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Schumacher estableció récords legendarios en la F1.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_109",
+    "prompt": "¿Qué modalidad de gimnasia emplea aros, cintas, mazas y pelotas al ritmo de la música?",
+    "options": [
+      "Gimnasia Rítmica",
+      "Gimnasia Artística",
+      "Trampolín",
+      "Acrobacia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "La gimnasia rítmica combina danza, expresividad corporal y destreza con aparatos.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_110",
+    "prompt": "¿Qué golfista estadounidense ha ganado 15 torneos Major en su carrera?",
+    "options": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Phil Mickelson",
+      "Rory McIlroy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tiger Woods revolucionó el impacto mundial del golf desde 1997.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_111",
+    "prompt": "¿Qué director de cine británico dirigió las icónicas obras 'Psicosis' y 'Los pájaros'?",
+    "options": [
+      "Alfred Hitchcock",
+      "Stanley Kubrick",
+      "Orson Welles",
+      "Ridley Scott"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hitchcock es considerado el 'Maestro del Suspenso'.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_112",
+    "prompt": "¿Qué serie policiaca británica protagonizan Benedict Cumberbatch y Martin Freeman en el 221B de Baker Street?",
+    "options": ["Sherlock", "Peaky Blinders", "Black Mirror", "The Crown"],
+    "correctAnswerIndex": 0,
+    "explanation": "Sherlock modernizó los relatos detectivescos de Arthur Conan Doyle.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_113",
+    "prompt": "¿Qué actor protagonizó la saga cinematográfica 'Indiana Jones' e 'Indiana Jones y el reino de la calavera de cristal'?",
+    "options": ["Harrison Ford", "Sean Connery", "Tom Hanks", "Mel Gibson"],
+    "correctAnswerIndex": 0,
+    "explanation": "Harrison Ford interpretó al célebre arqueólogo del sombrero y el látigo.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_114",
+    "prompt": "¿Qué cineasta dirigió las innovadoras películas de ciencia ficción 'Inception' e 'Interstellar'?",
+    "options": [
+      "Christopher Nolan",
+      "Denis Villeneuve",
+      "Quentin Tarantino",
+      "David Fincher"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Christopher Nolan destaca por sus complejas narrativas visuales.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_115",
+    "prompt": "¿Qué célebre banda de rock estadounidense lideró Kurt Cobain abanderando el movimiento grunge?",
+    "options": ["Nirvana", "Pearl Jam", "Soundgarden", "Alice in Chains"],
+    "correctAnswerIndex": 0,
+    "explanation": "Nirvana irrumpió con el álbum 'Nevermind' en 1991.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_116",
+    "prompt": "¿Qué actor español ganó el Oscar al Mejor Actor de Reparto por la película 'No es país para viejos'?",
+    "options": [
+      "Javier Bardem",
+      "Antonio Banderas",
+      "Penélope Cruz",
+      "Jordi Mollà"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Javier Bardem hizo historia ganando el Oscar por su personaje Anton Chigurh.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_117",
+    "prompt": "¿Qué célebre saga cinematográfica basada en las novelas de J.R.R. Tolkien fue dirigida por Peter Jackson?",
+    "options": [
+      "El Señor de los Anillos",
+      "Las Crónicas de Narnia",
+      "Harry Potter",
+      "Juego de Tronos"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "La trilogía de El Señor de los Anillos rodada en Nueva Zelanda cosechó 17 premios Oscar.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_118",
+    "prompt": "¿Qué director firmó obras cumbres del cine como 'Pulp Fiction' y 'Kill Bill'?",
+    "options": [
+      "Quentin Tarantino",
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Brian De Palma"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tarantino es famoso por sus guiones ágiles y estética pop.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_119",
+    "prompt": "¿Qué cantante y actriz estadounidense triunfó en la música pop con éxitos como 'Like a Virgin'?",
+    "options": ["Madonna", "Cyndi Lauper", "Whitney Houston", "Cher"],
+    "correctAnswerIndex": 0,
+    "explanation": "Madonna es conocida mundialmente como la 'Reina del Pop'.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
+  },
+  {
+    "id": "ad18_120",
+    "prompt": "¿Qué célebre videojuego de simulación de vida fue creado por Will Wright y publicado por EA en el año 2000?",
+    "options": ["Los Sims", "SimCity", "Animal Crossing", "Second Life"],
+    "correctAnswerIndex": 0,
+    "explanation": "Los Sims se convirtió en una de las franquicias de PC más vendidas de la historia.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99
   }
 ]
