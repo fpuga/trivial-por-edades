@@ -26,6 +26,13 @@ export interface GameContextType {
     color: string
   ) => void;
   removePlayer: (id: string) => void;
+  updatePlayer: (
+    id: string,
+    name: string,
+    age: number,
+    avatarId: string,
+    color: string
+  ) => void;
   startGame: () => boolean;
   selectCategory: (category: CategoryId) => void;
   consumeWildcard: (

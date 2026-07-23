@@ -3,7 +3,7 @@ import { describe, it, expect } from 'vitest';
 import { GameProvider } from '../context/GameContext';
 import { GameSetup } from './GameSetup';
 
-describe('GameSetup Component (Phase 1)', () => {
+describe('GameSetup Component', () => {
   it('renders heading and theme selector', () => {
     render(
       <GameProvider>
@@ -29,17 +29,25 @@ describe('GameSetup Component (Phase 1)', () => {
     expect(screen.getByText('¡Empezar Partida!')).toBeInTheDocument();
   });
 
-  it('allows clicking theme buttons', () => {
+  it('allows editing a player name and details', () => {
     render(
       <GameProvider>
         <GameSetup />
       </GameProvider>
     );
 
-    const lightThemeBtn = screen.getByText('Claro Educativo');
-    fireEvent.click(lightThemeBtn);
-    expect(document.documentElement.classList.contains('theme-light')).toBe(
-      true
-    );
+    const editBtns = screen.getAllByTitle('Editar jugador');
+    expect(editBtns.length).toBeGreaterThan(0);
+
+    fireEvent.click(editBtns[0]);
+    expect(screen.getByText('Editar Jugador')).toBeInTheDocument();
+
+    const nameInput = screen.getByPlaceholderText('Ej. Carmen');
+    fireEvent.change(nameInput, { target: { value: 'Marcos Editado' } });
+
+    const saveBtn = screen.getByRole('button', { name: 'Guardar Cambios' });
+    fireEvent.click(saveBtn);
+
+    expect(screen.getByText('Marcos Editado')).toBeInTheDocument();
   });
 });

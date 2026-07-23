@@ -112,6 +112,27 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setPlayers((prev) => prev.filter((p) => p.id !== id));
   };
 
+  const updatePlayer = (
+    id: string,
+    name: string,
+    age: number,
+    avatarId: string,
+    color: string
+  ) => {
+    setPlayers((prev) =>
+      prev.map((p) => {
+        if (p.id !== id) return p;
+        return {
+          ...p,
+          name: name.trim() || p.name,
+          age: Math.max(5, Math.min(99, age)),
+          avatarId,
+          color,
+        };
+      })
+    );
+  };
+
   const startGame = (): boolean => {
     if (players.length === 0) return false;
     setActivePlayerIndex(0);
@@ -267,6 +288,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
         updateSettings,
         addPlayer,
         removePlayer,
+        updatePlayer,
         startGame,
         selectCategory,
         consumeWildcard,

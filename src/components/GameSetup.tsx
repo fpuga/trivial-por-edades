@@ -3,6 +3,7 @@ import {
   Users,
   Plus,
   Trash2,
+  Pencil,
   Play,
   Clock,
   Award,
@@ -25,34 +26,59 @@ export const GameSetup: React.FC = () => {
     settings,
     addPlayer,
     removePlayer,
+    updatePlayer,
     updateSettings,
     startGame,
   } = useGame();
 
   const maxPlayers = PLAYER_COLORS.length;
-  const usedColors = players.map((p) => p.color);
 
+  const [editingPlayerId, setEditingPlayerId] = useState<string | null>(null);
   const [newName, setNewName] = useState('');
   const [newAge, setNewAge] = useState<number>(8);
   const [newAvatarId, setNewAvatarId] = useState<string>('astronaut');
-  const [newColor, setNewColor] = useState<string>(
-    PLAYER_COLORS.find((c) => !usedColors.includes(c)) || PLAYER_COLORS[0]
-  );
-  const [showAddForm, setShowAddForm] = useState(false);
+  const [newColor, setNewColor] = useState<string>(PLAYER_COLORS[0]);
+  const [showForm, setShowForm] = useState(false);
+
+  const usedColors = players
+    .filter((p) => p.id !== editingPlayerId)
+    .map((p) => p.color);
 
   const handleOpenAddForm = () => {
+    setEditingPlayerId(null);
+    setNewName('');
+    setNewAge(8);
+    setNewAvatarId('astronaut');
     const firstUnused =
       PLAYER_COLORS.find((c) => !usedColors.includes(c)) || PLAYER_COLORS[0];
     setNewColor(firstUnused);
-    setShowAddForm(true);
+    setShowForm(true);
   };
 
-  const handleAddPlayer = (e: React.FormEvent) => {
+  const handleOpenEditForm = (id: string) => {
+    const player = players.find((p) => p.id === id);
+    if (!player) return;
+    setEditingPlayerId(id);
+    setNewName(player.name);
+    setNewAge(player.age);
+    setNewAvatarId(player.avatarId);
+    setNewColor(player.color);
+    setShowForm(true);
+  };
+
+  const handleSavePlayer = (e: React.FormEvent) => {
     e.preventDefault();
     if (!newName.trim()) return;
-    addPlayer(newName, newAge, newAvatarId, newColor);
+
+    if (editingPlayerId) {
+      updatePlayer(editingPlayerId, newName, newAge, newAvatarId, newColor);
+    } else {
+      addPlayer(newName, newAge, newAvatarId, newColor);
+    }
+
+    setEditingPlayerId(null);
     setNewName('');
-    setShowAddForm(false);
+    setShowForm(false);
   };
 
   return (
@@ -81,7 +107,7 @@ export const GameSetup: React.FC = () => {
                 Jugadores ({players.length}/{maxPlayers})
               </h2>
             </div>
-            {players.length < maxPlayers && !showAddForm && (
+            {players.length < maxPlayers && !showForm && (
               <button
                 onClick={handleOpenAddForm}
                 className="flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-2 text-xs font-bold text-white shadow-md shadow-indigo-600/20 transition hover:bg-indigo-500"
@@ -124,28 +150,42 @@ export const GameSetup: React.FC = () => {
                     </div>
                   </div>
 
-                  {players.length > 1 && (
+                  <div className="flex items-center gap-1">
                     <button
-                      onClick={() => removePlayer(p.id)}
-                      className="rounded-lg p-2 text-slate-400 transition hover:bg-red-500/10 hover:text-red-400"
-                      title="Eliminar jugador"
+                      onClick={() => handleOpenEditForm(p.id)}
+                      className="rounded-lg p-2 text-slate-400 transition hover:bg-indigo-500/10 hover:text-indigo-300"
+                      title="Editar jugador"
                     >
-                      <Trash2 className="h-4 w-4" />
+                      <Pencil className="h-4 w-4" />
                     </button>
-                  )}
+                    {players.length > 1 && (
+                      <button
+                        onClick={() => removePlayer(p.id)}
+                        className="rounded-lg p-2 text-slate-400 transition hover:bg-red-500/10 hover:text-red-400"
+                        title="Eliminar jugador"
+                      >
+                        <Trash2 className="h-4 w-4" />
+                      </button>
+                    )}
+                  </div>
                 </div>
               );
             })}
           </div>
 
-          {/* Add Player Drawer / Form */}
-          {showAddForm && (
+          {/* Add / Edit Player Drawer / Form */}
+          {showForm && (
             <form
-              onSubmit={handleAddPlayer}
+              onSubmit={handleSavePlayer}
               className="space-y-4 rounded-2xl border border-indigo-500/40 bg-slate-900/90 p-5 shadow-2xl"
             >
               <h3 className="flex items-center gap-2 text-sm font-bold text-indigo-300">
-                <Plus className="h-4 w-4" /> Añadir Nuevo Jugador
+                {editingPlayerId ? (
+                  <Pencil className="h-4 w-4" />
+                ) : (
+                  <Plus className="h-4 w-4" />
+                )}
+                {editingPlayerId ? 'Editar Jugador' : 'Añadir Nuevo Jugador'}
               </h3>
 
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -192,7 +232,10 @@ export const GameSetup: React.FC = () => {
               <div className="flex justify-end gap-2 pt-2">
                 <button
                   type="button"
-                  onClick={() => setShowAddForm(false)}
+                  onClick={() => {
+                    setShowForm(false);
+                    setEditingPlayerId(null);
+                  }}
                   className="rounded-xl px-4 py-2 text-xs font-semibold text-slate-300 transition hover:bg-slate-800"
                 >
                   Cancelar
@@ -201,7 +244,7 @@ export const GameSetup: React.FC = () => {
                   type="submit"
                   className="rounded-xl bg-indigo-600 px-5 py-2 text-xs font-bold text-white shadow-lg transition hover:bg-indigo-500"
                 >
-                  Guardar Jugador
+                  {editingPlayerId ? 'Guardar Cambios' : 'Guardar Jugador'}
                 </button>
               </div>
             </form>
