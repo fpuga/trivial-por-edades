@@ -24,6 +24,7 @@
 
 - **Diseño de Juego y Pedagogía:** [docs/game_design_and_pedagogy.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/game_design_and_pedagogy.md)
 - **Investigación de Referencia (AulaPrimaria):** [docs/research_aula_primaria.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/research_aula_primaria.md)
+- **Fuentes de Datos y APIs de Preguntas:** [docs/research_question_sources.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/research_question_sources.md)
   - Banco extraído (390 preguntas en español): [examples/aula_primaria/questions_es.json](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/examples/aula_primaria/questions_es.json)
   - Banco convertido al esquema `Question`: [examples/aula_primaria/converted_questions_schema.json](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/examples/aula_primaria/converted_questions_schema.json)
 

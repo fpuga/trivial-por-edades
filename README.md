@@ -9,6 +9,7 @@ Actualmente en **Fase de Investigación y Planificación** de arquitectura y ban
 - 📖 **Informes de Investigación:**
   - [docs/research_aula_primaria.md](docs/research_aula_primaria.md) (Análisis de AulaPrimaria Trivial)
   - [docs/game_design_and_pedagogy.md](docs/game_design_and_pedagogy.md) (Gamificación y Pedagogía para 8 años)
+  - [docs/research_question_sources.md](docs/research_question_sources.md) (Fuentes de Datos y APIs de Preguntas)
 - 📝 **ADRs Registrados:**
   - [ADR 0001: Rango de Edades y Clasificación](docs/adr/0001-rango-edades-y-clasificacion.md)
   - [ADR 0002: Esquema de Preguntas y Categorías](docs/adr/0002-esquema-de-preguntas-y-categorias.md)
