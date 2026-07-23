@@ -1,0 +1,194 @@
+import React, { useState, useEffect, type ReactNode } from 'react';
+import type {
+  Player,
+  GameSettings,
+  GameStage,
+  VisualTheme,
+} from '../types/game';
+import type { Question, CategoryId } from '../types/question';
+import { getQuestionsForPlayerTurn } from '../data/questions';
+import { GameContext } from './GameContextObject';
+
+const defaultSettings: GameSettings = {
+  categoryMode: 'ruleta',
+  timerSeconds: 30,
+  victoryCondition: 'quesitos',
+  totalRounds: 10,
+  theme: 'dark',
+};
+
+const initialPlayers: Player[] = [
+  {
+    id: 'p1',
+    name: 'Marcos',
+    age: 8,
+    avatarId: 'lion',
+    color: '#3b82f6',
+    score: 0,
+    wedges: [],
+    wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
+    streak: 0,
+  },
+  {
+    id: 'p2',
+    name: 'Papá',
+    age: 35,
+    avatarId: 'owl',
+    color: '#ec4899',
+    score: 0,
+    wedges: [],
+    wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
+    streak: 0,
+  },
+];
+
+export const GameProvider: React.FC<{ children: ReactNode }> = ({
+  children,
+}) => {
+  const [settings, setSettings] = useState<GameSettings>(() => {
+    const saved = localStorage.getItem('trivial_settings');
+    return saved ? JSON.parse(saved) : defaultSettings;
+  });
+
+  const [players, setPlayers] = useState<Player[]>(initialPlayers);
+  const [stage, setStage] = useState<GameStage>('config');
+  const [activePlayerIndex, setActivePlayerIndex] = useState<number>(0);
+  const [currentRound, setCurrentRound] = useState<number>(1);
+  const [activeCategory, setActiveCategory] = useState<CategoryId | null>(null);
+  const [activeQuestion, setActiveQuestion] = useState<Question | null>(null);
+  const [winner, setWinner] = useState<Player | null>(null);
+
+  // Sync theme class to document body / root
+  useEffect(() => {
+    document.documentElement.classList.remove(
+      'theme-dark',
+      'theme-light',
+      'theme-board'
+    );
+    document.documentElement.classList.add(`theme-${settings.theme}`);
+    localStorage.setItem('trivial_settings', JSON.stringify(settings));
+  }, [settings]);
+
+  const setTheme = (theme: VisualTheme) => {
+    setSettings((prev) => ({ ...prev, theme }));
+  };
+
+  const updateSettings = (newSettings: Partial<GameSettings>) => {
+    setSettings((prev) => ({ ...prev, ...newSettings }));
+  };
+
+  const addPlayer = (
+    name: string,
+    age: number,
+    avatarId: string,
+    color: string
+  ) => {
+    if (players.length >= 4) return;
+    const newPlayer: Player = {
+      id: `p_${Date.now()}`,
+      name: name.trim() || `Jugador ${players.length + 1}`,
+      age: Math.max(5, Math.min(99, age)),
+      avatarId,
+      color,
+      score: 0,
+      wedges: [],
+      wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
+      streak: 0,
+    };
+    setPlayers((prev) => [...prev, newPlayer]);
+  };
+
+  const removePlayer = (id: string) => {
+    if (players.length <= 1) return;
+    setPlayers((prev) => prev.filter((p) => p.id !== id));
+  };
+
+  const startGame = (): boolean => {
+    if (players.length === 0) return false;
+    setActivePlayerIndex(0);
+    setCurrentRound(1);
+    setActiveCategory(null);
+    setActiveQuestion(null);
+    setWinner(null);
+    setStage('category_select');
+    return true;
+  };
+
+  const selectCategory = (category: CategoryId) => {
+    const player = players[activePlayerIndex];
+    if (!player) return;
+
+    setActiveCategory(category);
+    const questions = getQuestionsForPlayerTurn(player.age, category);
+    if (questions.length > 0) {
+      const randomIndex = Math.floor(Math.random() * questions.length);
+      setActiveQuestion(questions[randomIndex]);
+    } else {
+      // Fallback
+      setActiveQuestion({
+        id: `fb_${Date.now()}`,
+        prompt: `¿Pregunta especial de ${category}?`,
+        options: ['Opción A', 'Opción B', 'Opción C', 'Opción D'],
+        correctAnswerIndex: 0,
+        explanation: 'Explicación didáctica por defecto.',
+        category: category,
+        difficulty: 'facil',
+        minAge: 6,
+        maxAge: 99,
+      });
+    }
+    setStage('question');
+  };
+
+  const nextTurn = () => {
+    let nextIndex = activePlayerIndex + 1;
+    let nextRound = currentRound;
+    if (nextIndex >= players.length) {
+      nextIndex = 0;
+      nextRound += 1;
+    }
+
+    setActivePlayerIndex(nextIndex);
+    setCurrentRound(nextRound);
+    setActiveCategory(null);
+    setActiveQuestion(null);
+    setStage('category_select');
+  };
+
+  const resetGame = () => {
+    setStage('config');
+    setActivePlayerIndex(0);
+    setCurrentRound(1);
+    setActiveCategory(null);
+    setActiveQuestion(null);
+    setWinner(null);
+  };
+
+  const activePlayer = players[activePlayerIndex] || null;
+
+  return (
+    <GameContext.Provider
+      value={{
+        stage,
+        settings,
+        players,
+        activePlayerIndex,
+        activePlayer,
+        currentRound,
+        activeCategory,
+        activeQuestion,
+        winner,
+        setTheme,
+        updateSettings,
+        addPlayer,
+        removePlayer,
+        startGame,
+        selectCategory,
+        nextTurn,
+        resetGame,
+      }}
+    >
+      {children}
+    </GameContext.Provider>
+  );
+};
