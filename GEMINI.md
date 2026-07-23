@@ -1,5 +1,11 @@
 # Trivial por Edades (Trivial Infantil Adaptativo)
 
+## Guidelines for AI Agents
+
+- **Clarification & Questioning Protocol:**
+  - Cuando tengas dudas sobre cómo proceder, el diseño o las decisiones del proyecto, puedes formularle preguntas al usuario.
+  - Al hacer preguntas, **debes incluir siempre tus recomendaciones** y opciones sugeridas en primer lugar para facilitar la toma de decisiones.
+
 ## Project Overview
 
 **Trivial por Edades** es una aplicación web e interactiva de preguntas y respuestas (Trivial) orientada a niños (con enfoque primario en 8 años), pero diseñada con un sistema de **clasificación multidimensional de preguntas** (edad recomendada, rango de edad, dificultad y categoría). Esto permite filtrar las preguntas o adaptar dinámicamente la dificultad según el perfil de cada jugador (incluyendo 6-7 años, 8-9 años, 10-11 años, 12-14 años y adultos 18+).
@@ -16,7 +22,6 @@
 
 ## Research & Reference Data
 
-- **Guía de Agentes:** [AGENTS.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/AGENTS.md)
 - **Diseño de Juego y Pedagogía:** [docs/game_design_and_pedagogy.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/game_design_and_pedagogy.md)
 - **Investigación de Referencia (AulaPrimaria):** [docs/research_aula_primaria.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/research_aula_primaria.md)
   - Banco extraído (390 preguntas en español): [examples/aula_primaria/questions_es.json](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/examples/aula_primaria/questions_es.json)
