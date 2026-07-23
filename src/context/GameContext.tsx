@@ -140,6 +140,50 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setStage('question');
   };
 
+  const consumeWildcard = (
+    wildcardType: 'fiftyFifty' | 'extraTime' | 'secondChance'
+  ) => {
+    setPlayers((prev) =>
+      prev.map((p, idx) => {
+        if (idx !== activePlayerIndex) return p;
+        return {
+          ...p,
+          wildcards: {
+            ...p.wildcards,
+            [wildcardType]: false,
+          },
+        };
+      })
+    );
+  };
+
+  const recordAnswer = (isCorrect: boolean, category: CategoryId) => {
+    setPlayers((prev) =>
+      prev.map((p, idx) => {
+        if (idx !== activePlayerIndex) return p;
+
+        if (isCorrect) {
+          const newStreak = p.streak + 1;
+          const pointsEarned = 100 * (p.streak >= 2 ? 2 : 1);
+          const hasWedge = p.wedges.includes(category);
+          const newWedges = hasWedge ? p.wedges : [...p.wedges, category];
+
+          return {
+            ...p,
+            score: p.score + pointsEarned,
+            streak: newStreak,
+            wedges: newWedges,
+          };
+        } else {
+          return {
+            ...p,
+            streak: 0,
+          };
+        }
+      })
+    );
+  };
+
   const nextTurn = () => {
     let nextIndex = activePlayerIndex + 1;
     let nextRound = currentRound;
@@ -184,6 +228,8 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
         removePlayer,
         startGame,
         selectCategory,
+        consumeWildcard,
+        recordAnswer,
         nextTurn,
         resetGame,
       }}

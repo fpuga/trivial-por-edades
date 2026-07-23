@@ -28,6 +28,10 @@ export interface GameContextType {
   removePlayer: (id: string) => void;
   startGame: () => boolean;
   selectCategory: (category: CategoryId) => void;
+  consumeWildcard: (
+    wildcardType: 'fiftyFifty' | 'extraTime' | 'secondChance'
+  ) => void;
+  recordAnswer: (isCorrect: boolean, category: CategoryId) => void;
   nextTurn: () => void;
   resetGame: () => void;
 }
