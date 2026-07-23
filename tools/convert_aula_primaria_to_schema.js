@@ -2,20 +2,22 @@ import fs from 'fs';
 import path from 'path';
 
 const inputQuestionsPath = path.resolve(
-  'examples/aula_primaria/questions_es.json'
+  'examples/aula_primaria/questions_es_cleaned.json'
 );
 const inputTopicsPath = path.resolve('examples/aula_primaria/topics.json');
 const outputSchemaPath = path.resolve(
   'examples/aula_primaria/converted_questions_schema.json'
 );
+const outputDataPath = path.resolve(
+  'src/data/questions/questions_kids_8_9.json'
+);
 
 if (!fs.existsSync(inputQuestionsPath) || !fs.existsSync(inputTopicsPath)) {
-  console.error('Input files not found. Run dump_questions.js first.');
+  console.error('Input cleaned questions file not found.');
   process.exit(1);
 }
 
 const rawQuestions = JSON.parse(fs.readFileSync(inputQuestionsPath, 'utf8'));
-const rawTopics = JSON.parse(fs.readFileSync(inputTopicsPath, 'utf8'));
 
 const topicToCategoryMap = {
   univers: 'ciencia',
@@ -45,7 +47,7 @@ for (const [topicId, questionList] of Object.entries(rawQuestions)) {
       prompt: qObj.q,
       options: qObj.o,
       correctAnswerIndex: qObj.a,
-      explanation: `Esta pregunta pertenece a la temática de ${topicId} en Ciencias.`,
+      explanation: `Concepto didáctico sobre ${topicId} en la asignatura de Ciencias Naturales y Sociales.`,
       category: category,
       difficulty: 'medio',
       minAge: 8,
@@ -61,7 +63,13 @@ fs.writeFileSync(
   'utf8'
 );
 
-console.log(
-  `Converted ${convertedQuestions.length} questions to standardized Question schema!`
+fs.writeFileSync(
+  outputDataPath,
+  JSON.stringify(convertedQuestions, null, 2),
+  'utf8'
 );
-console.log(`Saved to ${outputSchemaPath}`);
+
+console.log(
+  `Converted ${convertedQuestions.length} cleaned Spanish questions to Question schema!`
+);
+console.log(`Saved to ${outputDataPath}`);

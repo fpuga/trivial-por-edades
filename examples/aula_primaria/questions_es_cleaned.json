@@ -1,0 +1,3928 @@
+{
+  "univers": [
+    {
+      "q": "¿Cuál es el planeta más grande del Sistema Solar?",
+      "o": [
+        "Saturno",
+        "Neptuno",
+        "Júpiter",
+        "Urano"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuánto tiempo tarda la Tierra en dar una vuelta al Sol?",
+      "o": [
+        "24 horas",
+        "1 mes",
+        "365 días",
+        "7 días"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué movimiento de la Tierra provoca el día y la noche?",
+      "o": [
+        "Traslación",
+        "Rotación",
+        "Precesión",
+        "Nutación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama nuestro sistema planetario?",
+      "o": [
+        "Vía Láctea",
+        "Sistema Lunar",
+        "Sistema Solar",
+        "Universo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos planetas tiene el sistema solar?",
+      "o": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué planeta tiene los anillos más famosos?",
+      "o": [
+        "Júpiter",
+        "Saturno",
+        "Urano",
+        "Neptuno"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la estrella más cercana en la Tierra?",
+      "o": [
+        "Sirio",
+        "Alpha Centauri",
+        "El Sol",
+        "Vega"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué planeta es el más cercano al Sol?",
+      "o": [
+        "Venus",
+        "Mercurio",
+        "Marte",
+        "Tierra"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el planeta más alejado del Sol?",
+      "o": [
+        "Saturno",
+        "Urano",
+        "Júpiter",
+        "Neptuno"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cuánto tiempo tarda la Tierra en girar sobre sí misma?",
+      "o": [
+        "12 horas",
+        "24 horas",
+        "48 horas",
+        "7 días"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la galaxia en la que está nuestro Sistema Solar?",
+      "o": [
+        "Andrómeda",
+        "Vía Láctea",
+        "Magallanes",
+        "Triangulum"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué planeta se conoce como el planeta rojo?",
+      "o": [
+        "Venus",
+        "Júpiter",
+        "Marte",
+        "Saturno"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántas lunas tiene Marte?",
+      "o": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué objeto del Sistema Solar no es un planeta pero orbita en él?",
+      "o": [
+        "Cometa",
+        "Satélite",
+        "Asteroide",
+        "Todos los anteriores"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿En qué orden se encuentra la Tierra desde el Sol?",
+      "o": [
+        "2ª",
+        "3ª",
+        "4ª",
+        "5ª"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué planeta tiene una gran mancha roja?",
+      "o": [
+        "Marte",
+        "Saturno",
+        "Júpiter",
+        "Venus"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el movimiento de la Tierra alrededor del Sol?",
+      "o": [
+        "Rotación",
+        "Traslación",
+        "Revolución",
+        "Órbita"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué planeta es el más pequeño del sistema solar?",
+      "o": [
+        "Plutón",
+        "Mercurio",
+        "Marte",
+        "Venus"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué fenómeno ocurre cuando Luna tapa el Sol completamente?",
+      "o": [
+        "Eclipse lunar",
+        "Eclipse solar",
+        "Solsticio",
+        "Equinoccio"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la fase de la Luna cuando no recibe luz solar directa?",
+      "o": [
+        "Luna llena",
+        "Luna nueva",
+        "Creciente",
+        "Menguante"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántos años luz mide la Vía Láctea de un extremo a otro?",
+      "o": [
+        "1.000",
+        "10.000",
+        "100.000",
+        "1.000.000"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el planeta más caliente del Sistema Solar?",
+      "o": [
+        "Mercurio",
+        "Venus",
+        "Marte",
+        "Tierra"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama una roca espacial que cae en la Tierra?",
+      "o": [
+        "Cometa",
+        "Asteroide",
+        "Meteorito",
+        "Satélite"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántas estrellas tiene nuestra galaxia aproximadamente?",
+      "o": [
+        "Millones",
+        "Miles de millones",
+        "Billones",
+        "Una sola"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué instrumento se usa para observar a los astros?",
+      "o": [
+        "Microscopio",
+        "Telescopio",
+        "Prismáticos",
+        "Lupa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la persona que estudia el Universo?",
+      "o": [
+        "Biólogo",
+        "Astrónomo",
+        "Geólogo",
+        "Físico"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el satélite natural de la Tierra?",
+      "o": [
+        "Fobos",
+        "Europa",
+        "La Luna",
+        "Titán"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántas fases tiene la Luna?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué planeta es conocido por su color azul intenso?",
+      "o": [
+        "Tierra",
+        "Neptuno",
+        "Urano",
+        "Venus"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿En qué año llegó el hombre a Luna por primera vez?",
+      "o": [
+        "1959",
+        "1965",
+        "1969",
+        "1972"
+      ],
+      "a": 2
+    }
+  ],
+  "planeta": [
+    {
+      "q": "¿Cómo se llama la capa exterior sólida de la Tierra?",
+      "o": [
+        "Manto",
+        "Núcleo",
+        "Corteza terrestre",
+        "Hidrosfera"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué porcentaje de la superficie terrestre es agua?",
+      "o": [
+        "50%",
+        "60%",
+        "70%",
+        "80%"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el movimiento de las placas tectónicas?",
+      "o": [
+        "Erosión",
+        "Deriva continental",
+        "Sedimentación",
+        "Vulcanismo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuáles son los tres estados de la materia del agua en la Tierra?",
+      "o": [
+        "Sólido, líquido, gaseoso",
+        "Sólido, líquido, plasma",
+        "Líquido, gaseoso, plasma",
+        "Sólido, gaseoso, plasma"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cuántos continentes tiene la Tierra?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cómo se llama la capa de la Tierra formada por gases?",
+      "o": [
+        "Hidrosfera",
+        "Litosfera",
+        "Biosfera",
+        "Atmósfera"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Qué gas es el mayoritario en la atmósfera terrestre?",
+      "o": [
+        "Oxígeno",
+        "Dióxido de carbono",
+        "Nitrógeno",
+        "Argó"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el polo de la Tierra que siempre apunta hacia el norte?",
+      "o": [
+        "Polo Sur",
+        "Polo Norte",
+        "Ecuador",
+        "Meridiano"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántas capas principales tiene la Tierra?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el mayor continente del mundo?",
+      "o": [
+        "América",
+        "África",
+        "Asia",
+        "Antártida"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Dónde se encuentran los volcanes y los terremotos principalmente?",
+      "o": [
+        "En el centro de los continentes",
+        "En los bordes de las placas tectónicas",
+        "En los polos",
+        "En el fondo de los océanos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la línea imaginaria que divide la Tierra en dos hemisferios?",
+      "o": [
+        "Meridiano de Greenwich",
+        "Trópico de Cáncer",
+        "Ecuador",
+        "Círculo Polar"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el mayor océano del planeta?",
+      "o": [
+        "Atlántico",
+        "Índico",
+        "Ártico",
+        "Pacífico"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cuál es la montaña más alta de la Tierra?",
+      "o": [
+        "Monte Blanco",
+        "Everest",
+        "Aconcagua",
+        "Kilimanjaro"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué fenómeno natural produce los terremotos?",
+      "o": [
+        "La erosión",
+        "El movimiento de placas tectónicas",
+        "Las mareas",
+        "El viento"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el proceso por el que el agua sube a la atmósfera?",
+      "o": [
+        "Condensación",
+        "Precipitación",
+        "Evaporación",
+        "Infiltración"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el río más largo del mundo?",
+      "o": [
+        "Amazonas",
+        "Nilo",
+        "Yangtsé",
+        "Misisipi"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Dónde se encuentra el punto más profundo de los océanos?",
+      "o": [
+        "Océano Atlántico",
+        "Océano Índico",
+        "Fosa de las Marianas",
+        "Mar Mediterráneo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de energía proviene del calor interior de la Tierra?",
+      "o": [
+        "Solar",
+        "Eólica",
+        "Geotérmica",
+        "Hidroeléctrica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la roca fundida del interior de la Tierra?",
+      "o": [
+        "Granito",
+        "Magma",
+        "Basalto",
+        "Pizarra"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué porcentaje del agua de la Tierra es dulce?",
+      "o": [
+        "3%",
+        "10%",
+        "25%",
+        "50%"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama el proceso natural de desgaste de las rocas?",
+      "o": [
+        "Sedimentación",
+        "Volcánico",
+        "Erosión",
+        "Tectónico"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué océano baña las costas de España por el este?",
+      "o": [
+        "Atlántico",
+        "Pacífico",
+        "Mediterráneo",
+        "Índico"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la capa de ozono?",
+      "o": [
+        "Troposfera",
+        "Estratosfera",
+        "Mesosfera",
+        "Termósfera"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué fuerza mantiene los objetos en la superficie terrestre?",
+      "o": [
+        "Magnetismo",
+        "Gravedad",
+        "Fricción",
+        "Tensión"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman las zonas heladas en los polos?",
+      "o": [
+        "Desiertos",
+        "Sabanas",
+        "Calottes polares",
+        "Tundros"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el continente más pequeño del mundo?",
+      "o": [
+        "Europa",
+        "Oceanía",
+        "Antártida",
+        "América del Norte"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el movimiento del agua entre la atmósfera y la superficie terrestre?",
+      "o": [
+        "Ciclo del agua",
+        "Ciclo del carbono",
+        "Ciclo del nitrógeno",
+        "Ciclo del fósforo"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cuántos océanos hay en el planeta?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Dónde se produce la fotosíntesis en la Tierra?",
+      "o": [
+        "En el interior de la tierra",
+        "En los océanos y bosques",
+        "En los desiertos",
+        "En los polos"
+      ],
+      "a": 1
+    }
+  ],
+  "roques": [
+    {
+      "q": "¿Cómo se clasifican las rocas según su origen?",
+      "o": [
+        "Duras, blandas y líquidas",
+        "Ígneas, sedimentarias y metamórficas",
+        "Minerales, piedras y cristales",
+        "Suelos, arenas y arcillas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se forman las rocas ígneas?",
+      "o": [
+        "Por sedimentación",
+        "Por presión y calor",
+        "Por enfriamiento del magma",
+        "Por erosión"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué roca se utiliza mucho en construcción y es de color gris?",
+      "o": [
+        "Granito",
+        "Mármol",
+        "Basalto",
+        "Pizarra"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la ciencia que estudia las rocas y los minerales?",
+      "o": [
+        "Biología",
+        "Geología",
+        "Química",
+        "Física"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué mineral es el más duro conocido?",
+      "o": [
+        "Oro",
+        "Hierro",
+        "Diamante",
+        "Cuarzo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se forman las rocas sedimentarias?",
+      "o": [
+        "Por erupción volcánica",
+        "Por acumulación de sedimentos",
+        "Por presión y calor extremos",
+        "Por enfriamiento rápido"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué mineral brilla como espejo y es muy común?",
+      "o": [
+        "Mica",
+        "Oro",
+        "Plata",
+        "Cobre"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la piedra que se forma en los estalagmitas?",
+      "o": [
+        "Granito",
+        "Calcita",
+        "Basalto",
+        "Cuarzo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué roca procede directamente de una erupción volcánica?",
+      "o": [
+        "Mármol",
+        "Pizarra",
+        "Basalto",
+        "Calizas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué mineral es muy utilizado para realizar joyas y es brillante?",
+      "o": [
+        "Hierro",
+        "Aluminio",
+        "Oro",
+        "Cobre"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman las rocas formadas por presión y calor extremos?",
+      "o": [
+        "Ígneas",
+        "Sedimentarias",
+        "Metamórficas",
+        "Volcánicas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué mineral es muy importante para la salud de los huesos?",
+      "o": [
+        "Hierro",
+        "Calcio",
+        "Potasio",
+        "Magnesio"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Dónde se encuentran normalmente las rocas sedimentarias?",
+      "o": [
+        "En el interior de volcanes",
+        "En el fondo del mar o lagos",
+        "En las montañas altas",
+        "En los desiertos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué mineral es el principal componente de la arena de la playa?",
+      "o": [
+        "Feldespato",
+        "Calcita",
+        "Cuarzo",
+        "Mica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el proceso de formación de rocas a lo largo del tiempo?",
+      "o": [
+        "Ciclo de las rocas",
+        "Erosión",
+        "Sedimentación",
+        "Cristalización"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cuál es la roca más abundante en la corteza terrestre?",
+      "o": [
+        "Basalto",
+        "Granito",
+        "Caliza",
+        "Pizarra"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué mineral es utilizado para hacer lápices?",
+      "o": [
+        "Grafito",
+        "Cuarzo",
+        "Feldespato",
+        "Calcita"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llaman los agujeros profundos en los que se extraen minerales?",
+      "o": [
+        "Canteras",
+        "Minas",
+        "Pozos",
+        "Galerías"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de roca puede contener fósiles?",
+      "o": [
+        "Ígneas",
+        "Metamórficas",
+        "Sedimentarias",
+        "Volcánicas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué mineral brillante y rojo se utiliza en joyería?",
+      "o": [
+        "Rubí",
+        "Esmeralda",
+        "Topazi",
+        "Amatista"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la roca que se forma cuando el magma se enfría lentamente?",
+      "o": [
+        "Basalto",
+        "Obsidiana",
+        "Granito",
+        "Pumita"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué mineral es un buen conductor de la electricidad?",
+      "o": [
+        "Cuarzo",
+        "Cobre",
+        "Calcita",
+        "Mica"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman los minerales que brillan en la oscuridad?",
+      "o": [
+        "Fluorescentes",
+        "Radioactivos",
+        "Luminescentes",
+        "Translúcidos"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Qué tipo de terreno es muy bueno para la agricultura?",
+      "o": [
+        "Roca volcánica",
+        "Arena",
+        "Arcilla y humus",
+        "Piedra caliza"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la piedra muy leve que flota en el agua?",
+      "o": [
+        "Basalto",
+        "Pumita",
+        "Obsidiana",
+        "Granito"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué mineral es el componente principal del yeso?",
+      "o": [
+        "Cuarzo",
+        "Calcita",
+        "Yeso (sulfato de calcio)",
+        "Mica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman los minerales de colores que se utilizan para realizar joyas?",
+      "o": [
+        "Metales",
+        "Gemas o piedras preciosas",
+        "Silicatos",
+        "Carbonatos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de roca se forma bajo gran presión sin necesidad de fundirse?",
+      "o": [
+        "Ígnea",
+        "Sedimentaria",
+        "Metamórfica",
+        "Volcánica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué mineral es tan suave que se ralla con la uña?",
+      "o": [
+        "Diamante",
+        "Cuarzo",
+        "Talco",
+        "Feldespato"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el estudio de los fósiles?",
+      "o": [
+        "Geología",
+        "Paleontología",
+        "Biología",
+        "Arqueología"
+      ],
+      "a": 1
+    }
+  ],
+  "essersvius": [
+    {
+      "q": "¿Cuál de los siguientes NO es un ser vivo?",
+      "o": [
+        "Hongo",
+        "Bacteria",
+        "Piedra",
+        "Planta"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la unidad básica de todos los seres vivos?",
+      "o": [
+        "Átomo",
+        "Molécula",
+        "Célula",
+        "Tejido"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué seres vivos fabrican su propio alimento?",
+      "o": [
+        "Animales",
+        "Hongos",
+        "Plantas",
+        "Bacterias"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos reinos de la vida hay?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el proceso de reproducción sin pareja?",
+      "o": [
+        "Sexual",
+        "Asexual",
+        "Híbrida",
+        "Binaria"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el ser vivo unicelular más común?",
+      "o": [
+        "Ameba",
+        "Salvo",
+        "Bacteria",
+        "Alga"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es la característica que diferencia a los seres vivos de los no vivos?",
+      "o": [
+        "Tener color",
+        "Nacer, crecer, reproducirse y morir",
+        "Tener forma",
+        "Moverse"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el estudio de los seres vivos?",
+      "o": [
+        "Geología",
+        "Física",
+        "Biología",
+        "Química"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué grupo de seres vivos no tiene células propias?",
+      "o": [
+        "Bacterias",
+        "Hongos",
+        "Virus",
+        "Plantas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman los seres vivos formados por una sola célula?",
+      "o": [
+        "Pluricelulares",
+        "Unicelulares",
+        "Multicelulares",
+        "Acélulares"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué funciones vitales tienen todos los seres vivos?",
+      "o": [
+        "Nutrición, relación y reproducción",
+        "Comer, dormir y crecer",
+        "Respirar, andar y hablar",
+        "Nadar, volar y correr"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama el proceso de cambio de un ser vivo a lo largo de su ciclo vital?",
+      "o": [
+        "Mutación",
+        "Evolución",
+        "Crecimiento",
+        "Metamorfosis"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué grupo de seres vivos no puede fabricar su alimento?",
+      "o": [
+        "Plantas",
+        "Algas",
+        "Hongos",
+        "Cianobacterias"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman los seres vivos que viven a expensas de otro?",
+      "o": [
+        "Simbióticos",
+        "Comensales",
+        "Parásitos",
+        "Predadores"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de célula no tiene núcleo definido?",
+      "o": [
+        "Eucariota",
+        "Procariota",
+        "Animal",
+        "Vegetal"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la teoría que explica el origen de los actuales seres vivos?",
+      "o": [
+        "Teoría de la gravedad",
+        "Teoría de la evolución",
+        "Teoría atómica",
+        "Teoría del Big Bang"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué científico propuso la teoría de la evolución?",
+      "o": [
+        "Newton",
+        "Einstein",
+        "Darwin",
+        "Pasteur"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman los seres vivos que se nutren de materia orgánica en descomposición?",
+      "o": [
+        "Productores",
+        "Consumidores",
+        "Descomponedores",
+        "Parásitos"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué parte de la célula contiene la información genética?",
+      "o": [
+        "Membrana",
+        "Citoplasma",
+        "Núcleo",
+        "Mitocondria"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la reproducción en la que intervienen dos organismos?",
+      "o": [
+        "Asexual",
+        "Sexual",
+        "Gemación",
+        "Fragmentación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué grupo incluye bacterias, hongos, plantas y animales?",
+      "o": [
+        "Ecosistema",
+        "Bioesfera",
+        "Comunidad",
+        "Reinos de la vida"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cómo se llama la cadena alimenticia cuando representa todas las relaciones tróficas?",
+      "o": [
+        "Cadena trófica",
+        "Red trófica",
+        "Pirámide alimentaria",
+        "Ciclo de la vida"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué ser vivo puede sobrevivir en condiciones extremas como el hielo o el desierto?",
+      "o": [
+        "Elefante",
+        "Tardígrado",
+        "León",
+        "Águila"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el lugar en el que viven naturalmente los seres vivos de una especie?",
+      "o": [
+        "Nicho",
+        "Hábitat",
+        "Bioma",
+        "Ecosistema"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué proceso permite a los seres vivos obtener energía del alimento?",
+      "o": [
+        "Fotosíntesis",
+        "Respiración celular",
+        "Digestión",
+        "Absorción"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la relación entre dos seres vivos en la que ambos salen beneficiados?",
+      "o": [
+        "Parasitismo",
+        "Comensalismo",
+        "Mutualismo",
+        "Depredación"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué instrumento permite ver células y microorganismos?",
+      "o": [
+        "Telescopio",
+        "Microscopio",
+        "Prismáticos",
+        "Lupa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la información hereditaria que se transmite de padres a hijos?",
+      "o": [
+        "Citoplasma",
+        "Proteína",
+        "Ene / ADN",
+        "Membrana"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de ser vivo produce oxígeno como subproducto de la fotosíntesis?",
+      "o": [
+        "Animales",
+        "Hongos",
+        "Plantas",
+        "Bacterias anaerobias"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el conjunto de todos los seres vivos del planeta?",
+      "o": [
+        "Ecosistema",
+        "Biosfera",
+        "Bioma",
+        "Comunidad"
+      ],
+      "a": 1
+    }
+  ],
+  "plantes": [
+    {
+      "q": "¿Qué parte de la planta absorbe el agua del suelo?",
+      "o": [
+        "Las hojas",
+        "Las flores",
+        "Las raíces",
+        "Las ramas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué parte de la planta realiza la fotosíntesis?",
+      "o": [
+        "Las raíces",
+        "Las hojas",
+        "Las flores",
+        "Las semillas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el proceso por el que las plantas fabrican su alimento?",
+      "o": [
+        "Respiración",
+        "Fotosíntesis",
+        "Nutrición",
+        "Germinación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+      "o": [
+        "Oxígeno",
+        "Nitrógeno",
+        "Dióxido de carbono",
+        "Vapor de agua"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué gas liberan las plantas durante la fotosíntesis?",
+      "o": [
+        "Dióxido de carbono",
+        "Nitrógeno",
+        "Oxígeno",
+        "Metano"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman las plantas que pierden las hojas en otoño?",
+      "o": [
+        "Perennifolias",
+        "Caducas",
+        "Jerófitas",
+        "Hidrófitas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué animal poliniza muchas flores?",
+      "o": [
+        "Hormiga",
+        "Abeja",
+        "Caracol",
+        "Babosa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la sustancia verde de las hojas?",
+      "o": [
+        "Glucosa",
+        "Clorofila",
+        "Saba",
+        "Proteína"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de planta no tiene flores ni semillas?",
+      "o": [
+        "Angiosperma",
+        "Gimnosperma",
+        "Helecho",
+        "Cactus"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la parte de la planta que protege la semilla?",
+      "o": [
+        "Pétalo",
+        "Sépal",
+        "Fruto",
+        "Tallo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué parte de la planta transporta la savia?",
+      "o": [
+        "Las raíces",
+        "Las hojas",
+        "El tallo",
+        "Las flores"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la semilla cuando empieza a crecer?",
+      "o": [
+        "Germinación",
+        "Floración",
+        "Fecundación",
+        "Polinización"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Qué plantas viven en sitios con poca agua?",
+      "o": [
+        "Hidrófitas",
+        "Jerófitas",
+        "Mesófitas",
+        "Epífitas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué nutrientes absorben las raíces aparte del agua?",
+      "o": [
+        "Oxígeno y glucosa",
+        "Minerales del suelo",
+        "Dióxido de carbono",
+        "Lámpara solar"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman las plantas sin tallo, raíces ni hojas verdaderas?",
+      "o": [
+        "Musgos",
+        "Helechos",
+        "Coníferas",
+        "Cactus"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Dónde se encuentran las semillas de las plantas con flor?",
+      "o": [
+        "En las raíces",
+        "En las hojas",
+        "En el fruto",
+        "En el tallo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el transporte de polen de una flor a otra?",
+      "o": [
+        "Germinación",
+        "Fecundación",
+        "Polinización",
+        "Floración"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de planta no tiene raíces ni hojas y vive adherida a rocas?",
+      "o": [
+        "Musgo",
+        "Helecho",
+        "Líquen",
+        "Alga"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es la función principal de las flores?",
+      "o": [
+        "Hacer fotosíntesis",
+        "Absorber agua",
+        "Reproducirse",
+        "Transportar savia"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman las plantas con semillas desnudas, como el pino?",
+      "o": [
+        "Angiospermas",
+        "Gimnospermas",
+        "Pteridófitos",
+        "Briófitos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el conjunto de raíces de una planta?",
+      "o": [
+        "Tallo",
+        "Rizoma",
+        "Sistema radicular",
+        "Bulbo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué organel de la célula vegetal realiza la fotosíntesis?",
+      "o": [
+        "Mitocondria",
+        "Núcleo",
+        "Cloroplasto",
+        "Vacuol"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué sustancia fabrican las plantas durante la fotosíntesis?",
+      "o": [
+        "Proteína",
+        "Glucosa",
+        "Lípidos",
+        "Vitaminas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman las plantas que viven en el agua?",
+      "o": [
+        "Jerófitas",
+        "Mesófitas",
+        "Hidrófitas",
+        "Epífitas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de raíz sube a los muros, como la de hiedra?",
+      "o": [
+        "Pivot",
+        "Fasciculada",
+        "Adventicia",
+        "Aérea"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el movimiento de las plantas hacia la luz?",
+      "o": [
+        "Gravitropismo",
+        "Fototropismo",
+        "Tigmotropismo",
+        "Hidrotropismo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué planta carnívora es la más conocida?",
+      "o": [
+        "Venus atrapamoscas",
+        "Drosera",
+        "Népenthes",
+        "Sarracenia"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Qué papel juegan las raíces en prevención de la erosión?",
+      "o": [
+        "Ningún papel",
+        "Evitan que el suelo se erosione",
+        "Absorben luz",
+        "Producen oxígeno"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la savia que lleva nutrientes desde las hojas al resto de la planta?",
+      "o": [
+        "Savia sucia",
+        "Savia elaborada",
+        "Savia mineral",
+        "Savia pura"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué año de vida tiene en general un árbol milenario como el olivo?",
+      "o": [
+        "100 años",
+        "500 años",
+        "Más de 1000 años",
+        "50 años"
+      ],
+      "a": 2
+    }
+  ],
+  "animals": [
+    {
+      "q": "¿Qué animales son de sangre caliente?",
+      "o": [
+        "Piezas y reptiles",
+        "Mamíferos y aves",
+        "Anfibios y piezas",
+        "Réptiles y aves"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el único mamífero capaz de volar?",
+      "o": [
+        "El pingüino",
+        "El murciélago",
+        "La paloma",
+        "La nutria"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo respiran las prendas?",
+      "o": [
+        "Miedo pulmones",
+        "Por la piel",
+        "Miedo branquias",
+        "Miedo tráqueas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué grupo de animales hace metamorfosis?",
+      "o": [
+        "Mamíferos",
+        "Aves",
+        "Anfibios",
+        "Réptiles"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el reptil más grande del mundo?",
+      "o": [
+        "Lagarto gigante",
+        "Cocodrilo marino",
+        "Dragón de Komodo",
+        "Pitón reticulada"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Los ornitorrincos y las equidnas son mamíferos que...",
+      "o": [
+        "Hacen metamorfosis",
+        "Ponen huevos",
+        "Producen leche sin glándulas",
+        "Tienen branquias"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué mamífero marino es el mayor de todos?",
+      "o": [
+        "El delfín",
+        "La orca",
+        "La ballena azul",
+        "El tiburón ballena"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman los animales que comen tanto plantas como animales?",
+      "o": [
+        "Herbívoros",
+        "Carnívoros",
+        "Omnívoros",
+        "Parásitos"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué animal es conocido por cambiar de color?",
+      "o": [
+        "Tortuga",
+        "Camaleón",
+        "Lagarto",
+        "Salamandra"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es la característica principal de los anfibios?",
+      "o": [
+        "Piel cubierta de escamas",
+        "Viven tanto en el agua como en tierra",
+        "Siempre quieran",
+        "Son todos venenosos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el grupo de animales sin columna vertebral?",
+      "o": [
+        "Vertebrados",
+        "Invertebrados",
+        "Anfibios",
+        "Réptiles"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué insecto produce la miel?",
+      "o": [
+        "Mariposa",
+        "Hormiga",
+        "Abeja",
+        "Vespa"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman las crías de mamíferos que se desarrollan en una bolsa?",
+      "o": [
+        "Ovíparos",
+        "Marsupiales",
+        "Vivíparos",
+        "Amniotas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué animal tiene el collado más largo del mundo?",
+      "o": [
+        "Elefante",
+        "Jirafa",
+        "Camello",
+        "Hipopótamo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman los animales que nacen de un huevo?",
+      "o": [
+        "Vivíparos",
+        "Ovíparos",
+        "Ovovivíparos",
+        "Marsupiales"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el animal terrestre más rápido del mundo?",
+      "o": [
+        "León",
+        "Guepardo",
+        "Caballo",
+        "Antílope"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el grupo de artrópodos con 8 patas?",
+      "o": [
+        "Insectos",
+        "Miriápodos",
+        "Arácnidos",
+        "Crustáceos"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué animal tiene la gestación más larga?",
+      "o": [
+        "León",
+        "Elefante",
+        "Ballena",
+        "Jirafa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman los animales que viven en el mar pero respiran aire?",
+      "o": [
+        "Piezas",
+        "Mamíferos marinos",
+        "Moluscos",
+        "Equinodermos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué animal es conocido por su larga trompa?",
+      "o": [
+        "Hipopótamo",
+        "Rinoceronte",
+        "Elefante",
+        "Tapiro"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman las plumas que cubren el cuerpo de las aves?",
+      "o": [
+        "Escamas",
+        "Pelo",
+        "Plumaje",
+        "Cutícula"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el animal con la vista más aguda?",
+      "o": [
+        "León",
+        "Águila",
+        "Halcón peregrino",
+        "Guepardo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman los animales que dormen todo el invierno?",
+      "o": [
+        "Migradoras",
+        "Hibernadoras",
+        "Noctámbulos",
+        "Estivadoras"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántas patas tiene un insecto?",
+      "o": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué animal construye diques en los ríos?",
+      "o": [
+        "Nutria",
+        "Castor",
+        "Liebre de agua",
+        "Turón"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el sonido que hacen las abejas?",
+      "o": [
+        "Brum brum",
+        "Zumbido",
+        "Ronroneo",
+        "Silbido"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué réptil puede regenerar el pegamento perdido?",
+      "o": [
+        "Cocodrilo",
+        "Serpiente",
+        "Lagarto",
+        "Tortuga"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la ciencia que estudia a los animales?",
+      "o": [
+        "Botánica",
+        "Zoología",
+        "Ecología",
+        "Etología"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el ave no voladora más grande del mundo?",
+      "o": [
+        "Pingüino gigante",
+        "Avestruz",
+        "Ñandú",
+        "Casuario"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman los animales que se mueven según las estaciones?",
+      "o": [
+        "Hibernadoras",
+        "Migradoras",
+        "Nómadas",
+        "Sedentarios"
+      ],
+      "a": 1
+    }
+  ],
+  "humans": [
+    {
+      "q": "¿Cuál es el principal órgano del aparato circulatorio?",
+      "o": [
+        "El pulmón",
+        "El corazón",
+        "El hígado",
+        "El riñón"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántos sentidos tiene el cuerpo humano?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el hueso más largo del cuerpo humano?",
+      "o": [
+        "Cúbit",
+        "Fémur",
+        "Tibia",
+        "Húmero"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántas vértebras tiene la columna vertebral humana?",
+      "o": [
+        "24",
+        "33",
+        "40",
+        "28"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué órgano filtra la sangre y produce orina?",
+      "o": [
+        "Hígado",
+        "Pulmón",
+        "Riñón",
+        "Páncreas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+      "o": [
+        "106",
+        "206",
+        "306",
+        "406"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el mayor órgano del cuerpo humano?",
+      "o": [
+        "El hígado",
+        "El estómago",
+        "La piel",
+        "El cerebro"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la sustancia roja que lleva oxígeno en sangre?",
+      "o": [
+        "Hemoglobina",
+        "Glucosa",
+        "Hormona",
+        "Adrenalina"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Qué sistema del cuerpo controla todos los movimientos y pensamientos?",
+      "o": [
+        "Digestivo",
+        "Circulatorio",
+        "Nervioso",
+        "Muscular"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántas habitaciones tiene el corazón humano?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el proceso de transformación de alimentos en nutrientes?",
+      "o": [
+        "Respiración",
+        "Digestión",
+        "Circulación",
+        "Excreción"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el sentido que utiliza la oreja?",
+      "o": [
+        "Vista",
+        "Olfato",
+        "Oído",
+        "Gusto"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el músculo que nos ayuda a respirar?",
+      "o": [
+        "Bíceps",
+        "Diafragma",
+        "Cuadríceps",
+        "Trapecio"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántos dientes de leche tiene un niño?",
+      "o": [
+        "16",
+        "20",
+        "24",
+        "28"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué órgano produce la bilis para ayudar a la digestión?",
+      "o": [
+        "Páncreas",
+        "Estómago",
+        "Hígado",
+        "Intestino"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la capa exterior del cuerpo que nos protege?",
+      "o": [
+        "Dermis",
+        "Piel",
+        "Músculo",
+        "Tejido"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué sentido utilizan los receptores de la lengua?",
+      "o": [
+        "Vista",
+        "Tacto",
+        "Gusto",
+        "Olfato"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos pulmónes tiene el cuerpo humano?",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman los vasos sanguíneos que llevan sangre del corazón a los tejidos?",
+      "o": [
+        "Venas",
+        "Arterias",
+        "Capilares",
+        "Linfáticos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué órgano produce insulina?",
+      "o": [
+        "Hígado",
+        "Riñón",
+        "Páncreas",
+        "Tiroides"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el aparato que permite la reproducción humana?",
+      "o": [
+        "Circulatorio",
+        "Reproductor",
+        "Excretor",
+        "Nervioso"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántas costillas tiene el cuerpo humano?",
+      "o": [
+        "10 pares",
+        "12 pares",
+        "14 pares",
+        "8 pares"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el sentido relacionado con la nariz?",
+      "o": [
+        "Gusto",
+        "Tacto",
+        "Olfato",
+        "Oído"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la parte del cerebro que controla el equilibrio?",
+      "o": [
+        "Cerebel",
+        "Cortex",
+        "Bulbo",
+        "Hipotálamo"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cuántos litros de sangre tiene aproximadamente un adulto?",
+      "o": [
+        "3 litros",
+        "5 litros",
+        "8 litros",
+        "10 litros"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el glóbulo que combaten las infecciones?",
+      "o": [
+        "Glóbulo rojo",
+        "Plaquita",
+        "Glóbulo blanco",
+        "Hemoglobina"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la unión de dos huesos?",
+      "o": [
+        "Ligamento",
+        "Articulación",
+        "Tendón",
+        "Cartílago"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué vitamina produce la piel cuando le da el sol?",
+      "o": [
+        "Vitamina A",
+        "Vitamina B",
+        "Vitamina C",
+        "Vitamina D"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cómo se llama el aparato que transforma el alimento en energía?",
+      "o": [
+        "Circulatorio",
+        "Nervioso",
+        "Digestivo",
+        "Excretor"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos cromosomas tiene una célula humana normal?",
+      "o": [
+        "23",
+        "46",
+        "48",
+        "44"
+      ],
+      "a": 1
+    }
+  ],
+  "materia": [
+    {
+      "q": "¿Cuáles son los tres estados de la materia?",
+      "o": [
+        "Sólido, líquido, plasma",
+        "Sólido, líquido, gaseoso",
+        "Sólido, gaseoso, energía",
+        "Líquido, gaseoso, plasma"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el cambio de estado de sólido a líquido?",
+      "o": [
+        "Evaporación",
+        "Condensación",
+        "Fusión",
+        "Solidificación"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el elemento químico más abundante en el universo?",
+      "o": [
+        "Oxígeno",
+        "Hidrógeno",
+        "Carbono",
+        "Heli"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la unidad básica de la materia?",
+      "o": [
+        "Molécula",
+        "Átomo",
+        "Célula",
+        "Ión"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de energía es la luz del sol?",
+      "o": [
+        "Química",
+        "Nuclear",
+        "Radiante/solar",
+        "Cinética"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el cambio de líquido a gas?",
+      "o": [
+        "Condensación",
+        "Fusión",
+        "Solidificación",
+        "Evaporación"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Qué material conduce mejor a la electricidad?",
+      "o": [
+        "Plástico",
+        "Madera",
+        "Metal",
+        "Cristal"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la propiedad que hace que los imanes se atraigan?",
+      "o": [
+        "Electricidad",
+        "Magnetismo",
+        "Gravedad",
+        "Fricción"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué color absorbe más calor?",
+      "o": [
+        "Blanco",
+        "Amarillo",
+        "Verde",
+        "Negro"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cómo se llama el cambio de gas a líquido?",
+      "o": [
+        "Evaporación",
+        "Condensación",
+        "Fusión",
+        "Solidificación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de energía se almacena en los alimentos?",
+      "o": [
+        "Cinética",
+        "Eléctrica",
+        "Química",
+        "Lumínica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la energía del movimiento?",
+      "o": [
+        "Potencial",
+        "Cinética",
+        "Química",
+        "Térmica"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué material es aislante del calor?",
+      "o": [
+        "Metal",
+        "Cristal",
+        "Lana",
+        "Cobre"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la transferencia de calor por contacto directo?",
+      "o": [
+        "Convección",
+        "Radiación",
+        "Conducción",
+        "Irradiación"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de onda es el sonido?",
+      "o": [
+        "Electromagnética",
+        "Mecánica",
+        "Luminosa",
+        "Radiante"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué color de la luz tiene la mayor frecuencia?",
+      "o": [
+        "Rojo",
+        "Amarillo",
+        "Verde",
+        "Violato"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cómo se llama la energía almacenada por la posición de un objeto?",
+      "o": [
+        "Cinética",
+        "Potencial",
+        "Química",
+        "Térmica"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el estado de la materia en la que las moléculas están más separadas?",
+      "o": [
+        "Sólido",
+        "Líquido",
+        "Gaso",
+        "Plasma"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la propiedad de la materia que mide la cantidad de masa por unidad de volumen?",
+      "o": [
+        "Peso",
+        "Densidad",
+        "Presión",
+        "Volumen"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de energía produce el Sol?",
+      "o": [
+        "Geotérmica",
+        "Nuclear y radiante",
+        "Química",
+        "Cinética"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la ley que dice que la energía no se crea ni se destruye?",
+      "o": [
+        "Ley de Newton",
+        "Conservación de la energía",
+        "Ley de Boyle",
+        "Ley de Faraday"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué material es transparente a la luz?",
+      "o": [
+        "Madera",
+        "Piedra",
+        "Cristal",
+        "Hierro"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el efecto de un prisma sobre la luz blanca?",
+      "o": [
+        "Reflexión",
+        "Refracción y dispersión",
+        "Absorción",
+        "Difracción"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué gas se forma cuando se quema carbono?",
+      "o": [
+        "Oxígeno",
+        "Nitrógeno",
+        "Dióxido de carbono",
+        "Metano"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la medida de la cantidad de materia de un cuerpo?",
+      "o": [
+        "Peso",
+        "Demasiado",
+        "Volumen",
+        "Densidad"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el efecto del frío sobre la materia líquida?",
+      "o": [
+        "Se evapora",
+        "Se expande",
+        "Se solidifica",
+        "Se disuelve"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el fenómeno por el que la luz cambia de dirección al pasar de un medio a otro?",
+      "o": [
+        "Reflexión",
+        "Refracción",
+        "Difracción",
+        "Polarización"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el estado de la materia con forma propia y volumen definido?",
+      "o": [
+        "Gaso",
+        "Líquido",
+        "Sólido",
+        "Plasma"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la energía liberada en las reacciones nucleares?",
+      "o": [
+        "Química",
+        "Cinética",
+        "Nuclear",
+        "Térmica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué instrumento mide la temperatura?",
+      "o": [
+        "Barómetro",
+        "Termómetro",
+        "Higrómetro",
+        "Anemómetro"
+      ],
+      "a": 1
+    }
+  ],
+  "forces": [
+    {
+      "q": "¿Cómo se llama la fuerza que hace que los objetos caigan hacia el suelo?",
+      "o": [
+        "Magnetismo",
+        "Gravedad",
+        "Fricción",
+        "Tensión"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué simple máquina multiplica la fuerza aplicada?",
+      "o": [
+        "Rueda",
+        "Palanca",
+        "Plano inclinado",
+        "Todas las anteriores"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cómo se llama la resistencia al movimiento entre dos superficies?",
+      "o": [
+        "Gravedad",
+        "Fricción",
+        "Tensión",
+        "Presión"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de palanca tiene el punto de apoyo entre la fuerza y ​​la resistencia?",
+      "o": [
+        "1er grado",
+        "2º grado",
+        "3er grado",
+        "4º grado"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Qué instrumento mide la fuerza?",
+      "o": [
+        "Barómetro",
+        "Dinamómetro",
+        "Termómetro",
+        "Voltímetro"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la unidad de fuerza en el sistema internacional?",
+      "o": [
+        "Kilogram",
+        "Newton",
+        "Joule",
+        "Watt"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de máquina simple es una rampa?",
+      "o": [
+        "Palanca",
+        "Polea",
+        "Plano inclinado",
+        "Rueda y eje"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la fuerza que actúa sobre un objeto sumergido en un fluido?",
+      "o": [
+        "Gravedad",
+        "Presión",
+        "Empuje o flotación",
+        "Tensión"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué científico descubrió la ley de la gravedad?",
+      "o": [
+        "Einstein",
+        "Galileo",
+        "Newton",
+        "Arquímedes"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la máquina que convierte energía eléctrica en movimiento?",
+      "o": [
+        "Generador",
+        "Motor eléctrico",
+        "Transformador",
+        "Alternador"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de fuerza hace que un imán atraiga al hierro?",
+      "o": [
+        "Eléctrica",
+        "Magnética",
+        "Gravitatoria",
+        "Nuclear"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el principio que describe el comportamiento de los objetos sumergidos?",
+      "o": [
+        "Principio de Newton",
+        "Principio de Arquímedes",
+        "Principio de Pascal",
+        "Ley de Boyle"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el efecto de la ley de acción-reacción?",
+      "o": [
+        "Toda fuerza tiene una fuerza opuesta igual",
+        "Las fuerzas se anulan",
+        "Toda fuerza acelera",
+        "Las fuerzas se multiplican"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la máquina que facilita izar objetos pesados?",
+      "o": [
+        "Palanca",
+        "Plano inclinado",
+        "Polea",
+        "Caracol"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de energía tiene un objeto en movimiento?",
+      "o": [
+        "Potencial",
+        "Cinética",
+        "Química",
+        "Térmica"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la fuerza que mantiene a los planetas en órbita?",
+      "o": [
+        "Magnética",
+        "Nuclear",
+        "Gravitatoria",
+        "Eléctrica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué efecto tiene la fricción sobre el movimiento?",
+      "o": [
+        "El acelera",
+        "Lo frena",
+        "No lo cambia",
+        "Lo invierte"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la máquina simple que consiste en una barra rígida con un punto de soporte?",
+      "o": [
+        "Plano inclinado",
+        "Caracol",
+        "Palanca",
+        "Polea"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el efecto de aplicar una fuerza en un objeto en reposo?",
+      "o": [
+        "Sigue en reposo",
+        "Se acelera",
+        "Se deforma",
+        "Desaparece"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman las fuerzas que actúan en la misma dirección, pero en sentidos contrarios?",
+      "o": [
+        "Fuerzas iguales",
+        "Fuerzas opuestas",
+        "Fuerzas paralelas",
+        "Fuerzas centrífugas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de palanca es una tijera?",
+      "o": [
+        "1er grado",
+        "2º grado",
+        "3er grado",
+        "Ningún grado"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la energía que tiene un objeto por su posición elevada?",
+      "o": [
+        "Cinética",
+        "Térmica",
+        "Potencial gravitatoria",
+        "Nuclear"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué instrumento se utiliza para medir la presión del aire?",
+      "o": [
+        "Termómetro",
+        "Barómetro",
+        "Higrómetro",
+        "Anemómetro"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la fuerza de rozamiento que actúa sobre un objeto que se desliza?",
+      "o": [
+        "Fricción estática",
+        "Fricción dinámica",
+        "Tensión superficial",
+        "Presión"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué principio explica por qué un avión vuela?",
+      "o": [
+        "Newton",
+        "Arquímedes",
+        "Bernoulli",
+        "Pascal"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la capacidad de un cuerpo para realizar un trabajo?",
+      "o": [
+        "Fuerza",
+        "Presión",
+        "Energía",
+        "Potencia"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de rueda es un engranaje?",
+      "o": [
+        "Rueda simple",
+        "Rueda dentada",
+        "Polea",
+        "Caracol"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la unidad de trabajo y energía?",
+      "o": [
+        "Newton",
+        "Watt",
+        "Joule",
+        "Pascal"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué efecto tiene la gravedad sobre los objetos en caída libre?",
+      "o": [
+        "Los frena",
+        "Los acelera uniformemente",
+        "No les afecta",
+        "Los hace girar"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la máquina que transforma el movimiento giratorio en lineal oa la inversa?",
+      "o": [
+        "Palanca",
+        "Caracol",
+        "Manivela",
+        "Plano inclinado"
+      ],
+      "a": 2
+    }
+  ],
+  "paisatges": [
+    {
+      "q": "¿Qué tipo de paisaje ha sido modificado por las personas?",
+      "o": [
+        "Paisaje natural",
+        "Paisaje lunar",
+        "Paisaje humanizado",
+        "Paisaje volcánico"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el curso de agua que desemboca en el mar?",
+      "o": [
+        "Lago",
+        "Río",
+        "Embalse",
+        "Fuente"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la forma de relieve rodeada de agua por todos los lados?",
+      "o": [
+        "Península",
+        "Continente",
+        "Isla",
+        "Golf"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de clima hay en los polos?",
+      "o": [
+        "Tropical",
+        "Mediterráneo",
+        "Polar",
+        "Desértico"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el gran continente de hielo que hay en el polo Sur?",
+      "o": [
+        "Ártico",
+        "Groenlandia",
+        "Antártida",
+        "Siberia"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipos de relieve hay?",
+      "o": [
+        "Llanura, valle, montaña",
+        "Arena, piedra, hierba",
+        "Mar, río, lago",
+        "Desierto, selva, sabana"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la tierra que entra en el mar formando un triángulo?",
+      "o": [
+        "Isla",
+        "Delta",
+        "Promontorio",
+        "Golf"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el mayor desierto del mundo?",
+      "o": [
+        "Sahara",
+        "Atacama",
+        "Gobi",
+        "Árabe"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la zona de baja altitud entre montañas?",
+      "o": [
+        "Cumbre",
+        "Valle",
+        "Ladera",
+        "Cuello"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de bosque hay en las zonas tropicales?",
+      "o": [
+        "Bosque de coníferas",
+        "Selva tropical",
+        "Bosque caducifolio",
+        "Estepa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la tierra que entra en el mar formando un apéndice pero unida al continente?",
+      "o": [
+        "Isla",
+        "Ninguno",
+        "Península",
+        "Delta"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el relieve formado por rocas en forma de arco?",
+      "o": [
+        "Escarpa",
+        "Arco",
+        "Acantilado",
+        "Cueva"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el estudio del relieve terrestre?",
+      "o": [
+        "Geología",
+        "Orografía",
+        "Hidrografía",
+        "Climatología"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de paisaje domina en las zonas áridas?",
+      "o": [
+        "Selva",
+        "Prado",
+        "Desierto",
+        "Tundra"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la distancia al nivel del mar?",
+      "o": [
+        "Latitud",
+        "Longitud",
+        "Altitud",
+        "Profundidad"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué fenómeno forma los acantilados costeros?",
+      "o": [
+        "El viento",
+        "La erosión marina",
+        "La actividad volcánica",
+        "Los glaciares"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el pedazo de tierra plano y elevado?",
+      "o": [
+        "Valle",
+        "Plana",
+        "Meseta o meseta",
+        "Cuello"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de vegetación existe en el Mediterráneo?",
+      "o": [
+        "Selva lluviosa",
+        "Matorral mediterráneo",
+        "Tundra",
+        "Sabana"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la línea que une puntos de la misma altitud en un mapa?",
+      "o": [
+        "Meridiano",
+        "Paralelo",
+        "Curva de nivel",
+        "Isogona"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de costa es la que tiene acantilados altos?",
+      "o": [
+        "Cuesta baja",
+        "Costa alta",
+        "Costa deltaica",
+        "Costa arenisca"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la zona de transición entre dos ecosistemas?",
+      "o": [
+        "Bioma",
+        "Ecoto",
+        "Hábitat",
+        "Nicho"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el río más largo de Europa?",
+      "o": [
+        "Rin",
+        "Danubio",
+        "Volga",
+        "Sena"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la mapa que muestra el relieve?",
+      "o": [
+        "Plano",
+        "Mapa político",
+        "Mapa físico",
+        "Mapa climático"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de sol existen en los paisajes desérticos?",
+      "o": [
+        "Sol fértil",
+        "Sol arenoso y árido",
+        "Suelo arcilloso húmedo",
+        "Sol volcánico rico"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman las formas de relieve creadas por los glaciares?",
+      "o": [
+        "Badlands",
+        "Morenas y valles glaciares",
+        "Deltas",
+        "Dolinas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de paisaje caracteriza a las zonas alrededor del ecuador?",
+      "o": [
+        "Tundra",
+        "Selva tropical",
+        "Desierto",
+        "Estepa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el punto más alto de una montaña?",
+      "o": [
+        "Cuello",
+        "Cumbre",
+        "Cresta",
+        "Ladera"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el continente con mayor diversidad de paisajes?",
+      "o": [
+        "Europa",
+        "Asia",
+        "África",
+        "América del Sur"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el campo dedicado al cultivo de cereales?",
+      "o": [
+        "Bosque",
+        "Cultivo de secano",
+        "Prado",
+        "Viña"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipos de paisaje domina el centro de España?",
+      "o": [
+        "Costa litoral",
+        "Meseta",
+        "Monte alpina",
+        "Delta"
+      ],
+      "a": 1
+    }
+  ],
+  "clima": [
+    {
+      "q": "¿Cómo se llama el instrumento que mide la temperatura?",
+      "o": [
+        "Barómetro",
+        "Termómetro",
+        "Higrómetro",
+        "Anemómetro"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué instrumento mide la velocidad del viento?",
+      "o": [
+        "Termómetro",
+        "Barómetro",
+        "Anemómetro",
+        "Higrómetro"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el fenómeno en el que las temperaturas globales aumentan?",
+      "o": [
+        "Lluvia ácida",
+        "Efecto invernadero",
+        "Calentamiento global",
+        "Agujero de la capa de ozono"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de precipitación es la más común?",
+      "o": [
+        "Nieve",
+        "Lluvia",
+        "Granizo",
+        "Niebla"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el viento fuerte y frío que sopla del norte en Cataluña?",
+      "o": [
+        "Gregal",
+        "Tramontana",
+        "Levante",
+        "Garbí"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué clima tiene España en la zona costera mediterránea?",
+      "o": [
+        "Oceánico",
+        "Continental",
+        "Mediterráneo",
+        "Desértico"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el instrumento que mide la humedad del aire?",
+      "o": [
+        "Termómetro",
+        "Barómetro",
+        "Anemómetro",
+        "Higrómetro"
+      ],
+      "a": 3
+    },
+    {
+      "q": "¿Cuál es el fenómeno de precipitación sólida?",
+      "o": [
+        "Lluvia",
+        "Niebla",
+        "Nieve",
+        "Roada"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el estudio del tiempo atmosférico?",
+      "o": [
+        "Climatología",
+        "Meteorología",
+        "Ecología",
+        "Geología"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué gas contribuye más al efecto invernadero?",
+      "o": [
+        "Oxígeno",
+        "Nitrógeno",
+        "Dióxido de carbono",
+        "Argó"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la diferencia entre el tiempo y el clima?",
+      "o": [
+        "No hay diferencia",
+        "El tiempo es puntual, el clima es a largo plazo",
+        "El clima es puntual, el tiempo es a largo plazo",
+        "Son lo mismo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué instrumento mide la presión atmosférica?",
+      "o": [
+        "Termómetro",
+        "Barómetro",
+        "Higrómetro",
+        "Pluviómetro"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el fenómeno por el que el aire caliente sube?",
+      "o": [
+        "Convección",
+        "Conducción",
+        "Radiación",
+        "Inversión térmica"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cuál es el clima de las zonas cercanas al ecuador?",
+      "o": [
+        "Polar",
+        "Templado",
+        "Tropical",
+        "Continental"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la capa de la atmósfera en la que se produce el tiempo?",
+      "o": [
+        "Estratosfera",
+        "Troposfera",
+        "Mesosfera",
+        "Termósfera"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué fenómeno provoca las lluvias torrenciales en la costa mediterránea?",
+      "o": [
+        "Tramontana",
+        "Levante",
+        "Gota fría",
+        "Anticiclón"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la medida de la cantidad de lluvia caída?",
+      "o": [
+        "Temperatura",
+        "Humedad",
+        "Precipitación",
+        "Presión"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de viento lleva humedad del mar hacia el suelo?",
+      "o": [
+        "Viento de tierra",
+        "Brisa marina",
+        "Tramontana",
+        "Gregal"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el calentamiento anormal del Pacífico que afecta al clima mundial?",
+      "o": [
+        "La Niña",
+        "El Niño",
+        "La Tramuntana",
+        "El Anticiclón"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué tipo de nube es plano y en forma de capas?",
+      "o": [
+        "Cúmulo",
+        "Estrato",
+        "Nimbe",
+        "Cirrus"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el viento local que sopla de día del mar hacia el suelo?",
+      "o": [
+        "Tramontana",
+        "Mestral",
+        "Brisa marina",
+        "Garbí"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el clima de las zonas polares?",
+      "o": [
+        "Tropical",
+        "Mediterráneo",
+        "Polar o glaciar",
+        "Continental"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la medida de vapor de agua en el aire?",
+      "o": [
+        "Temperatura",
+        "Humedad relativa",
+        "Presión",
+        "Precipitación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué fenómeno natural produce rayos y truenos?",
+      "o": [
+        "Huracán",
+        "Turb",
+        "Tormenta eléctrica",
+        "Ciclón"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el cambio de clima a largo plazo producido por la actividad humana?",
+      "o": [
+        "Efecto invernadero",
+        "Cambio climático",
+        "Lluvia ácida",
+        "Desertificación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el mes más frío en el hemisferio norte?",
+      "o": [
+        "Noviembre",
+        "Diciembre",
+        "Enero",
+        "Febrero"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman las masas de aire frío que provienen del norte?",
+      "o": [
+        "Anticiclones",
+        "Borrascas árticas",
+        "Frentes fríos",
+        "Inversiones térmicas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el fenómeno por el que el aire se calienta y asciende creando nubes?",
+      "o": [
+        "Inversión térmica",
+        "Convección térmica",
+        "Subsidencia",
+        "Advección"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el instrumento que recoge y mide la lluvia?",
+      "o": [
+        "Higrómetro",
+        "Anemómetro",
+        "Pluviómetro",
+        "Barómetro"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué tipo de clima es el de las islas Canarias?",
+      "o": [
+        "Continental",
+        "Oceánico",
+        "Subtropical",
+        "Mediterráneo"
+      ],
+      "a": 2
+    }
+  ],
+  "historia": [
+    {
+      "q": "¿Cómo se llama el sistema de gobierno donde el poder lo tiene el pueblo?",
+      "o": [
+        "Monarquía",
+        "Democracia",
+        "Oligarquía",
+        "Dictadura"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿A qué civilización pertenecían los faraones?",
+      "o": [
+        "Griega",
+        "Romana",
+        "Egipcia",
+        "Mesopotámica"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el pueblo que habita la Península Ibérica antes de los romanos?",
+      "o": [
+        "Los griegos",
+        "Los fenicios",
+        "Los íberos",
+        "Los celtas"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Quién fue el primer explorador que llegó a América en 1492?",
+      "o": [
+        "Vasco de Gama",
+        "Hernán Cortés",
+        "Cristóbal Colón",
+        "Américo Vespucio"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿En qué época se construyeron las pirámides egipcias?",
+      "o": [
+        "Edad Moderna",
+        "Edad Media",
+        "Edad Antigua",
+        "Edad Contemporánea"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el muro construido por el Imperio Romano en el norte de Britania?",
+      "o": [
+        "Muro de Berlín",
+        "Muralla China",
+        "Muro de Adriano",
+        "Muro de Trajano"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿En qué año cayó el Imperio Romano de Occidente?",
+      "o": [
+        "476 d.",
+        "1492 d.",
+        "1066 d.",
+        "800 dC"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la escritura de los antiguos egipcios?",
+      "o": [
+        "Cuneiforme",
+        "Jeroglíficos",
+        "Alfabeto fenicio",
+        "Runas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué cultura inventó la rueda?",
+      "o": [
+        "Griega",
+        "Egipcia",
+        "Mesopotámica",
+        "Romana"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llaman los guerreros japoneses de la Edad Media?",
+      "o": [
+        "Ninjas",
+        "Samuráis",
+        "Shogunes",
+        "Rōnin"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿En qué año llegó Colón a América?",
+      "o": [
+        "1492",
+        "1500",
+        "1488",
+        "1510"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama la revolución que transformó la producción artesanal en industrial?",
+      "o": [
+        "Revolución Francesa",
+        "Revolución Industrial",
+        "Revolución Americana",
+        "Revolución Agrícola"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Quién fue el líder de la Revolución Americana?",
+      "o": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Benjamín Franklin",
+        "Thomas Jefferson"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿En qué año estalló la Primera Guerra Mundial?",
+      "o": [
+        "1905",
+        "1914",
+        "1918",
+        "1939"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la escritura de los antiguos mesopotámicos?",
+      "o": [
+        "Jeroglíficos",
+        "Runas",
+        "Cuneiforme",
+        "Alfabeto"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿En qué año cayó el Muro de Berlín?",
+      "o": [
+        "1985",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llaman las personas que construyeron las catedrales góticas?",
+      "o": [
+        "Esclavos",
+        "Artesanos y maestros de obra",
+        "Caballeros",
+        "Monjas"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Quién fue el primer hombre en pisar la Luna?",
+      "o": [
+        "Yuri Gagarin",
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "John Glenn"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿En qué año terminó la Segunda Guerra Mundial?",
+      "o": [
+        "1943",
+        "1944",
+        "1945",
+        "1946"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el sistema económico y social de la Edad Media basado en la tierra?",
+      "o": [
+        "Capitalismo",
+        "Socialismo",
+        "Feudalismo",
+        "Mercantilismo"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Quién fue el dictador de la Alemania nazi?",
+      "o": [
+        "Stalin",
+        "Mussolini",
+        "Hitler",
+        "Franco"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué hizo Vasco de Gama en su gran expedición?",
+      "o": [
+        "Legó en América",
+        "Circunnavegó el mundo",
+        "Legó en la India por mar",
+        "Descubrión Australia"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿En qué continente se desarrollaron las primeras civilizaciones?",
+      "o": [
+        "Europa",
+        "Asia y África (Mesopotamia y Egipto)",
+        "América",
+        "Oceanía"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la célebre batalla de 1066 que cambió Inglaterra?",
+      "o": [
+        "Batalla de Hastings",
+        "Batalla de Waterloo",
+        "Batalla de Maratón",
+        "Batalla de Troya"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cuál fue el primer satélite artificial lanzado en el espacio?",
+      "o": [
+        "Apollo 11",
+        "Explorer 1",
+        "Sputnik",
+        "Vostok"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la civilización que creó los Juegos Olímpicos?",
+      "o": [
+        "Romana",
+        "Griega",
+        "Egipcia",
+        "Persa"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿En qué año estalló la Revolución Francesa?",
+      "o": [
+        "1776",
+        "1789",
+        "1800",
+        "1815"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el sistema de esclavitud en EE.UU. que abolió Lincoln?",
+      "o": [
+        "Feudalismo",
+        "Esclavitud",
+        "Colonialismo",
+        "Imperialismo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Quién fue el gran general cartaginés que cruzó los Alpes con elefantes?",
+      "o": [
+        "Escipión",
+        "Aníbal",
+        "César",
+        "Pompeyo"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿En qué año se proclamó la República en España por primera vez?",
+      "o": [
+        "1868",
+        "1873",
+        "1931",
+        "1936"
+      ],
+      "a": 1
+    }
+  ],
+  "societat": [
+    {
+      "q": "¿Cómo se llama el sistema de gobierno donde el rey o reina hereda el poder?",
+      "o": [
+        "Democracia",
+        "República",
+        "Monarquía",
+        "Aristocracia"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuáles son los tres poderes del Estado?",
+      "o": [
+        "Rey, presidente y juez",
+        "Legislativo, ejecutivo y judicial",
+        "Gobierno, oposición y juzgados",
+        "Ejército, policía y justicia"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el documento que recoge los derechos y deberes de los ciudadanos?",
+      "o": [
+        "Ley ordinaria",
+        "Constitución",
+        "Estatuto de autonomía",
+        "Reglamento"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántos años es necesario tener para votar en España?",
+      "o": [
+        "16",
+        "18",
+        "21",
+        "25"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el organismo internacional creado para mantener la paz?",
+      "o": [
+        "OTAN",
+        "Unión Europea",
+        "Naciones Unidas",
+        "UNESCO"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuál es el documento que acredita la identidad de una persona?",
+      "o": [
+        "Pasaporte",
+        "DNI",
+        "Carné de conducir",
+        "Tarjeta sanitaria"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la ley fundamental de un país?",
+      "o": [
+        "Reglamento",
+        "Decreto",
+        "Constitución",
+        "Estatut"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué organismo gobierna la Unión Europea?",
+      "o": [
+        "El Parlamento Europeo y la Comisión Europea",
+        "Sólo el Parlament",
+        "Sólo el Consejo",
+        "El presidente de Alemania"
+      ],
+      "a": 0
+    },
+    {
+      "q": "¿Cómo se llama el impuesto que pagan los ciudadanos por financiar servicios públicos?",
+      "o": [
+        "Multa",
+        "Impuesto",
+        "Deuda",
+        "Crédito"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué derecho permite a los ciudadanos expresar sus opiniones libremente?",
+      "o": [
+        "Derecho al voto",
+        "Libertad de expresión",
+        "Derecho a la vivienda",
+        "Derecho a la salud"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el jefe del Estado en España?",
+      "o": [
+        "Presidente del gobierno",
+        "Rey o Reina",
+        "Ministro del interior",
+        "Presidente del Senado"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuántas comunidades autónomas tiene España?",
+      "o": [
+        "15",
+        "17",
+        "19",
+        "21"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el organismo que hace las leyes en España?",
+      "o": [
+        "El Gobierno",
+        "Las Cortes Generales",
+        "El Tribunal Supremo",
+        "La Casa Real"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué derecho básico garantiza la educación gratuita?",
+      "o": [
+        "Derecho a la salud",
+        "Derecho a la educación",
+        "Derecho al trabajo",
+        "Derecho a la propiedad"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la persona que representa al Estado en otro país?",
+      "o": [
+        "Ministro",
+        "Cónsul",
+        "Embajador",
+        "Delegado"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos miembros tiene el Congreso de los Diputados de España?",
+      "o": [
+        "200",
+        "350",
+        "400",
+        "500"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el acuerdo entre dos o más países?",
+      "o": [
+        "Ley",
+        "Tratado",
+        "Reglamento",
+        "Decreto"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el papel de los sindicatos?",
+      "o": [
+        "Hacer leyes",
+        "Defender los derechos de los trabajadores",
+        "Gestionar hospitales",
+        "Controlar los bancos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el derecho que permite a todos tener un juicio justo?",
+      "o": [
+        "Derecho al voto",
+        "Libertad de expresión",
+        "Tutela judicial efectiva",
+        "Derecho a la propiedad"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué organismo gestiona los conflictos entre ciudadanos en España?",
+      "o": [
+        "El Parlamento",
+        "Los Juzgados y Tribunales",
+        "El Gobierno",
+        "La Policía"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama el documento que reconoce los derechos humanos a nivel mundial?",
+      "o": [
+        "Constitución española",
+        "Tratado de Maastricht",
+        "Declaración Universal de los Derechos Humanos",
+        "Carta Magna"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Qué año entró España en la Unión Europea?",
+      "o": [
+        "1975",
+        "1978",
+        "1986",
+        "1992"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el órgano que controla si las leyes respetan a la Constitución?",
+      "o": [
+        "Tribunal Supremo",
+        "Tribunal Constitucional",
+        "Audiencia Nacional",
+        "Consejo de Estado"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué derecho permite a los trabajadores dejar de trabajar colectivamente?",
+      "o": [
+        "Derecho al voto",
+        "Derecho de huelga",
+        "Derecho a la vivienda",
+        "Derecho a la educación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cómo se llama la moneda de la Unión Europea?",
+      "o": [
+        "Dólar",
+        "Franco",
+        "Euro",
+        "Libra"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cuántos diputados en el Parlamento Europeo tiene España aproximadamente?",
+      "o": [
+        "20",
+        "40",
+        "59",
+        "80"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama el derecho a no ser discriminado por raza, sexo o religión?",
+      "o": [
+        "Derecho al trabajo",
+        "Principio de igualdad",
+        "Derecho a la propiedad",
+        "Libertad de circulación"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Qué organismo se encarga de la salud pública en Cataluña?",
+      "o": [
+        "Ayuntamiento",
+        "Diputació",
+        "Generalidad de Cataluña",
+        "Gobierno de España"
+      ],
+      "a": 2
+    },
+    {
+      "q": "¿Cómo se llama la elección periódica en la que los ciudadanos eligen a sus representantes?",
+      "o": [
+        "Referéndum",
+        "Elecciones",
+        "Plebiscito",
+        "Consulta"
+      ],
+      "a": 1
+    },
+    {
+      "q": "¿Cuál es el máximo órgano judicial de España?",
+      "o": [
+        "Audiencia Nacional",
+        "Tribunal Constitucional",
+        "Tribunal Supremo",
+        "Juzgado de Paz"
+      ],
+      "a": 2
+    }
+  ]
+}
