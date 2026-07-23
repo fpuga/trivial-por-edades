@@ -185,11 +185,34 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
   };
 
   const nextTurn = () => {
+    // Check if current active player won via Quesitos
+    const currentPlayer = players[activePlayerIndex];
+    if (
+      settings.victoryCondition === 'quesitos' &&
+      currentPlayer &&
+      currentPlayer.wedges.length >= 6
+    ) {
+      setWinner(currentPlayer);
+      setStage('game_over');
+      return;
+    }
+
     let nextIndex = activePlayerIndex + 1;
     let nextRound = currentRound;
     if (nextIndex >= players.length) {
       nextIndex = 0;
       nextRound += 1;
+    }
+
+    // Check if total rounds exceeded for Rondas mode
+    if (
+      settings.victoryCondition === 'rondas' &&
+      nextRound > settings.totalRounds
+    ) {
+      const highestPlayer = [...players].sort((a, b) => b.score - a.score)[0];
+      setWinner(highestPlayer);
+      setStage('game_over');
+      return;
     }
 
     setActivePlayerIndex(nextIndex);
@@ -206,6 +229,15 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setActiveCategory(null);
     setActiveQuestion(null);
     setWinner(null);
+    setPlayers((prev) =>
+      prev.map((p) => ({
+        ...p,
+        score: 0,
+        wedges: [],
+        wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
+        streak: 0,
+      }))
+    );
   };
 
   const activePlayer = players[activePlayerIndex] || null;
