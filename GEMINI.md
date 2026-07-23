@@ -17,8 +17,8 @@
 ## Research & Reference Data
 
 - **Guía de Agentes:** [AGENTS.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/AGENTS.md)
-- **Investigación de Referencia:** [AulaPrimaria Trivial](https://www.aulaprimaria.es/trivial-primaria/)
-  - Informe detallado: [docs/research_aula_primaria.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/research_aula_primaria.md)
+- **Diseño de Juego y Pedagogía:** [docs/game_design_and_pedagogy.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/game_design_and_pedagogy.md)
+- **Investigación de Referencia (AulaPrimaria):** [docs/research_aula_primaria.md](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/research_aula_primaria.md)
   - Banco extraído (390 preguntas en español): [examples/aula_primaria/questions_es.json](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/examples/aula_primaria/questions_es.json)
   - Banco convertido al esquema `Question`: [examples/aula_primaria/converted_questions_schema.json](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/examples/aula_primaria/converted_questions_schema.json)
 
@@ -41,6 +41,7 @@
 
 - [ADR 0001: Rango de Edades y Clasificación de Dificultad](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0001-rango-edades-y-clasificacion.md)
 - [ADR 0002: Esquema de Preguntas y Categorías de Contenido](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0002-esquema-de-preguntas-y-categorias.md)
+- [ADR 0003: Modos de Juego y Mecánicas Didácticas](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0003-modos-de-juego-y-mecanicas-didacticas.md)
 
 ## Question Classification Schema
 

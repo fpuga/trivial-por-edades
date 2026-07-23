@@ -6,10 +6,13 @@ Juego de trivial interactivo y visual en castellano para España, adaptado por r
 
 Actualmente en **Fase de Investigación y Planificación** de arquitectura y bancos de preguntas.
 
-- 📖 **Informe de Investigación:** [docs/research_aula_primaria.md](docs/research_aula_primaria.md)
+- 📖 **Informes de Investigación:**
+  - [docs/research_aula_primaria.md](docs/research_aula_primaria.md) (Análisis de AulaPrimaria Trivial)
+  - [docs/game_design_and_pedagogy.md](docs/game_design_and_pedagogy.md) (Gamificación y Pedagogía para 8 años)
 - 📝 **ADRs Registrados:**
   - [ADR 0001: Rango de Edades y Clasificación](docs/adr/0001-rango-edades-y-clasificacion.md)
   - [ADR 0002: Esquema de Preguntas y Categorías](docs/adr/0002-esquema-de-preguntas-y-categorias.md)
+  - [ADR 0003: Modos de Juego y Mecánicas Didácticas](docs/adr/0003-modos-de-juego-y-mecanicas-didacticas.md)
 - 🛠️ **Herramientas Reutilizables:** Ubicadas en `tools/` (extracción y conversión de datos).
 - 📁 **Ejemplos y Semillas:** Ubicadas en `examples/aula_primaria/` (390 preguntas escolares extraídas en español).
 
