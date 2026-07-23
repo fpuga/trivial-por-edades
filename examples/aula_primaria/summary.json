@@ -1,0 +1,137 @@
+{
+  "totalTopics": 13,
+  "topics": [
+    {
+      "id": "univers",
+      "group": "nat",
+      "icon": "🌌",
+      "color": "#4a90e2",
+      "name_es": "El Universo",
+      "name_ca": "L'Univers",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "planeta",
+      "group": "nat",
+      "icon": "🌍",
+      "color": "#2980b9",
+      "name_es": "El Planeta Tierra",
+      "name_ca": "El Planeta Terra",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "roques",
+      "group": "nat",
+      "icon": "💎",
+      "color": "#7f8c8d",
+      "name_es": "Rocas y minerales",
+      "name_ca": "Roques i minerals",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "essersvius",
+      "group": "nat",
+      "icon": "🔬",
+      "color": "#16a085",
+      "name_es": "Los seres vivos",
+      "name_ca": "Els éssers vius",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "plantes",
+      "group": "nat",
+      "icon": "🌿",
+      "color": "#27ae60",
+      "name_es": "Las plantas",
+      "name_ca": "Les plantes",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "animals",
+      "group": "nat",
+      "icon": "🦁",
+      "color": "#4ecb71",
+      "name_es": "Los animales",
+      "name_ca": "Els animals",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "humans",
+      "group": "nat",
+      "icon": "\ud83e變",
+      "color": "#9b59b6",
+      "name_es": "Los humanos",
+      "name_ca": "Els humans",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "materia",
+      "group": "nat",
+      "icon": "⚡",
+      "color": "#f39c12",
+      "name_es": "Materia y energía",
+      "name_ca": "Matèria i energia",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "forces",
+      "group": "nat",
+      "icon": "⚙️",
+      "color": "#d35400",
+      "name_es": "Fuerzas y máquinas",
+      "name_ca": "Forces i màquines",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "paisatges",
+      "group": "soc",
+      "icon": "🏔️",
+      "color": "#1abc9c",
+      "name_es": "Los paisajes",
+      "name_ca": "Els paisatges",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "clima",
+      "group": "soc",
+      "icon": "🌦️",
+      "color": "#3498db",
+      "name_es": "El tiempo y el clima",
+      "name_ca": "El temps i el clima",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "historia",
+      "group": "soc",
+      "icon": "⚔️",
+      "color": "#c0392b",
+      "name_es": "Historia",
+      "name_ca": "Història",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    },
+    {
+      "id": "societat",
+      "group": "soc",
+      "icon": "🏛️",
+      "color": "#8e44ad",
+      "name_es": "Vivir en sociedad",
+      "name_ca": "Viure en societat",
+      "questions_count_es": 30,
+      "questions_count_ca": 30
+    }
+  ],
+  "total_spanish_questions": 390,
+  "total_catalan_questions": 390
+}

@@ -1,0 +1,2288 @@
+{
+  "univers": [
+    {
+      "q": "Quin és el planeta més gran del Sistema Solar?",
+      "o": ["Saturn", "Neptú", "Júpiter", "Urà"],
+      "a": 2
+    },
+    {
+      "q": "Quant de temps tarda la Terra en donar una volta al Sol?",
+      "o": ["24 hores", "1 mes", "365 dies", "7 dies"],
+      "a": 2
+    },
+    {
+      "q": "Quin moviment de la Terra provoca el dia i la nit?",
+      "o": ["Translació", "Rotació", "Precesió", "Nutació"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el nostre sistema planetary?",
+      "o": ["Via Làctia", "Sistema Lunar", "Sistema Solar", "Univers"],
+      "a": 2
+    },
+    {
+      "q": "Quants planetes té el Sistema Solar?",
+      "o": ["7", "8", "9", "10"],
+      "a": 1
+    },
+    {
+      "q": "Quin planeta té els anells més famosos?",
+      "o": ["Júpiter", "Saturn", "Urà", "Neptú"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'estrella més propera a la Terra?",
+      "o": ["Sírius", "Alpha Centauri", "El Sol", "Vega"],
+      "a": 2
+    },
+    {
+      "q": "Quin planeta és el més proper al Sol?",
+      "o": ["Venus", "Mercuri", "Mart", "Terra"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el planeta més llunyà del Sol?",
+      "o": ["Saturn", "Urà", "Júpiter", "Neptú"],
+      "a": 3
+    },
+    {
+      "q": "Quant de temps tarda la Terra a girar sobre si mateixa?",
+      "o": ["12 hores", "24 hores", "48 hores", "7 dies"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la galàxia on es troba el nostre Sistema Solar?",
+      "o": ["Andròmeda", "Via Làctia", "Magallanes", "Triangulum"],
+      "a": 1
+    },
+    {
+      "q": "Quin planeta és conegut com el planeta vermell?",
+      "o": ["Venus", "Júpiter", "Mart", "Saturn"],
+      "a": 2
+    },
+    {
+      "q": "Quantes llunes té Mart?",
+      "o": ["0", "1", "2", "4"],
+      "a": 2
+    },
+    {
+      "q": "Quin és l'objecte del Sistema Solar que no és un planeta però hi orbita?",
+      "o": ["Cometa", "Satèl·lit", "Asteroide", "Tots els anteriors"],
+      "a": 3
+    },
+    {
+      "q": "En quin ordre es troba la Terra des del Sol?",
+      "o": ["2a", "3a", "4a", "5a"],
+      "a": 1
+    },
+    {
+      "q": "Quin planeta té una gran taca vermella?",
+      "o": ["Mart", "Saturn", "Júpiter", "Venus"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el moviment de la Terra al voltant del Sol?",
+      "o": ["Rotació", "Translació", "Revolució", "Orbita"],
+      "a": 1
+    },
+    {
+      "q": "Quin planeta és el més petit del Sistema Solar?",
+      "o": ["Plutó", "Mercuri", "Mart", "Venus"],
+      "a": 1
+    },
+    {
+      "q": "Quin fenomen es produeix quan la Lluna tapa el Sol completament?",
+      "o": ["Eclipsi lunar", "Eclipsi solar", "Solstici", "Equinocci"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la zona fosca de la Lluna quan no rep llum solar directa?",
+      "o": ["Lluna plena", "Lluna nova", "Creixent", "Minvant"],
+      "a": 1
+    },
+    {
+      "q": "Quants anys llum dista la Via Làctia d'una punta a l'altra?",
+      "o": ["1.000", "10.000", "100.000", "1.000.000"],
+      "a": 2
+    },
+    {
+      "q": "Quin és el planeta més calent del Sistema Solar?",
+      "o": ["Mercuri", "Venus", "Mart", "Terra"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu una roca espacial que cau a la Terra?",
+      "o": ["Cometa", "Asteroide", "Meteorit", "Satèl·lit"],
+      "a": 2
+    },
+    {
+      "q": "Quantes estrelles té la nostra galàxia aproximadament?",
+      "o": ["Milions", "Milers de milions", "Bilions", "Una sola"],
+      "a": 1
+    },
+    {
+      "q": "Quin instrument s'utilitza per observar els astres?",
+      "o": ["Microscopi", "Telescopi", "Prismàtics", "Lupa"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la persona que estudia l'Univers?",
+      "o": ["Biòleg", "Astrònom", "Geòleg", "Físic"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el satèl·lit natural de la Terra?",
+      "o": ["Fobos", "Europa", "La Lluna", "Tità"],
+      "a": 2
+    },
+    {
+      "q": "Quantes fases té la Lluna?",
+      "o": ["2", "3", "4", "6"],
+      "a": 2
+    },
+    {
+      "q": "Quin planet és conegut pel seu color blau intens?",
+      "o": ["Terra", "Neptú", "Urà", "Venus"],
+      "a": 1
+    },
+    {
+      "q": "Quin any va arribar l'home a la Lluna per primera vegada?",
+      "o": ["1959", "1965", "1969", "1972"],
+      "a": 2
+    }
+  ],
+  "planeta": [
+    {
+      "q": "Com es diu la capa exterior sòlida de la Terra?",
+      "o": ["Mantell", "Nucli", "Escorça terrestre", "Hidrosfera"],
+      "a": 2
+    },
+    {
+      "q": "Quin percentatge de la superfície terrestre és aigua?",
+      "o": ["50%", "60%", "70%", "80%"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el moviment de les plaques tectòniques?",
+      "o": ["Erosió", "Deriva continental", "Sedimentació", "Vulcanisme"],
+      "a": 1
+    },
+    {
+      "q": "Quins són els tres estats de la matèria de l'aigua a la Terra?",
+      "o": [
+        "Sòlid, líquid, gasós",
+        "Sòlid, líquid, plasma",
+        "Líquid, gasós, plasma",
+        "Sòlid, gasós, plasma"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Quants continents té la Terra?",
+      "o": ["4", "5", "6", "7"],
+      "a": 3
+    },
+    {
+      "q": "Com es diu la capa de la Terra formada per gasos?",
+      "o": ["Hidrosfera", "Litosfera", "Biosfera", "Atmosfera"],
+      "a": 3
+    },
+    {
+      "q": "Quin gas és el majoritari a l'atmosfera terrestre?",
+      "o": ["Oxigen", "Diòxid de carboni", "Nitrogen", "Argó"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el pol de la Terra que sempre apunta cap al nord?",
+      "o": ["Pol Sud", "Pol Nord", "Equador", "Meridià"],
+      "a": 1
+    },
+    {
+      "q": "Quantes capes principals té la Terra?",
+      "o": ["2", "3", "4", "5"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el continent més gran del món?",
+      "o": ["Amèrica", "Àfrica", "Àsia", "Antàrtida"],
+      "a": 2
+    },
+    {
+      "q": "On es troben els volcans i els terratrèmols principalment?",
+      "o": [
+        "En el centre dels continents",
+        "A les vores de les plaques tectòniques",
+        "Als pols",
+        "En el fons dels oceans"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la línia imaginària que divideix la Terra en dos hemisferis?",
+      "o": [
+        "Meridià de Greenwich",
+        "Tròpic de Càncer",
+        "Equador",
+        "Cercle Polar"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'oceà més gran del planeta?",
+      "o": ["Atlàntic", "Índic", "Àrtic", "Pacífic"],
+      "a": 3
+    },
+    {
+      "q": "Quina és la muntanya més alta de la Terra?",
+      "o": ["Mont Blanc", "Everest", "Aconcagua", "Kilimanjaro"],
+      "a": 1
+    },
+    {
+      "q": "Quin fenomen natural produeix els terratrèmols?",
+      "o": [
+        "L'erosió",
+        "El moviment de plaques tectòniques",
+        "Les marees",
+        "El vent"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el procés pel qual l'aigua puja a l'atmosfera?",
+      "o": ["Condensació", "Precipitació", "Evaporació", "Infiltració"],
+      "a": 2
+    },
+    {
+      "q": "Quin és el riu més llarg del món?",
+      "o": ["Amazones", "Nil", "Yangtsé", "Misisipi"],
+      "a": 1
+    },
+    {
+      "q": "On es troba el punt més profund dels oceans?",
+      "o": [
+        "Oceà Atlàntic",
+        "Oceà Índic",
+        "Fossa de les Mariannes",
+        "Mar Mediterrani"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus d'energia prové del calor interior de la Terra?",
+      "o": ["Solar", "Eòlica", "Geotèrmica", "Hidroelèctrica"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la roca fosa del interior de la Terra?",
+      "o": ["Granit", "Magma", "Basalt", "Pissarra"],
+      "a": 1
+    },
+    {
+      "q": "Quin percentatge de l'aigua de la Terra és dolça?",
+      "o": ["3%", "10%", "25%", "50%"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu el procés natural de desgast de les roques?",
+      "o": ["Sedimentació", "Volcànic", "Erosió", "Tectònic"],
+      "a": 2
+    },
+    {
+      "q": "Quin oceà banya les costes d'Espanya per l'est?",
+      "o": ["Atlàntic", "Pacífic", "Mediterrani", "Índic"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la capa d'ozó?",
+      "o": ["Troposfera", "Estratosfera", "Mesosfera", "Termosfera"],
+      "a": 1
+    },
+    {
+      "q": "Quina força manté els objectes a la superfície terrestre?",
+      "o": ["Magnetisme", "Gravetat", "Fricció", "Tensió"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen les zones gelades als pols?",
+      "o": ["Deserts", "Sabanes", "Calottes polars", "Tundres"],
+      "a": 2
+    },
+    {
+      "q": "Quin és el continent més petit del món?",
+      "o": ["Europa", "Oceania", "Antàrtida", "Amèrica del Nord"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el moviment de l'aigua entre l'atmosfera i la superfície terrestre?",
+      "o": [
+        "Cicle de l'aigua",
+        "Cicle del carboni",
+        "Cicle del nitrogen",
+        "Cicle del fòsfor"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Quants oceans hi ha al planeta?",
+      "o": ["3", "4", "5", "6"],
+      "a": 2
+    },
+    {
+      "q": "On es produeix la fotosíntesi a la Terra?",
+      "o": [
+        "A l'interior de la terra",
+        "Als oceans i boscos",
+        "Als deserts",
+        "Als pols"
+      ],
+      "a": 1
+    }
+  ],
+  "roques": [
+    {
+      "q": "Com es classifiquen les roques segons el seu origen?",
+      "o": [
+        "Dures, toves i líquides",
+        "Ígnies, sedimentàries i metamòrfiques",
+        "Minerals, pedres i cristalls",
+        "Terres, sorres i argiles"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es formen les roques ígnies?",
+      "o": [
+        "Per sedimentació",
+        "Per pressió i calor",
+        "Per refredament del magma",
+        "Per erosió"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quina roca s'utilitza molt en construcció i és de color gris?",
+      "o": ["Granit", "Marbre", "Basalt", "Pissarra"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la ciència que estudia les roques i minerals?",
+      "o": ["Biologia", "Geologia", "Química", "Física"],
+      "a": 1
+    },
+    {
+      "q": "Quin mineral és el més dur conegut?",
+      "o": ["Or", "Ferro", "Diamant", "Quars"],
+      "a": 2
+    },
+    {
+      "q": "Com es formen les roques sedimentàries?",
+      "o": [
+        "Per erupció volcànica",
+        "Per acumulació de sediments",
+        "Per pressió i calor extrems",
+        "Per refredament ràpid"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin mineral brilla com un mirall i és molt comú?",
+      "o": ["Mica", "Or", "Plata", "Coure"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la pedra que es forma als estalagmites?",
+      "o": ["Granit", "Calcita", "Basalt", "Quars"],
+      "a": 1
+    },
+    {
+      "q": "Quina roca prové directament d'una erupció volcànica?",
+      "o": ["Marbre", "Pissarra", "Basalt", "Calcàries"],
+      "a": 2
+    },
+    {
+      "q": "Quin mineral és molt utilitzat per fer joies i és brillant?",
+      "o": ["Ferro", "Alumini", "Or", "Coure"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen les roques formades per pressió i calor extrems?",
+      "o": ["Ígnies", "Sedimentàries", "Metamòrfiques", "Volcàniques"],
+      "a": 2
+    },
+    {
+      "q": "Quin mineral és molt important per a la salut dels ossos?",
+      "o": ["Ferro", "Calci", "Potassi", "Magnesi"],
+      "a": 1
+    },
+    {
+      "q": "On es troben normalment les roques sedimentàries?",
+      "o": [
+        "A l'interior de volcans",
+        "En el fons del mar o llacs",
+        "A les muntanyes altes",
+        "Als deserts"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin mineral és el principal component de la sorra de la platja?",
+      "o": ["Feldspat", "Calcita", "Quars", "Mica"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el procés de formació de roques al llarg del temps?",
+      "o": [
+        "Cicle de les roques",
+        "Erosió",
+        "Sedimentació",
+        "Cristal·lització"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Quina és la roca més abundant a l'escorça terrestre?",
+      "o": ["Basalt", "Granit", "Calcària", "Pissarra"],
+      "a": 1
+    },
+    {
+      "q": "Quin mineral és utilitzat per fer llapis?",
+      "o": ["Grafit", "Quars", "Feldspat", "Calcita"],
+      "a": 0
+    },
+    {
+      "q": "Com es diuen els forats profunds on s'extreuen minerals?",
+      "o": ["Pedreres", "Mines", "Pous", "Galeries"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de roca pot contenir fòssils?",
+      "o": ["Ígnies", "Metamòrfiques", "Sedimentàries", "Volcàniques"],
+      "a": 2
+    },
+    {
+      "q": "Quin mineral brillant i vermell s'utilitza en joieria?",
+      "o": ["Rubí", "Esmeralda", "Topazi", "Ametista"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la roca que es forma quan el magma es refreda lentament?",
+      "o": ["Basalt", "Obsidiana", "Granit", "Pumita"],
+      "a": 2
+    },
+    {
+      "q": "Quin mineral és un bon conductor de l'electricitat?",
+      "o": ["Quars", "Coure", "Calcita", "Mica"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen els minerals que brillen en la foscor?",
+      "o": ["Fluorescents", "Radioactius", "Luminescents", "Translúcids"],
+      "a": 0
+    },
+    {
+      "q": "Quin tipus de terreny és molt bo per a l'agricultura?",
+      "o": ["Roca volcànica", "Sorra", "Argila i humus", "Pedra calcària"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la pedra molt lleuera que flota a l'aigua?",
+      "o": ["Basalt", "Pumita", "Obsidiana", "Granit"],
+      "a": 1
+    },
+    {
+      "q": "Quin mineral és el component principal del guix?",
+      "o": ["Quars", "Calcita", "Guix (sulfat de calci)", "Mica"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen els minerals de colors que s'utilitzen per fer joies?",
+      "o": ["Metalls", "Gemmes o pedres precioses", "Silicats", "Carbonats"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de roca es forma sota gran pressió sense necessitat de fondre's?",
+      "o": ["Ígnia", "Sedimentària", "Metamòrfica", "Volcànica"],
+      "a": 2
+    },
+    {
+      "q": "Quin mineral és tan suau que es ralla amb l'ungla?",
+      "o": ["Diamant", "Quars", "Talc", "Feldspat"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'estudi dels fòssils?",
+      "o": ["Geologia", "Paleontologia", "Biologia", "Arqueologia"],
+      "a": 1
+    }
+  ],
+  "essersvius": [
+    {
+      "q": "Quins dels següents NO és un ésser viu?",
+      "o": ["Fong", "Bacteri", "Pedra", "Planta"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la unitat bàsica de tots els éssers vius?",
+      "o": ["Àtom", "Molècula", "Cèl·lula", "Teixit"],
+      "a": 2
+    },
+    {
+      "q": "Quins éssers vius fabriquen el seu propi aliment?",
+      "o": ["Animals", "Fongs", "Plantes", "Bacteris"],
+      "a": 2
+    },
+    {
+      "q": "Quants regnes de la vida hi ha?",
+      "o": ["3", "4", "5", "6"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el procés de reproducció sense parella?",
+      "o": ["Sexual", "Asexual", "Híbrida", "Binària"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'ésser viu unicel·lular més comú?",
+      "o": ["Ameba", "Llevat", "Bacteri", "Alga"],
+      "a": 2
+    },
+    {
+      "q": "Quina és la característica que diferencia els éssers vius dels no vius?",
+      "o": [
+        "Tenir color",
+        "Néixer, créixer, reproduir-se i morir",
+        "Tenir forma",
+        "Moure's"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'estudi dels éssers vius?",
+      "o": ["Geologia", "Física", "Biologia", "Química"],
+      "a": 2
+    },
+    {
+      "q": "Quin grup d'éssers vius no té cèl·lules pròpies?",
+      "o": ["Bacteris", "Fongs", "Virus", "Plantes"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen els éssers vius formats per una sola cèl·lula?",
+      "o": [
+        "Pluricel·lulars",
+        "Unicel·lulars",
+        "Multicel·lulars",
+        "Acèl·lulars"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quines funcions vitals tenen tots els éssers vius?",
+      "o": [
+        "Nutrició, relació i reproducció",
+        "Menjar, dormir i créixer",
+        "Respirar, caminar i parlar",
+        "Nedar, volar i córrer"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Com es diu el procés de canvi d'un ésser viu al llarg del seu cicle vital?",
+      "o": ["Mutació", "Evolució", "Creixement", "Metamorfosi"],
+      "a": 2
+    },
+    {
+      "q": "Quin grup d'éssers vius no pot fabricar el seu aliment?",
+      "o": ["Plantes", "Algues", "Fongs", "Cianobacteris"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen els éssers vius que viuen a expenses d'un altre?",
+      "o": ["Simbiòtics", "Comensals", "Paràsits", "Predadors"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de cèl·lula no té nucli definit?",
+      "o": ["Eucariota", "Procariota", "Animal", "Vegetal"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la teoria que explica l'origen dels éssers vius actuals?",
+      "o": [
+        "Teoria de la gravetat",
+        "Teoria de l'evolució",
+        "Teoria atòmica",
+        "Teoria del Big Bang"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin científic va proposar la teoria de l'evolució?",
+      "o": ["Newton", "Einstein", "Darwin", "Pasteur"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen els éssers vius que es nodreixen de matèria orgànica en descomposició?",
+      "o": ["Productors", "Consumidors", "Descomponedors", "Paràsits"],
+      "a": 2
+    },
+    {
+      "q": "Quina part de la cèl·lula conté la informació genètica?",
+      "o": ["Membrana", "Citoplasma", "Nucli", "Mitocondri"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la reproducció en la qual intervenen dos organismes?",
+      "o": ["Asexual", "Sexual", "Gemació", "Fragmentació"],
+      "a": 1
+    },
+    {
+      "q": "Quin grup inclou bacteris, fongs, plantes i animals?",
+      "o": ["Ecosistema", "Bioesfera", "Comunitat", "Regnes de la vida"],
+      "a": 3
+    },
+    {
+      "q": "Com es diu la cadena alimentària quan representa totes les relacions tròfiques?",
+      "o": [
+        "Cadena tròfica",
+        "Xarxa tròfica",
+        "Piràmide alimentària",
+        "Cicle de la vida"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin ésser viu pot sobreviure en condicions extremes com el gel o el desert?",
+      "o": ["Elefant", "Tardígrad", "Lleó", "Àguila"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el lloc on viuen naturalment els éssers vius d'una espècie?",
+      "o": ["Nínxol", "Hàbitat", "Bioma", "Ecosistema"],
+      "a": 1
+    },
+    {
+      "q": "Quin procés permet als éssers vius obtenir energia de l'aliment?",
+      "o": ["Fotosíntesi", "Respiració cel·lular", "Digestió", "Absorció"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la relació entre dos éssers vius en la qual tots dos en surten beneficiats?",
+      "o": ["Parasitisme", "Comensalisme", "Mutualisme", "Depredació"],
+      "a": 2
+    },
+    {
+      "q": "Quin instrument permet veure cèl·lules i microorganismes?",
+      "o": ["Telescopi", "Microscopi", "Prismàtics", "Lupa"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la informació hereditària que es transmet de pares a fills?",
+      "o": ["Citoplasma", "Proteïna", "Gen / ADN", "Membrana"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus d'ésser viu produeix oxigen com a subproducte de la fotosíntesi?",
+      "o": ["Animals", "Fongs", "Plantes", "Bacteris anaerobis"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el conjunt de tots els éssers vius del planeta?",
+      "o": ["Ecosistema", "Biosfera", "Bioma", "Comunitat"],
+      "a": 1
+    }
+  ],
+  "plantes": [
+    {
+      "q": "Quina part de la planta absorbeix l'aigua del sòl?",
+      "o": ["Les fulles", "Les flors", "Les arrels", "Les branques"],
+      "a": 2
+    },
+    {
+      "q": "Quina part de la planta fa la fotosíntesi?",
+      "o": ["Les arrels", "Les fulles", "Les flors", "Les llavors"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el procés pel qual les plantes fabriquen el seu aliment?",
+      "o": ["Respiració", "Fotosíntesi", "Nutrició", "Germinació"],
+      "a": 1
+    },
+    {
+      "q": "Quin gas absorbeixen les plantes durant la fotosíntesi?",
+      "o": ["Oxigen", "Nitrogen", "Diòxid de carboni", "Vapor d'aigua"],
+      "a": 2
+    },
+    {
+      "q": "Quin gas alliberen les plantes durant la fotosíntesi?",
+      "o": ["Diòxid de carboni", "Nitrogen", "Oxigen", "Metà"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen les plantes que perden les fulles a la tardor?",
+      "o": ["Perennifòlies", "Caduques", "Xeròfites", "Hidròfites"],
+      "a": 1
+    },
+    {
+      "q": "Quin animal pol·linitza moltes flors?",
+      "o": ["Formiga", "Abella", "Cargol", "Llimac"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la substància verda de les fulles?",
+      "o": ["Glucosa", "Clorofil·la", "Saba", "Proteïna"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de planta no té flors ni llavors?",
+      "o": ["Angiosperma", "Gimnosperma", "Falguera", "Cactus"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la part de la planta que protegeix la llavor?",
+      "o": ["Pètal", "Sèpal", "Fruit", "Tija"],
+      "a": 2
+    },
+    {
+      "q": "Quina part de la planta transporta la saba?",
+      "o": ["Les arrels", "Les fulles", "La tija", "Les flors"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la llavor quan comença a créixer?",
+      "o": ["Germinació", "Floració", "Fecundació", "Pol·linització"],
+      "a": 0
+    },
+    {
+      "q": "Quines plantes viuen en llocs amb poca aigua?",
+      "o": ["Hidròfites", "Xeròfites", "Mesòfites", "Epífites"],
+      "a": 1
+    },
+    {
+      "q": "Quin nutrients absorbeixen les arrels a part de l'aigua?",
+      "o": [
+        "Oxigen i glucosa",
+        "Minerals del sòl",
+        "Diòxid de carboni",
+        "Llum solar"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen les plantes sense tija, arrels ni fulles verdaderes?",
+      "o": ["Molses", "Falgueres", "Coníferes", "Cactus"],
+      "a": 0
+    },
+    {
+      "q": "On es troben les llavors de les plantes amb flor?",
+      "o": ["A les arrels", "A les fulles", "Al fruit", "A la tija"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el transport de pol·len d'una flor a una altra?",
+      "o": ["Germinació", "Fecundació", "Pol·linització", "Floració"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de planta no té arrels ni fulles i viu adherida a roques?",
+      "o": ["Molsa", "Falguera", "Líquen", "Alga"],
+      "a": 2
+    },
+    {
+      "q": "Quina és la funció principal de les flors?",
+      "o": [
+        "Fer fotosíntesi",
+        "Absorbir aigua",
+        "Reproduir-se",
+        "Transportar saba"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen les plantes amb llavors nues, com el pi?",
+      "o": ["Angiospermes", "Gimnospermes", "Pteridòfits", "Briòfits"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el conjunt d'arrels d'una planta?",
+      "o": ["Tija", "Rizoma", "Sistema radicular", "Bulb"],
+      "a": 2
+    },
+    {
+      "q": "Quin organel de la cèl·lula vegetal fa la fotosíntesi?",
+      "o": ["Mitocondri", "Nucli", "Cloroplast", "Vacúol"],
+      "a": 2
+    },
+    {
+      "q": "Quina substància fabriquen les plantes durant la fotosíntesi?",
+      "o": ["Proteïna", "Glucosa", "Lípids", "Vitamines"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen les plantes que viuen a l'aigua?",
+      "o": ["Xeròfites", "Mesòfites", "Hidròfites", "Epífites"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus d'arrel s'enfila als murs, com la d'heura?",
+      "o": ["Pivot", "Fasciculada", "Adventícia", "Aèria"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el moviment de les plantes cap a la llum?",
+      "o": ["Gravitropisme", "Fototropisme", "Tigmotropisme", "Hidrotropisme"],
+      "a": 1
+    },
+    {
+      "q": "Quina planta carnívora és la més coneguda?",
+      "o": ["Venus atrapamosques", "Drosera", "Nèpenthes", "Sarracènia"],
+      "a": 0
+    },
+    {
+      "q": "Quin paper juguen les arrels en prevenció de l'erosió?",
+      "o": [
+        "Cap paper",
+        "Eviten que el sòl s'erosioni",
+        "Absorbeixen llum",
+        "Produeixen oxigen"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la saba que porta nutrients des de les fulles a la resta de la planta?",
+      "o": ["Saba bruta", "Saba elaborada", "Saba mineral", "Saba pura"],
+      "a": 1
+    },
+    {
+      "q": "Quin any de vida té en general un arbre mil·lenari com l'olivera?",
+      "o": ["100 anys", "500 anys", "Més de 1000 anys", "50 anys"],
+      "a": 2
+    }
+  ],
+  "animals": [
+    {
+      "q": "Quins animals són de sang calenta?",
+      "o": [
+        "Peixos i rèptils",
+        "Mamífers i ocells",
+        "Amfibis i peixos",
+        "Rèptils i ocells"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'únic mamífer capaç de volar?",
+      "o": ["El pingüí", "El ratpenat", "El colom", "La llúdria"],
+      "a": 1
+    },
+    {
+      "q": "Com respiren els peixos?",
+      "o": ["Per pulmons", "Per la pell", "Per brànquies", "Per tràquees"],
+      "a": 2
+    },
+    {
+      "q": "Quin grup d'animals fa metamorfosi?",
+      "o": ["Mamífers", "Ocells", "Amfibis", "Rèptils"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el rèptil més gran del món?",
+      "o": [
+        "Llangardaix gegant",
+        "Cocodril marí",
+        "Dragó de Komodo",
+        "Pitó reticulada"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Els ornitorrincs i les equidnes són mamífers que...",
+      "o": [
+        "Fan metamorfosi",
+        "Ponen ous",
+        "Produeixen llet sense glàndules",
+        "Tenen brànquies"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin mamífer marí és el més gran de tots?",
+      "o": ["El dofí", "L'orquet", "La balena blava", "El tauró balena"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen els animals que mengen tant plantes com animals?",
+      "o": ["Herbívors", "Carnívors", "Omnívors", "Paràsits"],
+      "a": 2
+    },
+    {
+      "q": "Quin animal és conegut per canviar de color?",
+      "o": ["Tortuga", "Camaleó", "Llangardaix", "Salamandra"],
+      "a": 1
+    },
+    {
+      "q": "Quina és la característica principal dels amfibis?",
+      "o": [
+        "Pell coberta d'escates",
+        "Viuen tant a l'aigua com a terra",
+        "Volen sempre",
+        "Són tots venenosos"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el grup d'animals sense columna vertebral?",
+      "o": ["Vertebrats", "Invertebrats", "Amfibis", "Rèptils"],
+      "a": 1
+    },
+    {
+      "q": "Quin insecte fa la mel?",
+      "o": ["Papallona", "Formiga", "Abella", "Vespa"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen les cries dels mamífers que es desenvolupen dins d'una bossa?",
+      "o": ["Ovípars", "Marsupials", "Vivípars", "Amniotes"],
+      "a": 1
+    },
+    {
+      "q": "Quin animal té el coll més llarg del món?",
+      "o": ["Elefant", "Jirafa", "Camell", "Hipopòtam"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen els animals que neixen d'un ou?",
+      "o": ["Vivípars", "Ovípars", "Ovovivípars", "Marsupials"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'animal terrestre més ràpid del món?",
+      "o": ["Lleó", "Guepard", "Cavall", "Antílop"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el grup d'animals artròpodes amb 8 potes?",
+      "o": ["Insectes", "Miríàpodes", "Aràcnids", "Crustacis"],
+      "a": 2
+    },
+    {
+      "q": "Quin animal té la gestació més llarga?",
+      "o": ["Lleó", "Elefant", "Balena", "Jirafa"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen els animals que viuen al mar però respiren aire?",
+      "o": ["Peixos", "Mamífers marins", "Mol·luscs", "Equinoderms"],
+      "a": 1
+    },
+    {
+      "q": "Quin animal és conegut per la seva trompa llarga?",
+      "o": ["Hipopòtam", "Rinoceront", "Elefant", "Tapir"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen les plomes que cobreixen el cos dels ocells?",
+      "o": ["Escates", "Pèl", "Plomatge", "Cutícula"],
+      "a": 2
+    },
+    {
+      "q": "Quin és l'animal amb la vista més aguda?",
+      "o": ["Lleó", "Àguila", "Falcó peregrí", "Guepard"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen els animals que dormen tot l'hivern?",
+      "o": ["Migradors", "Hibernadors", "Noctàmbuls", "Estivadors"],
+      "a": 1
+    },
+    {
+      "q": "Quants potes té un insecte?",
+      "o": ["4", "6", "8", "10"],
+      "a": 1
+    },
+    {
+      "q": "Quin animal construeix dics als rius?",
+      "o": ["Llontra", "Castor", "Llebre d'aigua", "Llúdria"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el so que fan les abelles?",
+      "o": ["Brum brum", "Zumzeig", "Ronc", "Xiulet"],
+      "a": 1
+    },
+    {
+      "q": "Quin rèptil pot regenerar la cua perduda?",
+      "o": ["Cocodril", "Serp", "Llangardaix", "Tortuga"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la ciència que estudia els animals?",
+      "o": ["Botànica", "Zoologia", "Ecologia", "Etologia"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'animal no volador més gran del món?",
+      "o": ["Pingüí gegant", "Estruç", "Nandú", "Casuari"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen els animals que es mouen d'un lloc a un altre segons les estacions?",
+      "o": ["Hibernadors", "Migradors", "Nòmades", "Sedentaris"],
+      "a": 1
+    }
+  ],
+  "humans": [
+    {
+      "q": "Quin és l'òrgan principal de l'aparell circulatori?",
+      "o": ["El pulmó", "El cor", "El fetge", "El ronyó"],
+      "a": 1
+    },
+    {
+      "q": "Quants sentits té el cos humà?",
+      "o": ["3", "4", "5", "6"],
+      "a": 2
+    },
+    {
+      "q": "Quin és l'os més llarg del cos humà?",
+      "o": ["Cúbit", "Fèmur", "Tíbia", "Húmer"],
+      "a": 1
+    },
+    {
+      "q": "Quantes vèrtebres té la columna vertebral humana?",
+      "o": ["24", "33", "40", "28"],
+      "a": 1
+    },
+    {
+      "q": "Quin òrgan filtra la sang i produeix orina?",
+      "o": ["Fetge", "Pulmó", "Ronyó", "Pàncrees"],
+      "a": 2
+    },
+    {
+      "q": "Quants ossos té el cos humà adult?",
+      "o": ["106", "206", "306", "406"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'òrgan més gran del cos humà?",
+      "o": ["El fetge", "L'estómac", "La pell", "El cervell"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la substància vermella que porta oxigen a la sang?",
+      "o": ["Hemoglobina", "Glucosa", "Hormona", "Adrenalina"],
+      "a": 0
+    },
+    {
+      "q": "Quin sistema del cos controla tots els moviments i pensaments?",
+      "o": ["Digestiu", "Circulatori", "Nerviós", "Muscular"],
+      "a": 2
+    },
+    {
+      "q": "Quantes cambres té el cor humà?",
+      "o": ["2", "3", "4", "5"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el procés de transformació dels aliments en nutrients?",
+      "o": ["Respiració", "Digestió", "Circulació", "Excreció"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el sentit que utilitza l'orella?",
+      "o": ["Vista", "Olfacte", "Oïda", "Gust"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el múscul que ens ajuda a respirar?",
+      "o": ["Bíceps", "Diafragma", "Quadríceps", "Trapezi"],
+      "a": 1
+    },
+    {
+      "q": "Quantes dents de llet té un nen?",
+      "o": ["16", "20", "24", "28"],
+      "a": 1
+    },
+    {
+      "q": "Quin òrgan produeix la bilis per ajudar a la digestió?",
+      "o": ["Pàncrees", "Estómac", "Fetge", "Intestí"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la capa exterior del cos que ens protegeix?",
+      "o": ["Dermis", "Pell", "Múscul", "Teixit"],
+      "a": 1
+    },
+    {
+      "q": "Quin sentit utilitzen els receptors de la llengua?",
+      "o": ["Vista", "Tacte", "Gust", "Olfacte"],
+      "a": 2
+    },
+    {
+      "q": "Quants pulmóns té el cos humà?",
+      "o": ["1", "2", "3", "4"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen els vasos sanguinis que porten sang del cor als teixits?",
+      "o": ["Venes", "Artèries", "Capil·lars", "Limfàtics"],
+      "a": 1
+    },
+    {
+      "q": "Quin òrgan produeix insulina?",
+      "o": ["Fetge", "Ronyó", "Pàncrees", "Tiroides"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'aparell que permet la reproducció humana?",
+      "o": ["Circulatori", "Reproductor", "Excretor", "Nerviós"],
+      "a": 1
+    },
+    {
+      "q": "Quantes costelles té el cos humà?",
+      "o": ["10 parells", "12 parells", "14 parells", "8 parells"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el sentit relacionat amb el nas?",
+      "o": ["Gust", "Tacte", "Olfacte", "Oïda"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la part del cervell que controla l'equilibri?",
+      "o": ["Cerebel", "Còrtex", "Bulb", "Hipotàlem"],
+      "a": 0
+    },
+    {
+      "q": "Quants litres de sang té aproximadament un adult?",
+      "o": ["3 litres", "5 litres", "8 litres", "10 litres"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el glòbul que combaten les infeccions?",
+      "o": ["Glòbul vermell", "Plaqueta", "Glòbul blanc", "Hemoglobina"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la unió de dos ossos?",
+      "o": ["Lligament", "Articulació", "Tendó", "Cartílag"],
+      "a": 1
+    },
+    {
+      "q": "Quin vitamin produeix la pell quan li dóna el sol?",
+      "o": ["Vitamina A", "Vitamina B", "Vitamina C", "Vitamina D"],
+      "a": 3
+    },
+    {
+      "q": "Com es diu l'aparell que transforma l'aliment en energia?",
+      "o": ["Circulatori", "Nerviós", "Digestiu", "Excretor"],
+      "a": 2
+    },
+    {
+      "q": "Quants cromosomes té una cèl·lula humana normal?",
+      "o": ["23", "46", "48", "44"],
+      "a": 1
+    }
+  ],
+  "materia": [
+    {
+      "q": "Quins són els tres estats de la matèria?",
+      "o": [
+        "Sòlid, líquid, plasma",
+        "Sòlid, líquid, gasós",
+        "Sòlid, gasós, energia",
+        "Líquid, gasós, plasma"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el canvi d'estat de sòlid a líquid?",
+      "o": ["Evaporació", "Condensació", "Fusió", "Solidificació"],
+      "a": 2
+    },
+    {
+      "q": "Quin és l'element químic més abundant a l'univers?",
+      "o": ["Oxigen", "Hidrogen", "Carboni", "Heli"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la unitat bàsica de la matèria?",
+      "o": ["Molècula", "Àtom", "Cèl·lula", "Ió"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus d'energia és la llum del sol?",
+      "o": ["Química", "Nuclear", "Radiant/solar", "Cinètica"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el canvi de líquid a gas?",
+      "o": ["Condensació", "Fusió", "Solidificació", "Evaporació"],
+      "a": 3
+    },
+    {
+      "q": "Quin material condueix millor l'electricitat?",
+      "o": ["Plàstic", "Fusta", "Metall", "Vidre"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la propietat que fa que els imants s'atreguin?",
+      "o": ["Electricitat", "Magnetisme", "Gravetat", "Fricció"],
+      "a": 1
+    },
+    {
+      "q": "Quin color absorbeix més calor?",
+      "o": ["Blanc", "Groc", "Verd", "Negre"],
+      "a": 3
+    },
+    {
+      "q": "Com es diu el canvi de gas a líquid?",
+      "o": ["Evaporació", "Condensació", "Fusió", "Solidificació"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus d'energia s'emmagatzema als aliments?",
+      "o": ["Cinètica", "Elèctrica", "Química", "Lumínica"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'energia del moviment?",
+      "o": ["Potencial", "Cinètica", "Química", "Tèrmica"],
+      "a": 1
+    },
+    {
+      "q": "Quin material és aïllant de la calor?",
+      "o": ["Metall", "Vidre", "Llana", "Coure"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la transferència de calor per contacte directe?",
+      "o": ["Convecció", "Radiació", "Conducció", "Irradiació"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus d'ona és el so?",
+      "o": ["Electromagnètica", "Mecànica", "Lluminosa", "Radiant"],
+      "a": 1
+    },
+    {
+      "q": "Quin color de la llum té la freqüència més alta?",
+      "o": ["Vermell", "Groc", "Verd", "Violat"],
+      "a": 3
+    },
+    {
+      "q": "Com es diu l'energia emmagatzemada per la posició d'un objecte?",
+      "o": ["Cinètica", "Potencial", "Química", "Tèrmica"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'estat de la matèria on les molècules estan més separades?",
+      "o": ["Sòlid", "Líquid", "Gasós", "Plasma"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la propietat de la matèria que mesura la quantitat de massa per unitat de volum?",
+      "o": ["Pes", "Densitat", "Pressió", "Volum"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus d'energia produeix el Sol?",
+      "o": ["Geotèrmica", "Nuclear i radiant", "Química", "Cinètica"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la llei que diu que l'energia no es crea ni es destrueix?",
+      "o": [
+        "Llei de Newton",
+        "Conservació de l'energia",
+        "Llei de Boyle",
+        "Llei de Faraday"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin material és transparent a la llum?",
+      "o": ["Fusta", "Pedra", "Vidre", "Ferro"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'efecte d'un prisma sobre la llum blanca?",
+      "o": ["Reflexió", "Refracció i dispersió", "Absorció", "Difracció"],
+      "a": 1
+    },
+    {
+      "q": "Quin gas es forma quan es crema carboni?",
+      "o": ["Oxigen", "Nitrogen", "Diòxid de carboni", "Metà"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la mesura de la quantitat de matèria d'un cos?",
+      "o": ["Pes", "Massa", "Volum", "Densitat"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'efecte del fred sobre la matèria líquida?",
+      "o": ["S'evapora", "S'expandeix", "Es solidifica", "Es dissol"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el fenomen pel qual la llum canvia de direcció al passar d'un medi a un altre?",
+      "o": ["Reflexió", "Refracció", "Difracció", "Polarització"],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'estat de la matèria amb forma pròpia i volum definit?",
+      "o": ["Gasós", "Líquid", "Sòlid", "Plasma"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'energia alliberada en les reaccions nuclears?",
+      "o": ["Química", "Cinètica", "Nuclear", "Tèrmica"],
+      "a": 2
+    },
+    {
+      "q": "Quin instrument mesura la temperatura?",
+      "o": ["Baròmetre", "Termòmetre", "Higròmetre", "Anemòmetre"],
+      "a": 1
+    }
+  ],
+  "forces": [
+    {
+      "q": "Com es diu la força que fa que els objectes caiguin cap a terra?",
+      "o": ["Magnetisme", "Gravetat", "Fricció", "Tensió"],
+      "a": 1
+    },
+    {
+      "q": "Quin simple màquina multiplica la força aplicada?",
+      "o": ["Roda", "Palanca", "Pla inclinat", "Totes les anteriors"],
+      "a": 3
+    },
+    {
+      "q": "Com es diu la resistència al moviment entre dues superfícies?",
+      "o": ["Gravetat", "Fricció", "Tensió", "Pressió"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de palanca té el punt de recolzament entre la força i la resistència?",
+      "o": ["1r grau", "2n grau", "3r grau", "4t grau"],
+      "a": 0
+    },
+    {
+      "q": "Quin instrument mesura la força?",
+      "o": ["Baròmetre", "Dinamòmetre", "Termòmetre", "Voltímetre"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la unitat de força en el sistema internacional?",
+      "o": ["Kilogram", "Newton", "Joule", "Watt"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de màquina simple és una rampa?",
+      "o": ["Palanca", "Politja", "Pla inclinat", "Roda i eix"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la força que actua sobre un objecte submergit en un fluid?",
+      "o": ["Gravetat", "Pressió", "Empenta o flotació", "Tensió"],
+      "a": 2
+    },
+    {
+      "q": "Quin científic va descobrir la llei de la gravetat?",
+      "o": ["Einstein", "Galileu", "Newton", "Arquimedes"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la màquina que converteix energia elèctrica en moviment?",
+      "o": ["Generador", "Motor elèctric", "Transformador", "Alternador"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de força fa que un imant atragi el ferro?",
+      "o": ["Elèctrica", "Magnètica", "Gravitatòria", "Nuclear"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el principi que descriu el comportament dels objectes submergits?",
+      "o": [
+        "Principi de Newton",
+        "Principi d'Arquimedes",
+        "Principi de Pascal",
+        "Llei de Boyle"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin és l'efecte de la llei d'acció-reacció?",
+      "o": [
+        "Tota força té una força oposada igual",
+        "Les forces s'anul·len",
+        "Tota força accelera",
+        "Les forces es multipliquen"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la màquina que facilita hissar objectes pesats?",
+      "o": ["Palanca", "Pla inclinat", "Politja", "Cargol"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus d'energia té un objecte en moviment?",
+      "o": ["Potencial", "Cinètica", "Química", "Tèrmica"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la força que manté els planetes en òrbita?",
+      "o": ["Magnètica", "Nuclear", "Gravitatòria", "Elèctrica"],
+      "a": 2
+    },
+    {
+      "q": "Quin efecte té la fricció sobre el moviment?",
+      "o": ["L'accelera", "El frena", "No el canvia", "L'inverteix"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la màquina simple que consisteix en una barra rígida amb un punt de suport?",
+      "o": ["Pla inclinat", "Cargol", "Palanca", "Politja"],
+      "a": 2
+    },
+    {
+      "q": "Quin és l'efecte d'aplicar una força a un objecte en repòs?",
+      "o": ["Continua en repòs", "S'accelera", "Es deforma", "Desapareix"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen les forces que actuen en la mateixa direcció però en sentits contraris?",
+      "o": [
+        "Forces iguals",
+        "Forces oposades",
+        "Forces paral·leles",
+        "Forces centrífugues"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de palanca és unes estisores?",
+      "o": ["1r grau", "2n grau", "3r grau", "Cap grau"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu l'energia que té un objecte per la seva posició elevada?",
+      "o": ["Cinètica", "Tèrmica", "Potencial gravitatòria", "Nuclear"],
+      "a": 2
+    },
+    {
+      "q": "Quin instrument s'utilitza per mesurar la pressió de l'aire?",
+      "o": ["Termòmetre", "Baròmetre", "Higròmetre", "Anemòmetre"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la força de fregament que actua sobre un objecte que llisca?",
+      "o": [
+        "Fricció estàtica",
+        "Fricció dinàmica",
+        "Tensió superficial",
+        "Pressió"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin principi explica per que un avió vola?",
+      "o": ["Newton", "Arquimedes", "Bernoulli", "Pascal"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la capacitat d'un cos per realitzar un treball?",
+      "o": ["Força", "Pressió", "Energia", "Potència"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de roda és un engranatge?",
+      "o": ["Roda simple", "Roda dentada", "Politja", "Cargol"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la unitat de treball i energia?",
+      "o": ["Newton", "Watt", "Joule", "Pascal"],
+      "a": 2
+    },
+    {
+      "q": "Quin efecte té la gravetat sobre els objectes en caiguda lliure?",
+      "o": [
+        "Els frena",
+        "Els accelera uniformement",
+        "No els afecta",
+        "Els fa girar"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la màquina que transforma el moviment giratori en lineal o al revés?",
+      "o": ["Palanca", "Cargol", "Manivela", "Pla inclinat"],
+      "a": 2
+    }
+  ],
+  "paisatges": [
+    {
+      "q": "Quin tipus de paisatge ha estat modificat per les persones?",
+      "o": [
+        "Paisatge natural",
+        "Paisatge lunar",
+        "Paisatge humanitzat",
+        "Paisatge volcànic"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el curs d'aigua que desemboca al mar?",
+      "o": ["Llac", "Riu", "Embassament", "Font"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la forma de relleu envoltada d'aigua per tots els costats?",
+      "o": ["Península", "Continent", "Illa", "Golf"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de clima hi ha als pols?",
+      "o": ["Tropical", "Mediterrani", "Polar", "Desèrtic"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el gran continent de gel que hi ha al pol Sud?",
+      "o": ["Àrtic", "Groenlàndia", "Antàrtida", "Sibèria"],
+      "a": 2
+    },
+    {
+      "q": "Quins tipus de relleu hi ha?",
+      "o": [
+        "Plana, vall, muntanya",
+        "Sorra, pedra, herba",
+        "Mar, riu, llac",
+        "Desert, selva, sabana"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la terra que entra al mar formant un triangle?",
+      "o": ["Illa", "Delta", "Promontori", "Golf"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el desert més gran del món?",
+      "o": ["Sahara", "Atacama", "Gobi", "Àrab"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la zona de baixa altitud entre muntanyes?",
+      "o": ["Cim", "Vall", "Vessant", "Coll"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de bosc hi ha a les zones tropicals?",
+      "o": ["Bosc de coníferes", "Selva tropical", "Bosc caducifoli", "Estepa"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la terra que entra al mar formant un apèndix però unida al continent?",
+      "o": ["Illa", "Cap", "Península", "Delta"],
+      "a": 2
+    },
+    {
+      "q": "Quin és el relleu format per roques en forma d'arc?",
+      "o": ["Escarpa", "Arc", "Penya-segat", "Cova"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'estudi del relleu terrestre?",
+      "o": ["Geologia", "Orografia", "Hidrografia", "Climatologia"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de paisatge domina a les zones àrides?",
+      "o": ["Selva", "Prat", "Desert", "Tundra"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la distància al nivell del mar?",
+      "o": ["Latitud", "Longitud", "Altitud", "Profunditat"],
+      "a": 2
+    },
+    {
+      "q": "Quin fenomen forma els penya-segats costaners?",
+      "o": [
+        "El vent",
+        "L'erosió marina",
+        "L'activitat volcànica",
+        "Els glaciars"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el tros de terra pla i elevat?",
+      "o": ["Vall", "Plana", "Altiplà o meseta", "Coll"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de vegetació hi ha a la Mediterrània?",
+      "o": ["Selva plujosa", "Matoll mediterrani", "Tundra", "Sabana"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la línia que uneix punts de la mateixa altitud en un mapa?",
+      "o": ["Meridià", "Paral·lel", "Corba de nivell", "Isogona"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de costa és la que té penya-segats alts?",
+      "o": ["Costa baixa", "Costa alta", "Costa deltaica", "Costa arenosa"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la zona de transició entre dos ecosistemes?",
+      "o": ["Bioma", "Ecotò", "Hàbitat", "Nínxol"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el riu més llarg d'Europa?",
+      "o": ["Rin", "Danubi", "Volga", "Sena"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la mapa que mostra el relleu?",
+      "o": ["Plànol", "Mapa polític", "Mapa físic", "Mapa climàtic"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de sol hi ha als paisatges desèrtics?",
+      "o": [
+        "Sol fèrtil",
+        "Sol sorrenc i àrid",
+        "Sol argilós humit",
+        "Sol volcànic ric"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen les formes de relleu creades pels glaciars?",
+      "o": ["Badlands", "Morenes i valls glacials", "Deltes", "Dolines"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de paisatge caracteritza les zones al voltant de l'equador?",
+      "o": ["Tundra", "Selva tropical", "Desert", "Estepa"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el punt més alt d'una muntanya?",
+      "o": ["Coll", "Cim", "Cresta", "Vessant"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el continent amb major diversitat de paisatges?",
+      "o": ["Europa", "Àsia", "Àfrica", "Amèrica del Sud"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el camp dedicat al cultiu de cereals?",
+      "o": ["Bosc", "Conreu de secà", "Prat", "Vinya"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de paisatge domina el centre d'Espanya?",
+      "o": ["Costa litoral", "Meseta", "Muntanya alpina", "Delta"],
+      "a": 1
+    }
+  ],
+  "clima": [
+    {
+      "q": "Com es diu l'instrument que mesura la temperatura?",
+      "o": ["Baròmetre", "Termòmetre", "Higròmetre", "Anemòmetre"],
+      "a": 1
+    },
+    {
+      "q": "Quin instrument mesura la velocitat del vent?",
+      "o": ["Termòmetre", "Baròmetre", "Anemòmetre", "Higròmetre"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el fenomen en el qual les temperatures globals augmenten?",
+      "o": [
+        "Pluja àcida",
+        "Efecte hivernacle",
+        "Escalfament global",
+        "Forat de la capa d'ozó"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de precipitació és la més comuna?",
+      "o": ["Neu", "Pluja", "Calamarsa", "Boira"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el vent fort i fred que bufa del nord a Catalunya?",
+      "o": ["Gregal", "Tramuntana", "Llevant", "Garbí"],
+      "a": 1
+    },
+    {
+      "q": "Quin clima té Espanya a la zona costanera mediterrània?",
+      "o": ["Oceànic", "Continental", "Mediterrani", "Desèrtic"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'instrument que mesura la humitat de l'aire?",
+      "o": ["Termòmetre", "Baròmetre", "Anemòmetre", "Higròmetre"],
+      "a": 3
+    },
+    {
+      "q": "Quin és el fenomen de precipitació sòlida?",
+      "o": ["Pluja", "Boira", "Neu", "Roada"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'estudi del temps atmosfèric?",
+      "o": ["Climatologia", "Meteorologia", "Ecologia", "Geologia"],
+      "a": 1
+    },
+    {
+      "q": "Quin gas contribueix més a l'efecte hivernacle?",
+      "o": ["Oxigen", "Nitrogen", "Diòxid de carboni", "Argó"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la diferència entre el temps i el clima?",
+      "o": [
+        "No hi ha diferència",
+        "El temps és puntual, el clima és a llarg termini",
+        "El clima és puntual, el temps és a llarg termini",
+        "Són el mateix"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin instrument mesura la pressió atmosfèrica?",
+      "o": ["Termòmetre", "Baròmetre", "Higròmetre", "Pluviòmetre"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el fenomen pel qual l'aire calent puja?",
+      "o": ["Convecció", "Conducció", "Radiació", "Inversió tèrmica"],
+      "a": 0
+    },
+    {
+      "q": "Quin és el clima de les zones properes a l'equador?",
+      "o": ["Polar", "Temperat", "Tropical", "Continental"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la capa de l'atmosfera on es produeix el temps?",
+      "o": ["Estratosfera", "Troposfera", "Mesosfera", "Termosfera"],
+      "a": 1
+    },
+    {
+      "q": "Quin fenomen provoca les pluges torrencials a la costa mediterrània?",
+      "o": ["Tramuntana", "Llevant", "Gota freda", "Anticicló"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la mesura de la quantitat de pluja caiguda?",
+      "o": ["Temperatura", "Humitat", "Precipitació", "Pressió"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de vent porta humitat del mar cap a terra?",
+      "o": ["Vent de terra", "Brisa marina", "Tramuntana", "Gregal"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'escalfament anormal del Pacífic que afecta el clima mundial?",
+      "o": ["La Niña", "El Niño", "La Tramuntana", "L'Anticicló"],
+      "a": 1
+    },
+    {
+      "q": "Quin tipus de núvol és pla i en forma de capes?",
+      "o": ["Cúmul", "Estrat", "Nimbe", "Cirrus"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el vent local que bufa de dia del mar cap a terra?",
+      "o": ["Tramuntana", "Mestral", "Brisa marina", "Garbí"],
+      "a": 2
+    },
+    {
+      "q": "Quin és el clima de les zones polars?",
+      "o": ["Tropical", "Mediterrani", "Polar o glacial", "Continental"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la mesura de vapor d'aigua a l'aire?",
+      "o": ["Temperatura", "Humitat relativa", "Pressió", "Precipitació"],
+      "a": 1
+    },
+    {
+      "q": "Quin fenomen natural produeix llamps i trons?",
+      "o": ["Huracà", "Torb", "Tempesta elèctrica", "Cicló"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el canvi de clima a llarg termini produït per l'activitat humana?",
+      "o": [
+        "Efecte hivernacle",
+        "Canvi climàtic",
+        "Pluja àcida",
+        "Desertificació"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin és el mes més fred a l'hemisferi nord?",
+      "o": ["Novembre", "Desembre", "Gener", "Febrer"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen les masses d'aire fred que provenen del nord?",
+      "o": [
+        "Anticiclons",
+        "Borrasques àrtiques",
+        "Fronts freds",
+        "Inversions tèrmiques"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quin és el fenomen pel qual l'aire s'escalfa i ascendeix creant núvols?",
+      "o": ["Inversió tèrmica", "Convecció tèrmica", "Subsidència", "Advecció"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'instrument que recull i mesura la pluja?",
+      "o": ["Higròmetre", "Anemòmetre", "Pluviòmetre", "Baròmetre"],
+      "a": 2
+    },
+    {
+      "q": "Quin tipus de clima és el de les illes Canàries?",
+      "o": ["Continental", "Oceànic", "Subtropical", "Mediterrani"],
+      "a": 2
+    }
+  ],
+  "historia": [
+    {
+      "q": "Com es diu el sistema de govern on el poder el té el poble?",
+      "o": ["Monarquia", "Democràcia", "Oligarquia", "Dictadura"],
+      "a": 1
+    },
+    {
+      "q": "A quina civilització pertanyien els faraons?",
+      "o": ["Grega", "Romana", "Egípcia", "Mesopotàmica"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el poble que va habitar la Península Ibèrica abans dels romans?",
+      "o": ["Els grecs", "Els fenicis", "Els ibers", "Els celtes"],
+      "a": 2
+    },
+    {
+      "q": "Qui va ser el primer explorador que va arribar a Amèrica el 1492?",
+      "o": [
+        "Vasco de Gama",
+        "Hernán Cortés",
+        "Cristòfor Colom",
+        "Amerigo Vespucci"
+      ],
+      "a": 2
+    },
+    {
+      "q": "En quina època es van construir les pirèmides egípcies?",
+      "o": ["Edat Moderna", "Edat Mitja", "Edat Antiga", "Edat Contemporània"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el mur construït per l'Imperi Romà al nord de Britania?",
+      "o": [
+        "Mur de Berlín",
+        "Muralla de la Xina",
+        "Mur d'Adrià",
+        "Mur de Trajà"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quin any va caure l'Imperi Romà d'Occident?",
+      "o": ["476 dC", "1492 dC", "1066 dC", "800 dC"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu l'escriptura dels antics egipcis?",
+      "o": ["Cuneïforme", "Jeroglífics", "Alfabet fenici", "Runes"],
+      "a": 1
+    },
+    {
+      "q": "Quina cultura va inventar la roda?",
+      "o": ["Grega", "Egípcia", "Mesopotàmica", "Romana"],
+      "a": 2
+    },
+    {
+      "q": "Com es diuen els guerrers japonesos de l'Edat Mitja?",
+      "o": ["Ninges", "Samuaris", "Xoguns", "Ronins"],
+      "a": 1
+    },
+    {
+      "q": "Quin any va arribar Colom a Amèrica?",
+      "o": ["1492", "1500", "1488", "1510"],
+      "a": 0
+    },
+    {
+      "q": "Com es diu la revolució que va transformar la producció artesanal en industrial?",
+      "o": [
+        "Revolució Francesa",
+        "Revolució Industrial",
+        "Revolució Americana",
+        "Revolució Agrícola"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Qui va ser el líder de la Revolució Americana?",
+      "o": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Benjamin Franklin",
+        "Thomas Jefferson"
+      ],
+      "a": 1
+    },
+    {
+      "q": "En quin any va esclatar la Primera Guerra Mundial?",
+      "o": ["1905", "1914", "1918", "1939"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'escriptura dels antics mesopotàmics?",
+      "o": ["Jeroglífics", "Runes", "Cuneïforme", "Alfabet"],
+      "a": 2
+    },
+    {
+      "q": "Quin any va caure el Mur de Berlín?",
+      "o": ["1985", "1989", "1991", "1993"],
+      "a": 1
+    },
+    {
+      "q": "Com es diuen les persones que van construir les catedrals gòtiques a l'Edat Mitja?",
+      "o": ["Esclaus", "Artesans i mestres d'obra", "Cavallers", "Monjos"],
+      "a": 1
+    },
+    {
+      "q": "Qui va ser el primer home a posar el peu a la Lluna?",
+      "o": ["Yuri Gagarin", "Buzz Aldrin", "Neil Armstrong", "John Glenn"],
+      "a": 2
+    },
+    {
+      "q": "En quin any va acabar la Segona Guerra Mundial?",
+      "o": ["1943", "1944", "1945", "1946"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el sistema econòmic i social de l'Edat Mitja basat en la terra?",
+      "o": ["Capitalisme", "Socialisme", "Feudalisme", "Mercantilisme"],
+      "a": 2
+    },
+    {
+      "q": "Qui va ser el dictador de l'Alemanya nazi?",
+      "o": ["Stalin", "Mussolini", "Hitler", "Franco"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la gran expedició de Vasco de Gama?",
+      "o": [
+        "Va arribar a Amèrica",
+        "Va circumnavegar el món",
+        "Va arribar a l'Índia per mar",
+        "Va descobrir Austràlia"
+      ],
+      "a": 2
+    },
+    {
+      "q": "En quin continent es van desenvolupar les primeres civilitzacions?",
+      "o": [
+        "Europa",
+        "Àsia i Àfrica (Mesopotàmia i Egipte)",
+        "Amèrica",
+        "Oceania"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la cèlebre batalla del 1066 que va canviar Anglaterra?",
+      "o": [
+        "Batalla d'Hastings",
+        "Batalla de Waterloo",
+        "Batalla de Maratón",
+        "Batalla de Troia"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Quin va ser el primer satèl·lit artificial llançat a l'espai?",
+      "o": ["Apollo 11", "Explorer 1", "Sputnik", "Vostok"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu la civilització que va crear els Jocs Olímpics?",
+      "o": ["Romana", "Grega", "Egípcia", "Persa"],
+      "a": 1
+    },
+    {
+      "q": "Quin any va esclatar la Revolució Francesa?",
+      "o": ["1776", "1789", "1800", "1815"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el sistema d'esclavitud als EUA que va abolir Lincoln?",
+      "o": ["Feudalisme", "Esclavitud", "Colonialisme", "Imperialisme"],
+      "a": 1
+    },
+    {
+      "q": "Qui va ser el gran general cartaginès que va travessar els Alps amb elefants?",
+      "o": ["Escipió", "Anníbal", "Cèsar", "Pompeu"],
+      "a": 1
+    },
+    {
+      "q": "En quin any va proclamar-se la República a Espanya per primera vegada?",
+      "o": ["1868", "1873", "1931", "1936"],
+      "a": 1
+    }
+  ],
+  "societat": [
+    {
+      "q": "Com es diu el sistema de govern on el rei o reina hereta el poder?",
+      "o": ["Democràcia", "República", "Monarquia", "Aristocràcia"],
+      "a": 2
+    },
+    {
+      "q": "Quins són els tres poders de l'Estat?",
+      "o": [
+        "Rei, president i jutge",
+        "Legislatiu, executiu i judicial",
+        "Govern, oposició i jutjats",
+        "Exèrcit, policia i justícia"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el document que recull els drets i deures dels ciutadans?",
+      "o": [
+        "Llei ordinària",
+        "Constitució",
+        "Estatut d'autonomia",
+        "Reglament"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quants anys cal tenir per votar a Espanya?",
+      "o": ["16", "18", "21", "25"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'organisme internacional creat per mantenir la pau?",
+      "o": ["OTAN", "Unió Europea", "Nacions Unides", "UNESCO"],
+      "a": 2
+    },
+    {
+      "q": "Quin és el document que acredita la identitat d'una persona?",
+      "o": ["Passaport", "DNI", "Carnet de conduir", "Targeta sanitaria"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la llei fonamental d'un país?",
+      "o": ["Reglament", "Decret", "Constitució", "Estatut"],
+      "a": 2
+    },
+    {
+      "q": "Quin organisme governa la Unió Europea?",
+      "o": [
+        "El Parlament Europeu i la Comissió Europea",
+        "Només el Parlament",
+        "Només el Consell",
+        "El president d'Alemanya"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Com es diu l'impost que paguen els ciutadans per finançar serveis públics?",
+      "o": ["Multa", "Impost", "Deute", "Crèdit"],
+      "a": 1
+    },
+    {
+      "q": "Quin dret permet als ciutadans expressar les seves opinions lliurement?",
+      "o": [
+        "Dret al vot",
+        "Llibertat d'expressió",
+        "Dret a l'habitatge",
+        "Dret a la salut"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el cap de l'Estat a Espanya?",
+      "o": [
+        "President del govern",
+        "Rei o Reina",
+        "Ministre de l'interior",
+        "President del Senat"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quantes comunitats autònomes té Espanya?",
+      "o": ["15", "17", "19", "21"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'organisme que fa les lleis a Espanya?",
+      "o": [
+        "El Govern",
+        "Les Corts Generals",
+        "El Tribunal Suprem",
+        "La Casa Reial"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin dret bàsic garanteix l'educació gratuïta?",
+      "o": [
+        "Dret a la salut",
+        "Dret a l'educació",
+        "Dret al treball",
+        "Dret a la propietat"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la persona que representa l'Estat en un altre país?",
+      "o": ["Ministre", "Cònsol", "Ambaixador", "Delegat"],
+      "a": 2
+    },
+    {
+      "q": "Quants membres té el Congrés dels Diputats d'Espanya?",
+      "o": ["200", "350", "400", "500"],
+      "a": 1
+    },
+    {
+      "q": "Com es diu l'acord entre dos o més països?",
+      "o": ["Llei", "Tractat", "Reglament", "Decret"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el paper dels sindicats?",
+      "o": [
+        "Fer lleis",
+        "Defensar els drets dels treballadors",
+        "Gestionar hospitals",
+        "Controlar els bancs"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el dret que permet a tothom tenir un judici just?",
+      "o": [
+        "Dret al vot",
+        "Llibertat d'expressió",
+        "Tutela judicial efectiva",
+        "Dret a la propietat"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quin organisme gestiona els conflictes entre ciutadans a Espanya?",
+      "o": [
+        "El Parlament",
+        "Els Jutjats i Tribunals",
+        "El Govern",
+        "La Policia"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu el document que reconeix els drets humans a nivell mundial?",
+      "o": [
+        "Constitució espanyola",
+        "Tractat de Maastricht",
+        "Declaració Universal dels Drets Humans",
+        "Carta Magna"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Quin any va entrar Espanya a la Unió Europea?",
+      "o": ["1975", "1978", "1986", "1992"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'òrgan que controla si les lleis respecten la Constitució?",
+      "o": [
+        "Tribunal Suprem",
+        "Tribunal Constitucional",
+        "Audiència Nacional",
+        "Consell d'Estat"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin dret permet als treballadors deixar de treballar col·lectivament?",
+      "o": [
+        "Dret al vot",
+        "Dret de vaga",
+        "Dret a l'habitatge",
+        "Dret a l'educació"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Com es diu la moneda de la Unió Europea?",
+      "o": ["Dòlar", "Franc", "Euro", "Libra"],
+      "a": 2
+    },
+    {
+      "q": "Quants diputats al Parlament Europeu té Espanya aproximadament?",
+      "o": ["20", "40", "59", "80"],
+      "a": 2
+    },
+    {
+      "q": "Com es diu el dret a no ser discriminat per raça, sexe o religió?",
+      "o": [
+        "Dret al treball",
+        "Principi d'igualtat",
+        "Dret a la propietat",
+        "Llibertat de circulació"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Quin organisme s'encarrega de la salut pública a Catalunya?",
+      "o": [
+        "Ajuntament",
+        "Diputació",
+        "Generalitat de Catalunya",
+        "Govern d'Espanya"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Com es diu l'elecció periòdica en la qual els ciutadans trien els seus representants?",
+      "o": ["Referèndum", "Eleccions", "Plebiscit", "Consulta"],
+      "a": 1
+    },
+    {
+      "q": "Quin és el màxim òrgan judicial d'Espanya?",
+      "o": [
+        "Audiència Nacional",
+        "Tribunal Constitucional",
+        "Tribunal Suprem",
+        "Jutjat de Pau"
+      ],
+      "a": 2
+    }
+  ]
+}
