@@ -6,7 +6,8 @@ Juego de trivial interactivo y visual en castellano para España, adaptado por r
 
 Actualmente en **Fase de Investigación y Planificación** de arquitectura y bancos de preguntas.
 
-- 📖 **Informes de Investigación:**
+- 📖 **Plan e Informes de Investigación:**
+  - [docs/implementation_plan.md](docs/implementation_plan.md) (Plan de Implementación por Fases)
   - [docs/research_aula_primaria.md](docs/research_aula_primaria.md) (Análisis de AulaPrimaria Trivial)
   - [docs/game_design_and_pedagogy.md](docs/game_design_and_pedagogy.md) (Gamificación y Pedagogía para 8 años)
   - [docs/research_question_sources.md](docs/research_question_sources.md) (Fuentes de Datos y APIs de Preguntas)
