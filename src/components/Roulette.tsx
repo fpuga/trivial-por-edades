@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CATEGORY_LIST } from '../data/categories';
 import type { CategoryId } from '../types/question';
+import { soundManager } from '../utils/audio';
 
 interface RouletteProps {
   onSelectCategory: (category: CategoryId) => void;
@@ -21,12 +22,21 @@ export const Roulette: React.FC<RouletteProps> = ({
     if (spinning || disabled) return;
     setSpinning(true);
 
+    // Play tick sounds during spin
+    let tickCount = 0;
+    const tickInterval = setInterval(() => {
+      soundManager.playSpinTick();
+      tickCount++;
+      if (tickCount >= 20) {
+        clearInterval(tickInterval);
+      }
+    }, 140);
+
     // Pick random category index
     const selectedIndex = Math.floor(Math.random() * numSlices);
     const targetCategory = CATEGORY_LIST[selectedIndex].id;
 
     // Calculate rotation angle so target slice lands at top (0 deg)
-    // Slice i is at i * 60 deg to (i+1) * 60 deg. Midpoint is i * 60 + 30.
     const extraSpins = 5 * 360; // 5 full rotations
     const sliceCenterAngle = selectedIndex * sliceAngle + sliceAngle / 2;
     const finalRotation =
@@ -38,6 +48,7 @@ export const Roulette: React.FC<RouletteProps> = ({
     setRotation(finalRotation);
 
     setTimeout(() => {
+      clearInterval(tickInterval);
       setSpinning(false);
       onSelectCategory(targetCategory);
     }, 3200);

@@ -12,6 +12,7 @@ import { QuestionTimer } from './QuestionTimer';
 import { WildcardsBar } from './WildcardsBar';
 import { CATEGORIES } from '../data/categories';
 import { AVAILABLE_AVATARS } from '../types/game';
+import { soundManager } from '../utils/audio';
 
 export const QuestionStage: React.FC = () => {
   const {
@@ -79,6 +80,7 @@ export const QuestionStage: React.FC = () => {
     if (!hasAnswered) {
       setHasAnswered(true);
       setIsCorrect(false);
+      soundManager.playWrong();
       recordAnswer(false, activeCategory);
     }
   };
@@ -94,6 +96,7 @@ export const QuestionStage: React.FC = () => {
       setIsCorrect(true);
       setHasAnswered(true);
       setSecondChanceNotice(null);
+      soundManager.playCorrect();
       recordAnswer(true, activeCategory);
     } else {
       // Incorrect!
@@ -104,10 +107,12 @@ export const QuestionStage: React.FC = () => {
         setSecondChanceNotice(
           '🛡️ ¡Tu Escudo te ha salvado del fallo! Prueba con otra opción.'
         );
+        soundManager.playWrong();
       } else {
         setIsCorrect(false);
         setHasAnswered(true);
         setSecondChanceNotice(null);
+        soundManager.playWrong();
         recordAnswer(false, activeCategory);
       }
     }
