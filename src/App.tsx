@@ -2,6 +2,7 @@ import React from 'react';
 import { GameProvider } from './context/GameContext';
 import { useGame } from './hooks/useGame';
 import { GameSetup } from './components/GameSetup';
+import { CategorySelectionStage } from './components/CategorySelectionStage';
 
 const GameContent: React.FC = () => {
   const { stage, activePlayer, activeCategory, resetGame } = useGame();
@@ -10,7 +11,11 @@ const GameContent: React.FC = () => {
     return <GameSetup />;
   }
 
-  // Placeholder for subsequent phases (ruleta, questions, feedback)
+  if (stage === 'category_select') {
+    return <CategorySelectionStage />;
+  }
+
+  // Placeholder for subsequent phases (question, feedback, game_over)
   return (
     <div className="flex min-h-screen flex-col items-center justify-center space-y-6 p-6 text-center">
       <div className="max-w-lg space-y-4 rounded-2xl border border-slate-700 bg-slate-800/80 p-8 shadow-2xl">
