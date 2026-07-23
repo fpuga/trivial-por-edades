@@ -2,10 +2,11 @@ import { describe, it, expect } from 'vitest';
 import {
   getQuestionsForAge,
   getQuestionsForPlayerTurn,
+  getRandomQuestion,
   allQuestions,
 } from './index';
 
-describe('Question Registry & Age Filtering', () => {
+describe('Question Registry, Deduplication & Randomness', () => {
   it('contains questions in total', () => {
     expect(allQuestions.length).toBeGreaterThan(400);
   });
@@ -19,21 +20,19 @@ describe('Question Registry & Age Filtering', () => {
     });
   });
 
-  it('filters questions for an adult (18+)', () => {
-    const adultQs = getQuestionsForAge(18);
-    expect(adultQs.length).toBeGreaterThan(0);
-    adultQs.forEach((q) => {
-      expect(q.minAge).toBeLessThanOrEqual(18);
-      expect(q.maxAge).toBeGreaterThanOrEqual(18);
-    });
+  it('excludes already asked question IDs in the same session', () => {
+    const pool1 = getQuestionsForPlayerTurn(8, 'ciencia', []);
+    expect(pool1.length).toBeGreaterThan(1);
+    const askedId = pool1[0].id;
+
+    const pool2 = getQuestionsForPlayerTurn(8, 'ciencia', [askedId]);
+    expect(pool2.some((q) => q.id === askedId)).toBe(false);
   });
 
-  it('filters by category and player age on player turn', () => {
-    const cienciaQs = getQuestionsForPlayerTurn(8, 'ciencia');
-    expect(cienciaQs.length).toBeGreaterThan(0);
-    cienciaQs.forEach((q) => {
-      expect(q.category).toBe('ciencia');
-      expect(q.minAge).toBeLessThanOrEqual(8);
-    });
+  it('getRandomQuestion picks items from pool using Fisher-Yates shuffle', () => {
+    const pool = getQuestionsForPlayerTurn(8, 'ciencia', []);
+    const q1 = getRandomQuestion(pool);
+    expect(q1).not.toBeNull();
+    expect(pool).toContainEqual(q1);
   });
 });

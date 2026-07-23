@@ -7,7 +7,10 @@ import type {
 } from '../types/game';
 import { PLAYER_COLORS } from '../types/game';
 import type { Question, CategoryId } from '../types/question';
-import { getQuestionsForPlayerTurn } from '../data/questions';
+import {
+  getQuestionsForPlayerTurn,
+  getRandomQuestion,
+} from '../data/questions';
 import { GameContext } from './GameContextObject';
 
 const defaultSettings: GameSettings = {
@@ -57,6 +60,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
   const [currentRound, setCurrentRound] = useState<number>(1);
   const [activeCategory, setActiveCategory] = useState<CategoryId | null>(null);
   const [activeQuestion, setActiveQuestion] = useState<Question | null>(null);
+  const [usedQuestionIds, setUsedQuestionIds] = useState<string[]>([]);
   const [winner, setWinner] = useState<Player | null>(null);
 
   // Sync theme class to document body / root
@@ -139,6 +143,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setCurrentRound(1);
     setActiveCategory(null);
     setActiveQuestion(null);
+    setUsedQuestionIds([]);
     setWinner(null);
     setStage('category_select');
     return true;
@@ -149,14 +154,21 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     if (!player) return;
 
     setActiveCategory(category);
-    const questions = getQuestionsForPlayerTurn(player.age, category);
-    if (questions.length > 0) {
-      const randomIndex = Math.floor(Math.random() * questions.length);
-      setActiveQuestion(questions[randomIndex]);
+    const questionsPool = getQuestionsForPlayerTurn(
+      player.age,
+      category,
+      usedQuestionIds
+    );
+    const pickedQuestion = getRandomQuestion(questionsPool);
+
+    if (pickedQuestion) {
+      setActiveQuestion(pickedQuestion);
+      setUsedQuestionIds((prev) => [...prev, pickedQuestion.id]);
     } else {
       // Fallback
+      const fbId = `fb_${Date.now()}`;
       setActiveQuestion({
-        id: `fb_${Date.now()}`,
+        id: fbId,
         prompt: `¿Pregunta especial de ${category}?`,
         options: ['Opción A', 'Opción B', 'Opción C', 'Opción D'],
         correctAnswerIndex: 0,
@@ -166,6 +178,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
         minAge: 6,
         maxAge: 99,
       });
+      setUsedQuestionIds((prev) => [...prev, fbId]);
     }
     setStage('question');
   };
@@ -258,6 +271,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     setCurrentRound(1);
     setActiveCategory(null);
     setActiveQuestion(null);
+    setUsedQuestionIds([]);
     setWinner(null);
     setPlayers((prev) =>
       prev.map((p) => ({
@@ -283,6 +297,7 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
         currentRound,
         activeCategory,
         activeQuestion,
+        usedQuestionIds,
         winner,
         setTheme,
         updateSettings,

@@ -1,147 +1,282 @@
 [
   {
-    "id": "ad_1",
-    "prompt": "¿En qué año se aprobó la Constitución Española actual?",
-    "options": ["1975", "1978", "1982", "1976"],
+    "id": "ad18_1",
+    "prompt": "¿En qué año llegó el ser humano a la Luna por primera vez?",
+    "options": ["1965", "1969", "1972", "1959"],
     "correctAnswerIndex": 1,
-    "explanation": "La Constitución Española fue ratificada en referéndum el 6 de diciembre de 1978.",
+    "explanation": "La misión Apolo 11 pisó la superficie lunar el 20 de julio de 1969 con Neil Armstrong.",
     "category": "historia",
     "difficulty": "medio",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["historia_espana", "constitucion"]
+    "tags": ["historia", "espacio"]
   },
   {
-    "id": "ad_2",
-    "prompt": "¿Quién escribió la obra clásica \"El Quijote\"?",
+    "id": "ad18_2",
+    "prompt": "¿Cuál es la velocidad de la luz en el vacío aproximadamente?",
     "options": [
-      "Lope de Vega",
-      "Miguel de Cervantes",
-      "Francisco de Quevedo",
-      "Federico García Lorca"
+      "300.000 km/s",
+      "150.000 km/s",
+      "1.000.000 km/s",
+      "30.000 km/s"
     ],
-    "correctAnswerIndex": 1,
-    "explanation": "Miguel de Cervantes Saavedra publicó la primera parte de \"Don Quijote de la Mancha\" en 1605.",
-    "category": "arte",
-    "difficulty": "facil",
-    "minAge": 18,
-    "maxAge": 99,
-    "tags": ["literatura", "espana"]
-  },
-  {
-    "id": "ad_3",
-    "prompt": "¿Cuál es el río más largo de la Península Ibérica?",
-    "options": ["Ebro", "Duero", "Tajo", "Guadalquivir"],
-    "correctAnswerIndex": 2,
-    "explanation": "El río Tajo es el más largo de la Península Ibérica (1.007 km), desembocando en Lisboa.",
-    "category": "geografia",
-    "difficulty": "medio",
-    "minAge": 18,
-    "maxAge": 99,
-    "tags": ["geografia_espana", "rios"]
-  },
-  {
-    "id": "ad_4",
-    "prompt": "¿Qué científico formuló la Teoría de la Relatividad General?",
-    "options": [
-      "Isaac Newton",
-      "Albert Einstein",
-      "Niels Bohr",
-      "Galileo Galilei"
-    ],
-    "correctAnswerIndex": 1,
-    "explanation": "Albert Einstein publicó la Teoría de la Relatividad General en 1915.",
+    "correctAnswerIndex": 0,
+    "explanation": "La luz viaja a casi 300.000 kilómetros por segundo (299.792 km/s).",
     "category": "ciencia",
     "difficulty": "medio",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["fisica", "ciencia"]
+    "tags": ["física", "ciencia"]
   },
   {
-    "id": "ad_5",
-    "prompt": "¿En qué año ganó la Selección Española de Fútbol el Mundial de Sudáfrica?",
-    "options": ["2006", "2008", "2010", "2012"],
-    "correctAnswerIndex": 2,
-    "explanation": "España ganó su primer Mundial de Fútbol el 11 de julio de 2010 gracias al gol de Iniesta.",
+    "id": "ad18_3",
+    "prompt": "¿Quién pintó la famosa obra \"Guernica\"?",
+    "options": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Diego Velázquez",
+      "Francisco de Goya"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pablo Picasso creó el Guernica en 1937 representando el bombardeo de la villa vasca.",
+    "category": "arte",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["pintura", "arte"]
+  },
+  {
+    "id": "ad18_4",
+    "prompt": "¿Cuál es el río más largo de la Península Ibérica?",
+    "options": ["Ebro", "Tajo", "Duero", "Guadalquivir"],
+    "correctAnswerIndex": 1,
+    "explanation": "El río Tajo recorre 1.007 km desde los Montes Universales hasta desembocar en Lisboa.",
+    "category": "geografia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["geografía", "españa"]
+  },
+  {
+    "id": "ad18_5",
+    "prompt": "¿En qué año se celebraron los Juegos Olímpicos de Barcelona?",
+    "options": ["1988", "1992", "1996", "2000"],
+    "correctAnswerIndex": 1,
+    "explanation": "Barcelona albergó los XXV Juegos Olímpicos de Verano en el año 1992.",
     "category": "deportes",
     "difficulty": "facil",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["deportes", "futbol", "espana"]
+    "tags": ["deportes", "olimpiadas"]
   },
   {
-    "id": "ad_6",
-    "prompt": "¿Qué director español ganó el Óscar a la mejor película extranjera por \"Todo sobre mi madre\"?",
+    "id": "ad18_6",
+    "prompt": "¿Quién dirigió la película \"El laberinto del fauno\"?",
     "options": [
-      "Alejandro Amenábar",
       "Pedro Almodóvar",
-      "Fernando Trueba",
-      "Carlos Saura"
+      "Guillermo del Toro",
+      "Alejandro Amenábar",
+      "Álex de la Iglesia"
     ],
     "correctAnswerIndex": 1,
-    "explanation": "Pedro Almodóvar ganó el Óscar a Mejor Película de Habla No Inglesa en el año 2000.",
+    "explanation": "Guillermo del Toro dirigió este filme de fantasía oscura en 2006, ganando 3 premios Oscar.",
     "category": "entretenimiento",
     "difficulty": "medio",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["cine", "espana", "oscars"]
+    "tags": ["cine"]
   },
   {
-    "id": "ad_7",
-    "prompt": "¿Cuál es el elemento químico con el símbolo \"Au\"?",
-    "options": ["Plata", "Cobre", "Oro", "Aluminio"],
+    "id": "ad18_7",
+    "prompt": "¿Cuál es el elemento químico más abundante en el universo?",
+    "options": ["Oxígeno", "Helio", "Hidrógeno", "Carbono"],
     "correctAnswerIndex": 2,
-    "explanation": "El símbolo \"Au\" proviene del latín \"aurum\", que significa \"aurora resplandeciente\".",
+    "explanation": "El hidrógeno constituye aproximadamente el 75% de la materia bariónica del universo.",
     "category": "ciencia",
-    "difficulty": "facil",
+    "difficulty": "medio",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["quimica", "tabla_periodica"]
+    "tags": ["química"]
   },
   {
-    "id": "ad_8",
-    "prompt": "¿En qué museo madrileño se encuentra expuesto el cuadro \"Las Meninas\" de Velázquez?",
-    "options": [
-      "Museo Reina Sofía",
-      "Museo del Prado",
-      "Museo Thyssen-Bornemisza",
-      "Museo Sorolla"
-    ],
-    "correctAnswerIndex": 1,
-    "explanation": "El Museo del Prado de Madrid alberga \"Las Meninas\", obra maestra de Diego Velázquez pintada en 1656.",
-    "category": "arte",
-    "difficulty": "facil",
-    "minAge": 18,
-    "maxAge": 99,
-    "tags": ["pintura", "museos", "madrid"]
-  },
-  {
-    "id": "ad_9",
-    "prompt": "¿Cuál es el pico más alto de España?",
-    "options": ["Mulhacén", "Aneto", "Teide", "Picos de Europa"],
+    "id": "ad18_8",
+    "prompt": "¿En qué ciudad española se encuentra la emblemática Alhambra?",
+    "options": ["Sevilla", "Córdoba", "Granada", "Málaga"],
     "correctAnswerIndex": 2,
-    "explanation": "El Teide (Tenerife) es el pico más alto de España con 3.715 metros de altitud sobre el nivel del mar.",
+    "explanation": "La Alhambra es un complejo palaciego andalusí situado en la ciudad de Granada.",
     "category": "geografia",
     "difficulty": "facil",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["geografia_espana", "montanas"]
+    "tags": ["españa", "monumentos"]
   },
   {
-    "id": "ad_10",
-    "prompt": "¿En qué batalla fue derrotado definitivamente Napoleón Bonaparte en 1815?",
+    "id": "ad18_9",
+    "prompt": "¿Qué rey español reinaba durante la promulgación de la Constitución de 1812 (\"La Pepa\")?",
+    "options": ["Carlos IV", "Fernando VII", "José I Bonaparte", "Alfonso XII"],
+    "correctAnswerIndex": 1,
+    "explanation": "Se promulgó durante la Guerra de Independencia a nombre del rey legítimo Fernando VII.",
+    "category": "historia",
+    "difficulty": "dificil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["historia_españa"]
+  },
+  {
+    "id": "ad18_10",
+    "prompt": "¿Quién escribió la célebre novela \"Cien años de soledad\"?",
     "options": [
-      "Batalla de Austerlitz",
-      "Batalla de Waterloo",
-      "Batalla de Trafalgar",
-      "Batalla de Leipzig"
+      "Mario Vargas Llosa",
+      "Gabriel García Márquez",
+      "Julio Cortázar",
+      "Jorge Luis Borges"
     ],
     "correctAnswerIndex": 1,
-    "explanation": "Napoleón fue derrotado por las tropas aliadas dirigidas por el Duque de Wellington en Waterloo.",
-    "category": "historia",
+    "explanation": "Gabriel García Márquez publicó esta cumbre del realismo mágico en 1967.",
+    "category": "arte",
     "difficulty": "medio",
     "minAge": 18,
     "maxAge": 99,
-    "tags": ["historia_universal", "napoleon"]
+    "tags": ["literatura"]
+  },
+  {
+    "id": "ad18_11",
+    "prompt": "¿Qué tenista español ostenta el récord de 14 títulos de Roland Garros?",
+    "options": [
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "Manolo Santana",
+      "Juan Carlos Ferrero"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Rafa Nadal ha ganado 14 títulos individuales en el Grand Slam de París.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["tenis"]
+  },
+  {
+    "id": "ad18_12",
+    "prompt": "¿Qué grupo musical británico lanzó el álbum \"The Dark Side of the Moon\" en 1973?",
+    "options": ["The Beatles", "Led Zeppelin", "Pink Floyd", "Queen"],
+    "correctAnswerIndex": 2,
+    "explanation": "Pink Floyd publicó este legendario disco conceptual que estuvo más de 900 semanas en listas.",
+    "category": "entretenimiento",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["música"]
+  },
+  {
+    "id": "ad18_13",
+    "prompt": "¿Cuál es la capital del estado de Australia?",
+    "options": ["Sídney", "Melbourne", "Canberra", "Brisbane"],
+    "correctAnswerIndex": 2,
+    "explanation": "Canberra fue elegida como capital federal en 1908 como compromiso entre Sídney y Melbourne.",
+    "category": "geografia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["capitales"]
+  },
+  {
+    "id": "ad18_14",
+    "prompt": "¿Qué científico formuló las Leyes del Movimiento y la Gravitación Universal?",
+    "options": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Nikola Tesla"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sir Isaac Newton publicó sus descubrimientos en los 'Principia' en 1687.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["física"]
+  },
+  {
+    "id": "ad18_15",
+    "prompt": "¿En qué año cayó el Muro de Berlín marcando el fin de la Guerra Fría?",
+    "options": ["1985", "1989", "1991", "1978"],
+    "correctAnswerIndex": 1,
+    "explanation": "El Muro de Berlín cayó la noche del 9 de noviembre de 1989.",
+    "category": "historia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["historia"]
+  },
+  {
+    "id": "ad18_16",
+    "prompt": "¿Quién esculpió la estatua del \"David\" expuesta en Florencia?",
+    "options": ["Donatello", "Leonardo da Vinci", "Miguel Ángel", "Bernini"],
+    "correctAnswerIndex": 2,
+    "explanation": "Miguel Ángel Buonarroti esculpió la majestuosa estatua en mármol blanco entre 1501 y 1504.",
+    "category": "arte",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["escultura"]
+  },
+  {
+    "id": "ad18_17",
+    "prompt": "¿Qué piloto español ha ganado 2 campeonatos mundiales de Fórmula 1?",
+    "options": [
+      "Carlos Sainz Jr.",
+      "Fernando Alonso",
+      "Pedro de la Rosa",
+      "Marc Gené"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fernando Alonso ganó sus mundiales de F1 en los años 2005 y 2006 con el equipo Renault.",
+    "category": "deportes",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["motor"]
+  },
+  {
+    "id": "ad18_18",
+    "prompt": "¿Qué serie de televisión en español se convirtió en un fenómeno global en Netflix con la canción \"Bella Ciao\"?",
+    "options": [
+      "Élite",
+      "La casa de papel",
+      "Las chicas del cable",
+      "Vis a vis"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "La casa de papel creada por Álex Pina rompió récords mundiales de audiencia.",
+    "category": "entretenimiento",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["televisión"]
+  },
+  {
+    "id": "ad18_19",
+    "prompt": "¿Qué órgano del cuerpo humano consume alrededor del 20% del oxígeno corporal?",
+    "options": ["Corazón", "Hígado", "Cerebro", "Pulmones"],
+    "correctAnswerIndex": 2,
+    "explanation": "El cerebro consume cerca del 20% del oxígeno y glucosa del organismo a pesar de su pequeño peso.",
+    "category": "ciencia",
+    "difficulty": "medio",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["biología"]
+  },
+  {
+    "id": "ad18_20",
+    "prompt": "¿Cuál es el estrecho marino que separa España de Marruecos?",
+    "options": ["Bisforo", "Dardanelos", "Gibraltar", "Messina"],
+    "correctAnswerIndex": 2,
+    "explanation": "El Estrecho de Gibraltar tiene solo 14,4 km en su punto más estrecho entre Europa y África.",
+    "category": "geografia",
+    "difficulty": "facil",
+    "minAge": 18,
+    "maxAge": 99,
+    "tags": ["geografía"]
   }
 ]
