@@ -49,6 +49,7 @@
 - [ADR 0001: Rango de Edades y Clasificación de Dificultad](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0001-rango-edades-y-clasificacion.md)
 - [ADR 0002: Esquema de Preguntas y Categorías de Contenido](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0002-esquema-de-preguntas-y-categorias.md)
 - [ADR 0003: Modos de Juego y Mecánicas Didácticas](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0003-modos-de-juego-y-mecanicas-didacticas.md)
+- [ADR 0004: Algoritmo de Selección Ponderada y Anti-Bucles en la Ruleta](file:///home/fpuga/development/try/mini-learning-games/trivial-por-edades/docs/adr/0004-algoritmo-seleccion-ponderada-ruleta.md)
 
 ## Question Classification Schema
 
