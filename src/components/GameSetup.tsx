@@ -29,11 +29,23 @@ export const GameSetup: React.FC = () => {
     startGame,
   } = useGame();
 
+  const maxPlayers = PLAYER_COLORS.length;
+  const usedColors = players.map((p) => p.color);
+
   const [newName, setNewName] = useState('');
   const [newAge, setNewAge] = useState<number>(8);
   const [newAvatarId, setNewAvatarId] = useState<string>('astronaut');
-  const [newColor, setNewColor] = useState<string>(PLAYER_COLORS[2]);
+  const [newColor, setNewColor] = useState<string>(
+    PLAYER_COLORS.find((c) => !usedColors.includes(c)) || PLAYER_COLORS[0]
+  );
   const [showAddForm, setShowAddForm] = useState(false);
+
+  const handleOpenAddForm = () => {
+    const firstUnused =
+      PLAYER_COLORS.find((c) => !usedColors.includes(c)) || PLAYER_COLORS[0];
+    setNewColor(firstUnused);
+    setShowAddForm(true);
+  };
 
   const handleAddPlayer = (e: React.FormEvent) => {
     e.preventDefault();
@@ -66,15 +78,15 @@ export const GameSetup: React.FC = () => {
             <div className="flex items-center gap-2">
               <Users className="h-5 w-5 text-indigo-400" />
               <h2 className="text-xl font-bold text-slate-100">
-                Jugadores ({players.length}/4)
+                Jugadores ({players.length}/{maxPlayers})
               </h2>
             </div>
-            {players.length < 4 && !showAddForm && (
+            {players.length < maxPlayers && !showAddForm && (
               <button
-                onClick={() => setShowAddForm(true)}
+                onClick={handleOpenAddForm}
                 className="flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-2 text-xs font-bold text-white shadow-md shadow-indigo-600/20 transition hover:bg-indigo-500"
               >
-                <Plus className="h-4 w-4" /> Agrandar Grupo
+                <Plus className="h-4 w-4" /> Añadir Jugador
               </button>
             )}
           </div>
@@ -172,6 +184,7 @@ export const GameSetup: React.FC = () => {
               <AvatarSelector
                 selectedAvatarId={newAvatarId}
                 selectedColor={newColor}
+                usedColors={usedColors}
                 onSelectAvatar={setNewAvatarId}
                 onSelectColor={setNewColor}
               />

@@ -5,6 +5,7 @@ import type {
   GameStage,
   VisualTheme,
 } from '../types/game';
+import { PLAYER_COLORS } from '../types/game';
 import type { Question, CategoryId } from '../types/question';
 import { getQuestionsForPlayerTurn } from '../data/questions';
 import { GameContext } from './GameContextObject';
@@ -23,7 +24,7 @@ const initialPlayers: Player[] = [
     name: 'Marcos',
     age: 8,
     avatarId: 'lion',
-    color: '#3b82f6',
+    color: PLAYER_COLORS[0], // #3b82f6
     score: 0,
     wedges: [],
     wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
@@ -34,7 +35,7 @@ const initialPlayers: Player[] = [
     name: 'Papá',
     age: 35,
     avatarId: 'owl',
-    color: '#ec4899',
+    color: PLAYER_COLORS[1], // #ec4899
     score: 0,
     wedges: [],
     wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
@@ -83,13 +84,21 @@ export const GameProvider: React.FC<{ children: ReactNode }> = ({
     avatarId: string,
     color: string
   ) => {
-    if (players.length >= 4) return;
+    if (players.length >= PLAYER_COLORS.length) return;
+
+    const takenColors = players.map((p) => p.color);
+    let finalColor = color;
+    if (takenColors.includes(color)) {
+      const unusedColor = PLAYER_COLORS.find((c) => !takenColors.includes(c));
+      finalColor = unusedColor || PLAYER_COLORS[0];
+    }
+
     const newPlayer: Player = {
       id: `p_${Date.now()}`,
       name: name.trim() || `Jugador ${players.length + 1}`,
       age: Math.max(5, Math.min(99, age)),
       avatarId,
-      color,
+      color: finalColor,
       score: 0,
       wedges: [],
       wildcards: { fiftyFifty: true, extraTime: true, secondChance: true },
